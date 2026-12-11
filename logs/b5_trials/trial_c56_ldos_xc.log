@@ -1,0 +1,48 @@
+
+#### 2026-12-02T13:47:47.493  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/run_b5.jl' c56_zn1_kA_t003 phase=b5_trials warm=data/b5/scfres_c56_twin_kA_t003.jld2 damping=0.20 anderson_threshold=0.02 print_spin_diag=true tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4 maxiter=12 save_psi=false id=trial_c56_ldos_xc mixing=ldos_xc_diag mixing_reltol=1e-2`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+OVERRIDE phase=b5_trials
+OVERRIDE warm=data/b5/scfres_c56_twin_kA_t003.jld2
+OVERRIDE damping=0.2
+OVERRIDE anderson_threshold=0.02
+OVERRIDE print_spin_diag=true
+OVERRIDE tol=1.0e-6
+OVERRIDE hubbard_tol=1.0e-6
+OVERRIDE verify_tol=5.0e-6
+OVERRIDE verify_hubbard_change=0.0001
+OVERRIDE maxiter=12
+OVERRIDE save_psi=false
+OVERRIDE id=trial_c56_ldos_xc
+OVERRIDE mixing=ldos_xc_diag
+OVERRIDE mixing_reltol=0.01
+B5_BEGIN 2026-12-02T13:48:00.642 id=trial_c56_ldos_xc threads=16 fft_threads=1 julia_threads=16 affinity=0xFFFF host=B-Infinite cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32 total_GiB=63.8 free_GiB=46.5
+
+==== JOB trial_c56_ldos_xc 2026-12-02T13:48:00.706 ====
+START id=trial_c56_ldos_xc cell=c56 zn=true mesh=kA N=522.2 nk=12 nsym=4 fft=(128, 128, 80) 2026-12-02T13:58:39.209
+CODE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=[1]
+SETTINGS U_eV=7 Ecut_Ha=40 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.083333, -0.083333, 0.0], [-0.083333, -0.25, 0.0], [-0.25, -0.25, 0.0], [-0.416667, -0.083333, 0.0], [-0.416667, -0.25, 0.0], [-0.416667, -0.416667, 0.0]] kweights=[0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/scfres_c56_twin_kA_t003.jld2 N -> 522.2
+MIXING LdosXcDiagonalMixing(reltol=0.01)
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -2714.820602411                   -0.16   -1.079    4.600   0.20   26.8    2057s
+RSS_GiB 24.67
+STEP_WALL_S 2976.0 FREE_GiB 29.6
+SPIN_DIAG iteration=1 charge=9.533624e-01 spin=2.364865e-01 max_dCu=NaN
+JOINT_RES iteration=1 density=6.945595e-01 Hubbard=3.338454e-01
+MIXING_MODE iteration=1 mode=damped max_res=6.946e-01 threshold=2.000e-02
+  2   -2718.528517675        0.57       -0.30   -0.660    4.606   0.20   15.0    2249s
+RSS_GiB 29.07
+STEP_WALL_S 2157.9 FREE_GiB 18.1
+SPIN_DIAG iteration=2 charge=6.840209e-01 spin=2.057838e-01 max_dCu=3.759274e-02
+JOINT_RES iteration=2 density=5.050898e-01 Hubbard=2.971235e-01
+  3   -2719.372689258       -0.07       -0.40   -0.222    4.797   0.20    8.1    1766s
+RSS_GiB 29.38
+STEP_WALL_S 1758.3 FREE_GiB 19.1
+SPIN_DIAG iteration=3 charge=5.370971e-01 spin=1.871870e-01 max_dCu=3.257728e-02
+JOINT_RES iteration=3 density=4.021892e-01 Hubbard=2.489495e-01
+  4   -2719.826084436       -0.34       -0.49   -0.037    4.751   0.20    7.5    1602s
+RSS_GiB 29.38
+STEP_WALL_S 1514.3 FREE_GiB 19.5
+SPIN_DIAG iteration=4 charge=4.333588e-01 spin=1.606246e-01 max_dCu=2.439262e-02
+JOINT_RES iteration=4 density=3.268028e-01 Hubbard=2.041351e-01

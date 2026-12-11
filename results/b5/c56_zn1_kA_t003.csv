@@ -1,0 +1,2 @@
+id,cell,zn,mesh,temperature_Ha,converged,N_electrons,E_total_Ha,E_without_entropy_Ha,EF_Ha,M_muB_cell,M_absolute_cell,residual,iterations,elapsed_s,nk_spin_resolved,nsym,fft,nbands,maxrss_GiB,warm_path,U_eV,Ecut_Ha
+c56_zn1_kA_t003,c56,true,kA,0.003,true,522.2,-2720.8730117867553,-2720.872433832942,0.25755485855366267,-0.42808917627959886,3.41127426982629,2.1787742899865526e-8,92,90430.06999993324,12,4,128x128x80,315,34.260379791259766,data/b5/scfres_c56_twin_kA_t003.jld2,7,40.0

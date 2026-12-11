@@ -1,0 +1,77 @@
+KSET_DESIGN_BEGIN threads=6 U0=2.082245708924473 eV, cells c56,c112
+REPRODUCE 24x24                          doped ↑/↓ 0.692233/0.507767  M/Zn -0.815535  dn +2.1182%  up -7.6905%  largest difference 1.74e-12
+REPRODUCE shifted 4x4                    doped ↑/↓ 0.740354/0.459646  M/Zn -0.719291  dn +0.2996%  up -4.9505%  largest difference 0.00e+00
+REPRODUCE production (shifted 2x2)       doped ↑/↓ 0.999991/0.200009  M/Zn -0.200018  dn -10.6509%  up +8.2943%  largest difference 0.00e+00
+REPRODUCE stars (1/8,1/8) + (3/8,3/8)    doped ↑/↓ 0.693652/0.506348  M/Zn -0.812696  dn +2.7415%  up -6.7036%  largest difference 0.00e+00
+REPRODUCE_B4_PASS worst=1.7434942378713458e-12
+
+==== c56: 8 Cu, in-plane lattice [2 -2; 2 2]; DFT symmetries twin 16, Zn 4; in-plane point group 4 ====
+REF c56   nominal      shifted 24x24: doped ↑/↓ 0.6922/0.5078  M/Zn -0.8155  next  +2.12%  far  +0.00%  up  -7.69%  twin |m| 0.6200  (3 s)
+REF c56   U-20%        shifted 24x24: doped ↑/↓ 0.7222/0.4778  M/Zn -0.7556  next  +2.82%  far  +0.00%  up -10.67%  twin |m| 0.5274  (3 s)
+REF c56   U+20%        shifted 24x24: doped ↑/↓ 0.6827/0.5173  M/Zn -0.8346  next  +1.15%  far  +0.00%  up  -6.10%  twin |m| 0.6792  (3 s)
+REF c56   x=0.12       shifted 24x24: doped ↑/↓ 0.6294/0.3306  M/Zn -0.7012  next  -0.15%  far  +0.00%  up  -2.02%  twin |m| 0.6649  (2 s)
+REF c56   x=0.18       shifted 24x24: doped ↑/↓ 0.7701/0.6699  M/Zn -0.8998  next  +3.89%  far  +0.00%  up -13.78%  twin |m| 0.5735  (3 s)
+REF c56   sigma=0.005  shifted 24x24: doped ↑/↓ 0.7069/0.4931  M/Zn -0.7861  next  +1.55%  far  +0.00%  up  -6.84%  twin |m| 0.6203  (2 s)
+REF_CHECK c56 shifted 36x36 against 24x24: split 0.0000 e, moments 0.000 pp, twin 0.000%
+CANDIDATES c56: 34123 sets of 1-6 stars (n ≤ 12, predicted peak ≤ 46 GB) from 12 meshes
+NOMINAL c56 done in 2688 s
+BEST_OF_SIZE c56 1 stars (n =  2, peak  9.7 GB): (-1//16,-7//16)                                            worst split 0.2569 e, moment 18.22 pp, twin 7.03%
+BEST_OF_SIZE c56 2 stars (n =  4, peak 17.0 GB): (-1//6,-1//6) + (1//2,-1//6)                               worst split 0.0905 e, moment 4.15 pp, twin 7.55%
+BEST_OF_SIZE c56 3 stars (n =  6, peak 24.3 GB): (-1//12,-5//12) + (-1//4,-1//12) + (-5//12,-1//4)          worst split 0.0223 e, moment 1.86 pp, twin 0.54%
+BEST_OF_SIZE c56 4 stars (n =  8, peak 31.6 GB): (-1//12,-1//4) + (-1//12,-5//12) + (-1//4,-1//12) + (-5//12,-5//12) worst split 0.0426 e, moment 2.54 pp, twin 0.65%
+BEST_OF_SIZE c56 5 stars (n = 10, peak 38.9 GB): (-1//16,-1//16) + (-1//16,-7//16) + (-5//16,-3//16) + (-7//16,-3//16) + (-7//16,-7//16) worst split 0.0247 e, moment 1.76 pp, twin 0.56%
+BEST_OF_SIZE c56 6 stars (n = 12, peak 46.2 GB): (-1//12,-1//12) + (-1//12,-1//4) + (-1//4,-1//4) + (-5//12,-1//12) + (-5//12,-1//4) + (-5//12,-5//12) worst split 0.0101 e, moment 1.00 pp, twin 0.52%
+SET_A c56: (-1//12,-1//12) + (-1//12,-1//4) + (-1//4,-1//4) + (-5//12,-1//12) + (-5//12,-1//4) + (-5//12,-5//12) from shifted 6x6, 6 stars (n = 12, peak 46.2 GB), worst split 0.0101 e, worst moment 1.00 pp, twin 0.52%, gate K FAIL
+    nominal      split 0.0001 e  moment 0.24 pp  twin 0.10%
+    U-20%        split 0.0073 e  moment 1.00 pp  twin 0.52%
+    U+20%        split 0.0014 e  moment 0.17 pp  twin 0.00%
+    x=0.12       split 0.0070 e  moment 0.43 pp  twin 0.00%
+    x=0.18       split 0.0101 e  moment 0.89 pp  twin 0.10%
+    sigma=0.005  split 0.0071 e  moment 0.53 pp  twin 0.10%
+SET_B c56: (0//1,-1//5) + (0//1,-2//5) + (-1//5,0//1) + (-1//5,-1//5) + (-2//5,-1//5) + (-2//5,-2//5) from 5x5, 6 stars (n = 12, peak 46.2 GB), worst split 0.0147 e, worst moment 1.51 pp, twin 1.99%, gate K FAIL
+    nominal      split 0.0004 e  moment 0.59 pp  twin 0.63%
+    U-20%        split 0.0067 e  moment 1.51 pp  twin 1.99%
+    U+20%        split 0.0006 e  moment 0.25 pp  twin 0.23%
+    x=0.12       split 0.0003 e  moment 0.33 pp  twin 0.43%
+    x=0.18       split 0.0138 e  moment 1.37 pp  twin 0.73%
+    sigma=0.005  split 0.0147 e  moment 1.13 pp  twin 0.61%
+START_CHECK c56 set A: dense-mesh start changes the split by 1.38e-10 e
+START_CHECK c56 set B: dense-mesh start changes the split by 1.30e-10 e
+MESH c56   shifted 2x2  1 stars: doped ↑/↓ 1.0000/0.2000  M/Zn -0.2000  next -10.65%  up  +8.29%  error: split 0.3078 e, moments 15.98 pp (worst 0.3305 e, 16.79 pp)
+MESH c56   2x2          4 stars: doped ↑/↓ 0.5207/0.6793  M/Zn -1.1585  next  +7.24%  up -18.56%  error: split 0.1715 e, moments 10.87 pp (worst 0.2381 e, 13.04 pp)
+MESH c56   shifted 4x4  4 stars: doped ↑/↓ 0.7404/0.4596  M/Zn -0.7193  next  +0.30%  up  -4.95%  error: split 0.0481 e, moments 2.74 pp (worst 0.0760 e, 3.79 pp)
+MESH c56   4x4          9 stars: doped ↑/↓ 0.6753/0.5247  M/Zn -0.8494  next  +2.58%  up  -8.84%  error: split 0.0169 e, moments 1.15 pp (worst 0.0350 e, 2.36 pp)
+MESH c56   shifted 6x6  9 stars: doped ↑/↓ 0.6948/0.5052  M/Zn -0.8105  next  +2.03%  up  -7.57%  error: split 0.0025 e, moments 0.12 pp (worst 0.0079 e, 0.59 pp)
+
+==== c112: 16 Cu, in-plane lattice [4 0; 0 4]; DFT symmetries twin 32, Zn 4; in-plane point group 4 ====
+REF c112  nominal      shifted 18x18: doped ↑/↓ 1.3384/1.0616  M/Zn -0.7231  next  +5.08%  far  -4.76%  up  -2.20%  twin |m| 0.6200  (3 s)
+REF c112  U-20%        shifted 18x18: doped ↑/↓ 1.3393/1.0607  M/Zn -0.7213  next  +5.65%  far  -4.06%  up  -4.34%  twin |m| 0.5274  (3 s)
+REF c112  U+20%        shifted 18x18: doped ↑/↓ 1.3371/1.0629  M/Zn -0.7259  next  +3.95%  far  -4.66%  up  -1.39%  twin |m| 0.6792  (3 s)
+REF c112  x=0.12       shifted 18x18: doped ↑/↓ 1.0335/0.8865  M/Zn -0.8530  next  +5.40%  far  -2.64%  up  -2.47%  twin |m| 0.6649  (3 s)
+REF c112  x=0.18       shifted 18x18: doped ↑/↓ 1.5724/1.3076  M/Zn -0.7352  next  +6.17%  far  -5.50%  up  -3.65%  twin |m| 0.5735  (3 s)
+REF c112  sigma=0.005  shifted 18x18: doped ↑/↓ 1.3169/1.0831  M/Zn -0.7662  next  +5.45%  far  -4.23%  up  -2.66%  twin |m| 0.6203  (3 s)
+REF_CHECK c112 shifted 27x27 against 18x18: split 0.0000 e, moments 0.000 pp, twin 0.000%
+CANDIDATES c112: 77 sets of 1-1 stars (n ≤ 2, predicted peak ≤ 32 GB) from 12 meshes
+NOMINAL c112 done in 3 s
+BEST_OF_SIZE c112 1 stars (n =  2, peak 31.6 GB): (-5//12,-5//12)                                            worst split 0.0440 e, moment 2.58 pp, twin 6.94%
+SET_A c112: (-5//12,-5//12) from shifted 6x6, 1 stars (n = 2, peak 31.6 GB), worst split 0.0440 e, worst moment 2.58 pp, twin 6.94%, gate K FAIL
+    nominal      split 0.0388 e  moment 1.88 pp  twin 1.53%
+    U-20%        split 0.0290 e  moment 2.08 pp  twin 6.94%
+    U+20%        split 0.0440 e  moment 2.41 pp  twin 0.14%
+    x=0.12       split 0.0157 e  moment 2.33 pp  twin 1.10%
+    x=0.18       split 0.0185 e  moment 2.58 pp  twin 2.11%
+    sigma=0.005  split 0.0160 e  moment 1.92 pp  twin 1.55%
+SET_B c112: (-7//16,-7//16) from shifted 8x8, 1 stars (n = 2, peak 31.6 GB), worst split 0.0380 e, worst moment 4.65 pp, twin 7.57%, gate K FAIL
+    nominal      split 0.0303 e  moment 2.96 pp  twin 1.69%
+    U-20%        split 0.0105 e  moment 2.31 pp  twin 7.57%
+    U+20%        split 0.0380 e  moment 3.46 pp  twin 0.17%
+    x=0.12       split 0.0229 e  moment 3.08 pp  twin 1.24%
+    x=0.18       split 0.0141 e  moment 4.65 pp  twin 2.29%
+    sigma=0.005  split 0.0110 e  moment 2.17 pp  twin 1.68%
+START_CHECK c112 set A: dense-mesh start changes the split by 2.23e-11 e
+START_CHECK c112 set B: dense-mesh start changes the split by 2.50e-11 e
+MESH c112  shifted 2x2  2 stars: doped ↑/↓ 1.2163/1.1837  M/Zn -0.9674  next  +7.04%  up  -4.82%  error: split 0.1221 e, moments 3.20 pp (worst 0.1374 e, 3.95 pp)
+MESH c112  2x2          3 stars: doped ↑/↓ 1.4550/0.9450  M/Zn -0.4900  next  +2.61%  up  -0.19%  error: split 0.1165 e, moments 3.57 pp (worst 0.1520 e, 5.55 pp)
+MESH c112  shifted 4x4  6 stars: doped ↑/↓ 1.3416/1.0584  M/Zn -0.7168  next  +5.01%  up  -2.09%  error: split 0.0032 e, moments 0.10 pp (worst 0.0895 e, 2.16 pp)
+KSET_DESIGN_DONE D:\OneDrive - MIPA UNPAD\Folder 2026\Research-Project\With-Daffa\02_dftk\ecco_zn_dilute\results\b5\ksets.toml
+exit=0

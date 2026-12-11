@@ -1,0 +1,89 @@
+LAUNCH C:\Users\x-user\AppData\Local\Microsoft\WindowsApps\julia.exe +1.13.3 --startup-file=no --threads=16 --heap-size-hint=42G --project=D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\env_i9 D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b5\solver_trial.jl twin afm
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+SOLVER_TRIAL id=trial_twin_kA_2a5f7f0f2867d9f7_afm warm=data\b5\checkpoint_c112_twin_kA_t003.jld2 min_Δρ_of_seed=6.597137839271797e-7
+START id=trial_twin_kA_2a5f7f0f2867d9f7_afm cell=c112 zn=false mesh=kA N=1042.4 nk=2 nsym=32 fft=(192, 192, 80) 2026-11-20T20:46:57.151
+CODE D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=Any[]
+SETTINGS U_eV=7 Ecut_Ha=40.0 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.416667, -0.416667, 0.0]] kweights=[1.0]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c112_twin_kA_t003.jld2 N -> 1042.4
+AFM_TRANSLATION fft_shift=(48, 0, 0) order=4 Cu_sites=16
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -5402.485580000                   -5.30    0.000    8.496   0.30   59.0    1.61h
+RSS_GiB 54.35
+STEP_WALL_S 5835.3 FREE_GiB 43.3
+AFM_DEFECT iteration=1 density=1.221478764e-11 Hubbard=1.395363745e-12 raw_M=7.636409243e-13
+JOINT_RES iteration=1 density=4.994641e-06 Hubbard=4.416623e-06
+  2   -5402.485580000      -10.90       -5.37   -0.000    8.496   0.30    9.0    1396s
+RSS_GiB 54.35
+STEP_WALL_S 1388.6 FREE_GiB 40.7
+AFM_DEFECT iteration=2 density=3.197263314e-12 Hubbard=7.584381221e-13 raw_M=-1.858278461e-13
+JOINT_RES iteration=2 density=4.265733e-06 Hubbard=3.406053e-06
+  3   -5402.485580000      -10.13       -5.59   -0.000    8.496   0.30    7.0    1171s
+RSS_GiB 54.35
+STEP_WALL_S 1170.7 FREE_GiB 39.0
+AFM_DEFECT iteration=3 density=1.790376005e-10 Hubbard=8.230088051e-12 raw_M=-3.562356503e-13
+JOINT_RES iteration=3 density=2.578192e-06 Hubbard=6.723985e-07
+  4   -5402.485580000      -10.30       -5.86   -0.000    8.496   0.30    9.0    1182s
+RSS_GiB 54.35
+STEP_WALL_S 1182.2 FREE_GiB 39.7
+AFM_DEFECT iteration=4 density=1.517752186e-11 Hubbard=1.546323881e-12 raw_M=-2.700379553e-14
+JOINT_RES iteration=4 density=1.392006e-06 Hubbard=1.953258e-07
+  5   -5402.485580000   +  -11.20       -5.93   -0.000    8.496   0.30    6.0     992s
+RSS_GiB 54.35
+STEP_WALL_S 991.8 FREE_GiB 40.2
+AFM_DEFECT iteration=5 density=4.916801111e-12 Hubbard=3.531015814e-13 raw_M=-1.779469520e-13
+JOINT_RES iteration=5 density=1.178713e-06 Hubbard=1.729728e-07
+  6   -5402.485580000      -11.74       -6.03   -0.000    8.496   0.30    6.0    1022s
+RSS_GiB 54.35
+STEP_WALL_S 1022.0 FREE_GiB 39.7
+AFM_DEFECT iteration=6 density=4.411384691e-12 Hubbard=4.093508240e-13 raw_M=-1.679375179e-13
+JOINT_RES iteration=6 density=9.311819e-07 Hubbard=1.116411e-07
+  7   -5402.485580000   +  -11.26       -6.29   -0.000    8.496   0.30    8.0    1120s
+RSS_GiB 54.35
+STEP_WALL_S 1120.4 FREE_GiB 39.6
+AFM_DEFECT iteration=7 density=8.676185874e-12 Hubbard=5.821980572e-13 raw_M=-1.851348935e-13
+JOINT_RES iteration=7 density=5.183164e-07 Hubbard=5.299014e-08
+  8   -5402.485580000   +  -11.34       -6.41    0.000    8.496   0.30    6.0    1013s
+RSS_GiB 54.35
+STEP_WALL_S 1012.5 FREE_GiB 39.6
+AFM_DEFECT iteration=8 density=2.666100371e-12 Hubbard=2.191380777e-13 raw_M=1.993532151e-14
+JOINT_RES iteration=8 density=3.933226e-07 Hubbard=4.127016e-08
+  9   -5402.485580000   +  -11.56       -6.86    0.000    8.496   0.30    9.0    1293s
+RSS_GiB 54.35
+STEP_WALL_S 1293.3 FREE_GiB 24.8
+AFM_DEFECT iteration=9 density=2.660816888e-12 Hubbard=3.133078685e-13 raw_M=1.901967571e-13
+JOINT_RES iteration=9 density=1.393692e-07 Hubbard=7.044169e-09
+ 10   -5402.485580000   +  -11.74       -6.96    0.000    8.496   0.30    7.0    1061s
+RSS_GiB 54.35
+STEP_WALL_S 1061.1 FREE_GiB 37.5
+AFM_DEFECT iteration=10 density=9.208470344e-13 Hubbard=6.288700985e-14 raw_M=1.747203833e-13
+JOINT_RES iteration=10 density=1.107309e-07 Hubbard=6.911467e-09
+ 11   -5402.485580000      -11.34       -7.51   -0.000    8.496   0.30    8.0    1173s
+RSS_GiB 54.35
+STEP_WALL_S 1172.4 FREE_GiB 26.3
+AFM_DEFECT iteration=11 density=1.520322370e-12 Hubbard=1.540142977e-13 raw_M=-4.096683527e-14
+JOINT_RES iteration=11 density=3.063048e-08 Hubbard=1.974935e-09
+ 12   -5402.485580000   +  -11.14       -8.21    0.000    8.496   0.30    6.0     990s
+RSS_GiB 54.35
+STEP_WALL_S 990.5 FREE_GiB 39.3
+AFM_DEFECT iteration=12 density=1.039217527e-12 Hubbard=1.076381267e-13 raw_M=1.784923696e-13
+JOINT_RES iteration=12 density=6.153529e-09 Hubbard=5.956211e-10
+RSS_GiB 54.35
+STEP_WALL_S 8.1 FREE_GiB 38.4
+VERIFY_STANDARD_SCF trial_twin_kA_2a5f7f0f2867d9f7_afm tol=1.0e-7 maxiter=1
+RELEASE_RAW density=1.630111082e-08 Hubbard=1.235468259e-08
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -5402.485580000                   -7.79    0.000    8.496   0.30    5.0     848s
+RSS_GiB 54.35
+STEP_WALL_S 864.0 FREE_GiB 40.6
+RSS_GiB 54.35
+STEP_WALL_S 7.2 FREE_GiB 39.6
+VERIFY_RESULT converged=true Hubbard_change=1.2354682585260669e-8
+RESULT id=trial_twin_kA_2a5f7f0f2867d9f7_afm E=-5402.485580000133 M=0.000000 |M|=8.4955 EF=0.253904358 residual=1.630e-08 time_s=19119 maxrss=54.4
+FINISH id=trial_twin_kA_2a5f7f0f2867d9f7_afm maxrss_GiB=54.35272216796875 2026-11-21T02:05:38.456

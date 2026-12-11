@@ -1,0 +1,19 @@
+julia 1.13.3
+DFTK <repo>\DFTK.jl-ecco
+commit 17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb
+Status `<repo>\02_dftk\ecco_zn_dilute\env_i9\Project.toml`
+  [acf6eb54] DFTK v0.8.2 `..\..\..\DFTK.jl-ecco`
+  [8bb1440f] DelimitedFiles v1.9.1
+  [033835bb] JLD2 v0.6.7
+  [5751a51d] PseudoPotentialData v0.3.2
+⌃ [90137ffa] StaticArrays v1.9.23
+  [10745b16] Statistics v1.11.5
+  [1986cc42] Unitful v1.29.0
+  [a7773ee8] UnitfulAtomic v1.0.0
+  [ade2ca70] Dates v1.11.0
+  [37e2e46d] LinearAlgebra v1.13.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.0.0
+  [fa267f1f] TOML v1.0.3
+Info Packages marked with ⌃ have new versions available and may be upgradable.

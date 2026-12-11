@@ -1,0 +1,6 @@
+ordinary_tolerance = 1.0e-8
+Hubbard_change = 1.2298599612444414e-8
+id = "regress_i9_c28_twin_k3x3x1_t003"
+ordinary_scf_converged = true
+ordinary_density_residual = 6.8277611200786885e-9
+ordinary_iterations = 1

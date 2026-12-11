@@ -1,0 +1,25 @@
+options = ["afm_translation=true", "tol=1e-8", "hubbard_tol=1e-9", "verify_maxiter=1", "verify_release=true", "verify_tol=1e-7", "release_limit=1e-7", "verify_hubbard_change=1e-7", "warm=data/b5/seed_c112_twin_kA_t003_afm.jld2", "diagtol_first=1e-10", "id=memtest_c112_twin_kA_gc", "maxiter=1", "gc_kblocks=true"]
+exit_code = 1
+c126_predicted_commit_GiB = 64.36451268196106
+date = "2026-11-30T00:12:39.788"
+commit_limit_GiB = 95.7742691040039
+kblock_lines = ["KBLOCK_START block=1 free_GiB=35.4 maxrss_GiB=14.77", "KBLOCK_END block=1 iterations=75 free_GiB=36.9 maxrss_GiB=26.04 gc_s=0.5", "KBLOCK_START block=2 free_GiB=5.2 maxrss_GiB=44.62", "KBLOCK_END block=2 iterations=51 free_GiB=34.9 maxrss_GiB=44.62 gc_s=0.3"]
+out_of_memory = false
+baseline = "production AFM step 1, 2026-11-23: 49.66 GiB working set, 65.67 GiB commit, 0.1 GiB free; solver trial 2026-11-20 (42G hint): 54.35 GiB"
+commit_headroom_at_start_GiB = 73.4677505493164
+c126_predicted_working_set_GiB = 56.476540982723236
+probe_limit_GiB = 52.0
+u_ratio_c126 = 1.265625
+affinity = "0xFFFF"
+heap_size_hint = "42G"
+source_id = "c112_twin_kA_t003"
+step_wall_s = [5420.7, 8.0]
+threads = 16
+first_step_completed = true
+id = "memtest_c112_twin_kA_gc"
+min_free_GiB = 7.306545257568359
+working_set_maybe_trimmed = false
+verdict = "NO-GO"
+peak_working_set_GiB = 44.62343978881836
+elapsed_s = 5812.0
+peak_commit_GiB = 50.85591125488281

@@ -1,0 +1,267 @@
+2026-11-13 10:21:49  PHASE0 begin; setting Dict{String, Any}("fft_threads" => 1, "affinity" => "", "heap_size_hint" => "", "source" => "default (no benchmark yet)", "threads" => 16); logical processors 32, RAM 63.8 GB, CPU 13th Gen Intel(R) Core(TM) i9-13900K
+2026-11-13 10:21:49  PROCESSORS hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)
+2026-11-13 10:21:53  VERSIONS
+julia 1.13.3
+DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco
+commit 17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb
+Status `D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9\Project.toml`
+  [acf6eb54] DFTK v0.8.2 `..\..\..\DFTK.jl-ecco`
+  [8bb1440f] DelimitedFiles v1.9.1
+  [033835bb] JLD2 v0.6.7
+  [5751a51d] PseudoPotentialData v0.3.2
+⌃ [90137ffa] StaticArrays v1.9.23
+  [10745b16] Statistics v1.11.5
+  [1986cc42] Unitful v1.29.0
+  [a7773ee8] UnitfulAtomic v1.0.0
+  [ade2ca70] Dates v1.11.0
+  [37e2e46d] LinearAlgebra v1.13.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.0.0
+  [fa267f1f] TOML v1.0.3
+Info Packages marked with ⌃ have new versions available and may be upgradable.
+
+2026-11-13 10:22:01  CHECK b2r/sizing.jl reproduces b2r_sizing.csv: pass
+2026-11-13 10:22:08  CHECK b4/sizing_b4.jl reproduces b4_sizing.csv: pass
+2026-11-13 10:27:52  CHECK b4/test_series_analysis.jl: pass
+2026-11-13 10:34:49  CHECK b5/test_explicit_k.jl c28: pass
+2026-11-13 10:53:00  CHECK b5/test_explicit_k.jl c56: pass
+2026-11-13 10:53:10  CHECK b5/sizing_b5.jl: written
+2026-11-13 10:53:10  START regress_i9_c28_twin_k3x3x1_t003 threads=16 affinity=none predicted peak 9.7 GB
+2026-11-13 11:17:11  DONE regress_i9_c28_twin_k3x3x1_t003
+2026-11-13 11:17:11  CHECK regression: pass Dict{String, Any}("maxrss_GiB" => "6.936847686767578", "pass" => true, "nk" => "8", "iterations" => "13", "nsym" => "8", "dEF_Ha" => 3.5506969586762693e-10, "dMabs_muB" => 7.250156031091137e-10, "elapsed_s" => "1369.518000125885", "dE_Ha" => 3.433342499192804e-11, "fft" => "90x90x80")
+2026-11-13 11:17:11  PHASE0 end: all checks pass
+2026-11-13 11:17:15  BENCH processors: hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)
+2026-11-13 11:17:15  BENCH P8_one_per_core threads=8 affinity=0x5555
+2026-11-13 11:38:05  BENCH P16_hyperthreads threads=16 affinity=0xFFFF
+2026-11-13 11:57:55  BENCH all24 threads=24 affinity=none
+2026-11-13 12:18:07  BENCH all32 threads=32 affinity=none
+2026-11-13 12:38:19  BENCH best single setting so far: P16_hyperthreads (1011.8 s)
+2026-11-13 12:38:27  BENCH two jobs at once: P-cores (0xFFFF) and E-cores (0xFFFF0000, 16 threads)
+2026-11-13 13:35:03  BENCH chosen setting written to results/b5/machine.toml: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-13 13:35:04    P8_one_per_core    threads  8 fft  1 affinity 0x5555     heap none step1   954.8 s step2   108.0 s total  1065.9 s maxrss  17.0 GiB
+2026-11-13 13:35:04    P16_hyperthreads   threads 16 fft  1 affinity 0xFFFF     heap none step1   902.3 s step2   106.4 s total  1011.8 s maxrss  16.3 GiB
+2026-11-13 13:35:04    all24              threads 24 fft  1 affinity none       heap none step1   920.8 s step2   108.2 s total  1032.2 s maxrss  17.9 GiB
+2026-11-13 13:35:04    all32              threads 32 fft  1 affinity none       heap none step1   919.3 s step2   108.8 s total  1031.2 s maxrss  17.4 GiB
+2026-11-13 13:35:04    pair_P             threads 16 fft  1 affinity 0xFFFF     heap none step1  1336.0 s step2   172.4 s total  1512.7 s maxrss  17.3 GiB
+2026-11-13 13:35:04    pair_E             threads 16 fft  1 affinity 0xFFFF0000 heap none step1  1655.1 s step2   130.9 s total  1791.4 s maxrss  16.4 GiB
+2026-11-13 13:35:04    best_heap12G       threads 16 fft  1 affinity 0xFFFF     heap 12G  step1   922.7 s step2   106.6 s total  1032.4 s maxrss  17.0 GiB
+2026-11-13 13:35:07  RUN b5a  setting: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-13 13:35:07  START c56_twin_kA_t003 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-13 22:34:20  DONE c56_twin_kA_t003
+2026-11-13 22:34:20  START c56_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-14 23:52:36  DONE c56_zn1_kA_t003
+2026-11-14 23:52:36  ANALYSIS c56_zn1_kA_t003
+2026-11-15 00:34:36  ANALYSIS_DONE c56_zn1_kA_t003
+2026-11-15 00:34:36  START c56_twin_kB_t003 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-15 10:17:26  DONE c56_twin_kB_t003
+2026-11-15 10:17:26  START c56_zn1_kB_t003 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-16 09:07:30  DONE c56_zn1_kB_t003
+2026-11-16 09:07:30  ANALYSIS c56_zn1_kB_t003
+2026-11-16 09:40:36  ANALYSIS_DONE c56_zn1_kB_t003
+2026-11-16 09:40:36  MEMORY c28_twin_k6x6x2_t003 needs 49.8 + 4 GB, 52.3 GB free: starting anyway (owner's rule: 14.0 of 63.8 GB stay for Windows, which compacts its own use)
+2026-11-16 09:40:36  START c28_twin_k6x6x2_t003 threads=16 affinity=0xFFFF predicted peak 49.8 GB
+2026-11-16 14:16:48  DONE c28_twin_k6x6x2_t003
+2026-11-16 14:16:48  MEMORY c28_zn1_k6x6x2_t003 needs 49.8 + 4 GB, 52.4 GB free: starting anyway (owner's rule: 14.0 of 63.8 GB stay for Windows, which compacts its own use)
+2026-11-16 14:16:48  START c28_zn1_k6x6x2_t003 threads=16 affinity=0xFFFF predicted peak 49.8 GB
+2026-11-16 22:27:20  DONE c28_zn1_k6x6x2_t003
+2026-11-16 22:27:20  ANALYSIS c28_zn1_k6x6x2_t003
+2026-11-16 22:52:28  ANALYSIS_DONE c28_zn1_k6x6x2_t003
+2026-11-16 22:52:28  START c28_twin_k3x3x1_t003_E50 threads=16 affinity=0xFFFF predicted peak 12.6 GB
+2026-11-17 01:05:37  DONE c28_twin_k3x3x1_t003_E50
+2026-11-17 01:05:37  START c28_zn1_k3x3x1_t003_E50 threads=16 affinity=0xFFFF predicted peak 12.6 GB
+2026-11-17 02:51:08  DONE c28_zn1_k3x3x1_t003_E50
+2026-11-17 02:51:08  ANALYSIS c28_zn1_k3x3x1_t003_E50
+2026-11-17 02:56:50  ANALYSIS_DONE c28_zn1_k3x3x1_t003_E50
+2026-11-17 02:56:50  START c28_twin_k3x3x1_t003_U5 threads=16 affinity=0xFFFF predicted peak 9.7 GB
+2026-11-17 03:59:53  DONE c28_twin_k3x3x1_t003_U5
+2026-11-17 03:59:53  START c28_zn1_k3x3x1_t003_U5 threads=16 affinity=0xFFFF predicted peak 9.7 GB
+2026-11-17 05:08:34  DONE c28_zn1_k3x3x1_t003_U5
+2026-11-17 05:08:34  ANALYSIS c28_zn1_k3x3x1_t003_U5
+2026-11-17 05:12:50  ANALYSIS_DONE c28_zn1_k3x3x1_t003_U5
+2026-11-17 05:12:50  START c28_twin_k3x3x1_t003_U9 threads=16 affinity=0xFFFF predicted peak 9.7 GB
+2026-11-17 06:03:27  DONE c28_twin_k3x3x1_t003_U9
+2026-11-17 06:03:27  START c28_zn1_k3x3x1_t003_U9 threads=16 affinity=0xFFFF predicted peak 9.7 GB
+2026-11-17 07:19:37  DONE c28_zn1_k3x3x1_t003_U9
+2026-11-17 07:19:37  ANALYSIS c28_zn1_k3x3x1_t003_U9
+2026-11-17 07:23:53  ANALYSIS_DONE c28_zn1_k3x3x1_t003_U9
+2026-11-17 07:23:53  START c56_twin_k4x4x1s_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-17 12:59:04  RUN b5a  setting: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-17 12:59:04  SKIP c56_twin_kA_t003 (accepted)
+2026-11-17 12:59:04  SKIP c56_zn1_kA_t003 (accepted)
+2026-11-17 12:59:04  SKIP c56_twin_kB_t003 (accepted)
+2026-11-17 12:59:04  SKIP c56_zn1_kB_t003 (accepted)
+2026-11-17 12:59:04  SKIP c28_twin_k6x6x2_t003 (accepted)
+2026-11-17 12:59:04  SKIP c28_zn1_k6x6x2_t003 (accepted)
+2026-11-17 12:59:04  SKIP c28_twin_k3x3x1_t003_E50 (accepted)
+2026-11-17 12:59:04  SKIP c28_zn1_k3x3x1_t003_E50 (accepted)
+2026-11-17 12:59:04  SKIP c28_twin_k3x3x1_t003_U5 (accepted)
+2026-11-17 12:59:04  SKIP c28_zn1_k3x3x1_t003_U5 (accepted)
+2026-11-17 12:59:04  SKIP c28_twin_k3x3x1_t003_U9 (accepted)
+2026-11-17 12:59:04  SKIP c28_zn1_k3x3x1_t003_U9 (accepted)
+2026-11-17 12:59:04  START c56_twin_k4x4x1s_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-17 16:06:56  DONE c56_twin_k4x4x1s_t003
+2026-11-17 16:06:56  START c56_zn1_k4x4x1s_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-18 03:09:30  FAILED c56_zn1_k4x4x1s_t003 (see logs/b5/jobs/c56_zn1_k4x4x1s_t003.log)
+2026-11-18 03:09:30  START c56_twin_kA_t005 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-18 09:37:08  DONE c56_twin_kA_t005
+2026-11-18 09:37:08  START c56_zn1_kA_t005 threads=16 affinity=0xFFFF predicted peak 46.2 GB
+2026-11-19 06:01:51  DONE c56_zn1_kA_t005
+2026-11-19 06:01:51  ANALYSIS c56_zn1_kA_t005
+2026-11-19 06:53:31  ANALYSIS_DONE c56_zn1_kA_t005
+2026-11-19 06:53:31  RUN_END failed: c56_zn1_k4x4x1s_t003
+2026-11-19 06:53:34  PROBE c112_twin_kA_t003: 3 SCF steps (the checkpoint is kept and the real run continues from it)
+2026-11-19 08:31:23  PROBE c112_twin_kA_t003: peak RSS 52.7 GiB (limit 52), slowest later step 1303 s (limit 1800): NO-GO
+2026-11-19 08:31:41  TABLE results/b5/finite_size.csv
+2026-11-19 08:31:44  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261119_0831.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-19 08:31:46  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261119_0831.tar.gz (2.7 MB). Extract it in the folder that holds 02_dftk.
+2026-11-19 08:33:51  RUN b5a  setting: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-19 08:33:51  SKIP c56_twin_kA_t003 (accepted)
+2026-11-19 08:33:51  SKIP c56_zn1_kA_t003 (accepted)
+2026-11-19 08:33:51  SKIP c56_twin_kB_t003 (accepted)
+2026-11-19 08:33:51  SKIP c56_zn1_kB_t003 (accepted)
+2026-11-19 08:33:51  SKIP c28_twin_k6x6x2_t003 (accepted)
+2026-11-19 08:33:51  SKIP c28_zn1_k6x6x2_t003 (accepted)
+2026-11-19 08:33:51  SKIP c28_twin_k3x3x1_t003_E50 (accepted)
+2026-11-19 08:33:51  SKIP c28_zn1_k3x3x1_t003_E50 (accepted)
+2026-11-19 08:33:51  SKIP c28_twin_k3x3x1_t003_U5 (accepted)
+2026-11-19 08:33:51  SKIP c28_zn1_k3x3x1_t003_U5 (accepted)
+2026-11-19 08:33:51  SKIP c28_twin_k3x3x1_t003_U9 (accepted)
+2026-11-19 08:33:51  SKIP c28_zn1_k3x3x1_t003_U9 (accepted)
+2026-11-19 08:33:51  SKIP c56_twin_k4x4x1s_t003 (accepted)
+2026-11-19 08:33:51  START c56_zn1_k4x4x1s_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-19 13:36:18  FAILED c56_zn1_k4x4x1s_t003 (see logs/b5/jobs/c56_zn1_k4x4x1s_t003.log)
+2026-11-19 13:36:18  SKIP c56_twin_kA_t005 (accepted)
+2026-11-19 13:36:18  SKIP c56_zn1_kA_t005 (accepted)
+2026-11-19 13:36:18  RUN_END failed: c56_zn1_k4x4x1s_t003
+2026-11-19 13:36:33  TABLE results/b5/finite_size.csv
+2026-11-19 13:36:37  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261119_1336.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-19 13:36:37  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261119_1336.tar.gz (2.7 MB). Extract it in the folder that holds 02_dftk.
+2026-11-19 15:45:05  RUN b5b  setting: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-19 15:45:05  START c112_twin_kA_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-20 08:26:18  TABLE results/b5/finite_size.csv
+2026-11-20 08:26:21  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261120_0826.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-20 08:26:22  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261120_0826.tar.gz (2.7 MB). Extract it in the folder that holds 02_dftk.
+2026-11-20 08:26:41  RUN b5b with the owner's tolerance of 2026-11-20 (joint density and Hubbard residuals below 1e-6; logs/b5/DEVIATIONS_i9.md)  overrides: tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4  setting: Dict{String, Any}("c56_step2_s" => "106.4", "source" => "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB", "pair_P_alone_total_s" => 1011.8, "pair_P_total_s" => 1512.7, "second_job_on_E_cores" => false, "e_core_mask" => "0xFFFF0000", "fft_threads" => 1, "affinity" => "0xFFFF", "heap_size_hint" => "", "pair_E_total_s" => 1791.4, "threads" => 16, "e_core_threads" => 16, "processors" => "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)")
+2026-11-20 08:26:42  START c112_twin_kA_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-20 14:49:43  FAILED c112_twin_kA_t003 (see logs/b5/jobs/c112_twin_kA_t003.log)
+2026-11-20 14:49:43  SKIP c112_zn1_kA_t003 (its twin failed)
+2026-11-20 14:49:43  SKIP c112_twin_kB_t003 and c112_zn1_kB_t003 (the set B twin starts from the set A twin)
+2026-11-20 14:49:43  RUN_END failed: c112_twin_kA_t003
+2026-11-20 14:50:05  TABLE results/b5/finite_size.csv
+2026-11-20 14:50:09  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261120_1450.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-20 14:50:10  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261120_1450.tar.gz (2.7 MB). Extract it in the folder that holds 02_dftk.
+2026-11-23 13:32:42  RUN b5b AFM twins afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 heap=42G; Zn tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4
+2026-11-23 13:32:42  MEMORY AFM peak RSS 54.35 GiB leaves 9.42 GiB of 63.77 GiB physical (required 5.00 GiB)
+2026-11-23 13:32:43  MEMORY Windows commit headroom 78.92 GiB (limit 95.77, in use 16.86); AFM worker needs 62.35 GiB
+2026-11-23 13:32:43  SEED data/b5/seed_c112_twin_kA_t003_afm.jld2 SHA-256 ok
+2026-11-23 13:32:43  ARCHIVE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c112_twin_kA_t003.jld2 -> D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/b5b_tol_20261120\checkpoint_c112_twin_kA_t003.jld2
+2026-11-23 13:32:43  ARCHIVE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\unverified_c112_twin_kA_t003.jld2 -> D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/b5b_tol_20261120\unverified_c112_twin_kA_t003.jld2
+2026-11-23 13:32:43  ARCHIVE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\verification_c112_twin_kA_t003.toml -> D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/b5b_tol_20261120\verification_c112_twin_kA_t003.toml
+2026-11-23 13:32:43  START c112_twin_kA_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-23 16:22:54  DONE c112_twin_kA_t003
+2026-11-23 16:22:54  MEMORY ordinary c112 probe peak RSS 52.72 GiB leaves 11.05 GiB of 63.77 GiB physical (required 5.00 GiB)
+2026-11-23 16:22:54  START c112_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-24 04:42:34  FAILED c112_zn1_kA_t003 (see logs/b5/jobs/c112_zn1_kA_t003.log)
+2026-11-24 04:42:34  MEMORY AFM peak RSS 54.35 GiB leaves 9.42 GiB of 63.77 GiB physical (required 5.00 GiB)
+2026-11-24 04:42:39  MEMORY Windows commit headroom 81.36 GiB (limit 95.77, in use 14.41); AFM worker needs 62.35 GiB
+2026-11-24 04:42:39  START c112_twin_kB_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-24 10:15:45  DONE c112_twin_kB_t003
+2026-11-24 10:15:45  MEMORY ordinary c112 probe peak RSS 52.72 GiB leaves 11.05 GiB of 63.77 GiB physical (required 5.00 GiB)
+2026-11-24 10:15:45  START c112_zn1_kB_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-25 23:28:22  DONE c112_zn1_kB_t003
+2026-11-25 23:28:22  ANALYSIS c112_zn1_kB_t003
+2026-11-26 00:00:09  ANALYSIS_DONE c112_zn1_kB_t003
+2026-11-26 00:00:09  RUN_END failed: c112_zn1_kA_t003
+2026-11-26 00:00:26  TABLE results/b5/finite_size.csv
+2026-11-26 00:00:29  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261126_0000.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-26 00:00:30  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261126_0000.tar.gz (3.9 MB). Extract it in the folder that holds 02_dftk.
+2026-11-26 22:47:57  RUN b5 reseed: c56_zn1_k4x4x1s_t003 from data/b5/seed_c56_zn1_k4x4x1s_t003_trial.jld2, then c112_zn1_kA_t003 from data/b5/scfres_c112_zn1_kB_t003.jld2 tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4
+2026-11-26 22:47:57  SEED c56_zn1_k4x4x1s_t003 <- data/b5/seed_c56_zn1_k4x4x1s_t003_trial.jld2 SHA-256 ok
+2026-11-26 22:47:57  ARCHIVE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c56_zn1_k4x4x1s_t003.jld2 -> D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/reseed_20261126\checkpoint_c56_zn1_k4x4x1s_t003.jld2
+2026-11-26 22:47:57  START c56_zn1_k4x4x1s_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-27 01:00:24  DONE c56_zn1_k4x4x1s_t003
+2026-11-27 01:00:24  ANALYSIS c56_zn1_k4x4x1s_t003
+2026-11-27 01:29:13  ANALYSIS_DONE c56_zn1_k4x4x1s_t003
+2026-11-27 01:29:13  MEMORY ordinary c112 probe peak RSS 52.72 GiB leaves 11.05 GiB of 63.77 GiB physical (required 5.00 GiB)
+2026-11-27 01:29:18  SEED c112_zn1_kA_t003 <- data/b5/scfres_c112_zn1_kB_t003.jld2 SHA-256 ok
+2026-11-27 01:29:18  ARCHIVE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c112_zn1_kA_t003.jld2 -> D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/reseed_20261126\checkpoint_c112_zn1_kA_t003.jld2
+2026-11-27 01:29:18  START c112_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 31.6 GB
+2026-11-27 15:06:35  DONE c112_zn1_kA_t003
+2026-11-27 15:06:35  ANALYSIS c112_zn1_kA_t003
+2026-11-27 15:43:01  ANALYSIS_DONE c112_zn1_kA_t003
+2026-11-27 15:43:01  RUN_END failed: none
+2026-11-27 15:43:23  TABLE results/b5/finite_size.csv
+2026-11-27 15:43:27  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261127_1543.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-11-27 15:43:28  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261127_1543.tar.gz (5.6 MB). Extract it in the folder that holds 02_dftk.
+2026-11-29 22:35:46  SEED data/b5/seed_c112_twin_kA_t003_afm.jld2 SHA-256 ok
+2026-11-29 22:35:46  MEMORY production peak 54.35 GiB leaves 9.42 of 63.77 GiB physical (required 5.0)
+2026-11-29 22:35:47  MEMORY Windows commit headroom 73.47 GiB (limit 95.77); the test needs 66
+2026-11-29 22:35:47  MEMTEST c112_twin_kA_t003 first SCF step as memtest_c112_twin_kA_gc with gc_kblocks=true; production AFM step 1, 2026-11-23: 49.66 GiB working set, 65.67 GiB commit, 0.1 GiB free; solver trial 2026-11-20 (42G hint): 54.35 GiB
+2026-11-29 22:35:47  MEMTEST START memtest_c112_twin_kA_gc pid=29404, log D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5\jobs\memtest_c112_twin_kA_gc.log
+2026-11-30 00:12:39  MEMTEST removed D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_memtest_c112_twin_kA_gc.jld2
+2026-11-30 00:12:40  MEMTEST END exit 1 after 5812 s: peak working set 44.62 GiB, commit 50.86 GiB, min free 7.3 GiB -> c126 predicted 56.5 / 64.4 GiB: NO-GO
+2026-11-30 00:59:17  SEED data/b5/seed_c112_twin_kA_t003_afm.jld2 SHA-256 ok
+2026-11-30 00:59:17  MEMORY production peak 54.35 GiB leaves 9.42 of 63.77 GiB physical (required 5.0)
+2026-11-30 00:59:17  MEMORY Windows commit headroom 73.86 GiB (limit 95.77); the test needs 66
+2026-11-30 00:59:18  MEMTEST c112_twin_kA_t003 first SCF step as memtest_c112_twin_kA_gc with gc_kblocks=true; production AFM step 1, 2026-11-23: 49.66 GiB working set, 65.67 GiB commit, 0.1 GiB free; solver trial 2026-11-20 (42G hint): 54.35 GiB
+2026-11-30 00:59:18  MEMTEST START memtest_c112_twin_kA_gc pid=34960, log D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5\jobs\memtest_c112_twin_kA_gc.log
+2026-11-30 02:36:21  MEMTEST removed D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_memtest_c112_twin_kA_gc.jld2
+2026-11-30 02:36:21  MEMTEST END exit 1 after 5823 s: peak working set 27.92 GiB, commit 33.97 GiB, min free 21.8 GiB -> c126 predicted 35.3 / 43.0 GiB: GO
+2026-11-30 04:57:18  MEMTEST verdict GO; c126 predicted 35.3 GiB working set, 43.0 GiB commit
+2026-11-30 04:57:18  MEMORY c126 as predicted by the memory test: working set 35.34 GiB leaves 28.43 of 63.77 GiB physical (required 5.0)
+2026-11-30 04:57:24  MEMORY Windows commit headroom 73.81 GiB (limit 95.77); c126 as predicted by the memory test needs 42.99 + 5
+2026-11-30 04:57:24  PROBE c126_twin_kA_t003: 3 SCF steps, afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=3 heap=42G
+2026-11-30 04:57:24  PROBE_PID c126_twin_kA_t003 pid=3224, log D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5\jobs\c126_twin_kA_t003.log
+2026-11-30 06:30:11  PROBE c126_twin_kA_t003: 2 steps, peak working set 34.53 GiB (limit 52), commit 40.61 GiB, slowest later step 1127 s (limit 1800), min free 15.2 GiB: INCOMPLETE (fewer than 3 steps; see the job log)
+2026-11-30 09:16:54  MEMTEST verdict GO; c126 predicted 35.3 GiB working set, 43.0 GiB commit
+2026-11-30 09:16:55  MEMORY c126 as predicted by the memory test: working set 35.34 GiB leaves 28.43 of 63.77 GiB physical (required 5.0)
+2026-11-30 09:16:55  MEMORY Windows commit headroom 74.35 GiB (limit 95.77); c126 as predicted by the memory test needs 42.99 + 5
+2026-11-30 09:16:56  PROBE c126_twin_kA_t003: 3 SCF steps, afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=3 heap=42G
+2026-11-30 09:16:56  PROBE_PID c126_twin_kA_t003 pid=34260, log D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5\jobs\c126_twin_kA_t003.log
+2026-11-30 11:15:56  PROBE c126_twin_kA_t003: 4 steps, peak working set 35.58 GiB (limit 52), commit 40.71 GiB, slowest later step 1400 s (limit 1800), min free 12.4 GiB: GO
+2026-11-30 11:18:14  PROBE verdict GO; measured 35.6 GiB working set, 40.7 GiB commit
+2026-11-30 11:18:14  RUN c126: twin afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=60; Zn tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4 gc_kblocks=true; heap=42G
+2026-11-30 11:18:14  MEMORY c126 as measured by the probe: working set 35.58 GiB leaves 28.19 of 63.77 GiB physical (required 5.0)
+2026-11-30 11:18:14  MEMORY Windows commit headroom 71.01 GiB (limit 95.77); c126 as measured by the probe needs 40.71 + 5
+2026-11-30 11:18:15  START c126_twin_kA_t003 threads=16 affinity=0xFFFF predicted peak 39.3 GB
+2026-12-01 00:26:28  DONE c126_twin_kA_t003
+2026-12-01 00:26:28  MEMORY c126 as measured by the probe: working set 35.58 GiB leaves 28.19 of 63.77 GiB physical (required 5.0)
+2026-12-01 00:26:33  MEMORY Windows commit headroom 72.29 GiB (limit 95.77); c126 as measured by the probe needs 40.71 + 5
+2026-12-01 00:26:33  START c126_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 39.3 GB
+2026-12-01 14:58:12  FAILED c126_zn1_kA_t003 (see logs/b5/jobs/c126_zn1_kA_t003.log)
+2026-12-01 14:58:12  RUN_END failed: c126_zn1_kA_t003
+2026-12-01 14:58:35  TABLE results/b5/finite_size.csv
+2026-12-01 14:58:38  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261201_1458.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-12-01 14:58:39  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261201_1458.tar.gz (5.7 MB). Extract it in the folder that holds 02_dftk.
+2026-12-01 15:51:25  PROBE verdict GO; measured 35.6 GiB working set, 40.7 GiB commit
+2026-12-01 15:51:25  RUN c126: twin afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=60; Zn tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4 damping=0.20 anderson_threshold=0.02 gc_kblocks=true; heap=42G
+2026-12-01 15:51:25  MEMORY c126 as measured by the probe: working set 35.58 GiB leaves 28.19 of 63.77 GiB physical (required 5.0)
+2026-12-01 15:51:26  MEMORY Windows commit headroom 68.13 GiB (limit 95.77); c126 as measured by the probe needs 40.71 + 5
+2026-12-01 15:51:26  START c126_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 39.3 GB
+2026-12-02 05:49:37  FAILED c126_zn1_kA_t003 (see logs/b5/jobs/c126_zn1_kA_t003.log)
+2026-12-02 05:49:37  RUN_END failed: c126_zn1_kA_t003
+2026-12-02 05:50:00  TABLE results/b5/finite_size.csv
+2026-12-02 05:50:03  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261202_0550.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-12-02 05:50:04  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261202_0550.tar.gz (5.7 MB). Extract it in the folder that holds 02_dftk.
+2026-12-06 17:34:34  PROBE verdict GO; measured 35.6 GiB working set, 40.7 GiB commit
+2026-12-06 17:34:34  SEED c126_zn1_kA_t003 <- data/b5/seed_c126_zn1_kA_t003_fsm.jld2 SHA-256 ok
+2026-12-06 17:34:34  RUN c126: twin afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=60; Zn tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4 warm=data/b5/seed_c126_zn1_kA_t003_fsm.jld2 diagtol_first=1e-10 damping=0.30 history=20 mixing_reltol=1e-6 mixing_maxiter=40 gc_kblocks=true; heap=42G
+2026-12-06 17:34:34  MEMORY c126 as measured by the probe: working set 35.58 GiB leaves 28.19 of 63.77 GiB physical (required 5.0)
+2026-12-06 17:34:35  MEMORY Windows commit headroom 76.31 GiB (limit 95.77); c126 as measured by the probe needs 40.71 + 5
+2026-12-06 17:34:35  START c126_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 39.3 GB
+2026-12-07 00:38:43  FAILED c126_zn1_kA_t003 (see logs/b5/jobs/c126_zn1_kA_t003.log)
+2026-12-07 00:38:43  RUN_END failed: c126_zn1_kA_t003
+2026-12-07 04:45:40  PROBE verdict GO; measured 35.6 GiB working set, 40.7 GiB commit
+2026-12-07 04:45:40  SEED c126_zn1_kA_t003 <- data/b5/seed_c126_zn1_kA_t003_fsm.jld2 SHA-256 ok; the job continues from its checkpoint D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c126_zn1_kA_t003.jld2
+2026-12-07 04:45:40  RUN c126: twin afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 gc_kblocks=true maxiter=60; Zn tol=1e-7 hubbard_tol=1e-7 verify_tol=5e-6 verify_hubbard_change=1e-4 warm=data/b5/seed_c126_zn1_kA_t003_fsm.jld2 diagtol_first=1e-10 damping=0.30 history=20 mixing_reltol=1e-6 mixing_maxiter=40 maxiter=30 gc_kblocks=true; heap=42G
+2026-12-07 04:45:40  MEMORY c126 as measured by the probe: working set 35.58 GiB leaves 28.19 of 63.77 GiB physical (required 5.0)
+2026-12-07 04:45:41  MEMORY Windows commit headroom 76.07 GiB (limit 95.77); c126 as measured by the probe needs 40.71 + 5
+2026-12-07 04:45:41  START c126_zn1_kA_t003 threads=16 affinity=0xFFFF predicted peak 39.3 GB
+2026-12-07 12:29:20  DONE c126_zn1_kA_t003
+2026-12-07 12:29:20  ANALYSIS c126_zn1_kA_t003
+2026-12-07 13:24:08  ANALYSIS_DONE c126_zn1_kA_t003
+2026-12-07 13:24:08  RUN_END failed: none
+2026-12-07 13:24:35  TABLE results/b5/finite_size.csv
+2026-12-07 13:24:39  PACK `'C:\WINDOWS\System32\tar.exe' -czf 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261207_1324.tar.gz' '--exclude=checkpoint_*' '--exclude=unverified_*' -C 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\' '02_dftk\ecco_zn_dilute\results\b5' '02_dftk\ecco_zn_dilute\logs\b5'`
+2026-12-07 13:24:40  PACK written D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\ecco_b5_results_20261207_1324.tar.gz (6.9 MB). Extract it in the folder that holds 02_dftk.

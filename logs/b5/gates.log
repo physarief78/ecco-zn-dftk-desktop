@@ -1,0 +1,1420 @@
+
+#### 2026-11-19T08:31:27.250  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % shifted 4x4x1               card or model prediction                 +NaN (ref +NaN, tol NaN) missing 
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 100, failed 3
+
+#### 2026-11-19T13:36:21.536  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % shifted 4x4x1               card or model prediction                 +NaN (ref +NaN, tol NaN) missing 
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 100, failed 3
+
+#### 2026-11-20T08:25:59.937  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % shifted 4x4x1               card or model prediction                 +NaN (ref +NaN, tol NaN) missing 
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 100, failed 3
+
+#### 2026-11-20T14:49:46.981  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % shifted 4x4x1               card or model prediction                 +NaN (ref +NaN, tol NaN) missing 
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 100, failed 3
+
+#### 2026-11-26T00:00:13.490  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % shifted 4x4x1               card or model prediction                 +NaN (ref +NaN, tol NaN) missing 
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 112, failed 6
+
+#### 2026-11-27T15:43:04.797  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_k4x4x1s_t003               joint density residual                   +1.32386e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               joint Hubbard residual                   +9.72839e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.10e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_k4x4x1s_t003               Hubbard change in verification           +1.70812e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kA_t003                   joint density residual                   +5.50399e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   joint Hubbard residual                   +4.61602e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 3.71e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kA_t003                   Hubbard change in verification           +6.11948e-06 (ref +0, tol 1e-07) FAIL    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % 4x4x1s − kA                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.1174 e, model +0.0480 e
+B5a  12.5 % 4x4x1s − kB                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.0583 e, model +0.0477 e
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+B5b  c112 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.358576 (ref +0.345729, tol 0.005) FAIL    
+B5b  c112 kA vs kB                      doped electrons, spin up (e)             +2.3582 (ref +2.38482, tol 0.02) FAIL    
+B5b  c112 kA vs kB                      net moment per Zn (μB)                   +1.3164 (ref +1.36963, tol 0.05) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn0_nnn0_3rd0 (μB)             +0.320203 (ref +0.328116, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.205765 (ref +0.194455, tol 0.01) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd0 (μB)             +0.455112 (ref +0.461307, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd2 (μB)             +0.45129 (ref +0.454062, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn1_3rd0 (μB)             +0.404613 (ref +0.405601, tol 0.01) pass    
+B5b  c112 kA vs kB                      aligned Zn − Cu 3d level (eV)            -0.96199 (ref -0.938298, tol 0.05) pass    
+B5b  c112 kA vs kB                      Δq(Zn sphere) (e)                        +0.819462 (ref +0.820651, tol 0.02) pass    
+B5b  c112 kA vs kB                      twin |m(Cu)| (μB)                        +0.358576 (ref +0.360538, tol 0.01) pass    
+B5b  c112 kA model k-error              worst split error (e), model             +0.0440129 (ref +0, tol NaN) report  moments 2.58 pp, twin 6.94 %; Gate K fail
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 133, failed 15
+
+#### 2026-12-01T14:58:16.038  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_k4x4x1s_t003               joint density residual                   +1.32386e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               joint Hubbard residual                   +9.72839e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.10e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_k4x4x1s_t003               Hubbard change in verification           +1.70812e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kA_t003                   joint density residual                   +5.50399e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   joint Hubbard residual                   +4.61602e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 3.71e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kA_t003                   Hubbard change in verification           +6.11948e-06 (ref +0, tol 1e-07) FAIL    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+G1   c126_twin_kA_t003                  joint density residual                   +6.9253e-09 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  joint Hubbard residual                   +6.26646e-10 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 9.18e-09 < 1e-07 after 1 step(s)
+G1   c126_twin_kA_t003                  Hubbard change in verification           +3.00352e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % 4x4x1s − kA                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.1174 e, model +0.0480 e
+B5a  12.5 % 4x4x1s − kB                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.0583 e, model +0.0477 e
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+B5b  c112 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.358576 (ref +0.345729, tol 0.005) FAIL    
+B5b  c112 kA vs kB                      doped electrons, spin up (e)             +2.3582 (ref +2.38482, tol 0.02) FAIL    
+B5b  c112 kA vs kB                      net moment per Zn (μB)                   +1.3164 (ref +1.36963, tol 0.05) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn0_nnn0_3rd0 (μB)             +0.320203 (ref +0.328116, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.205765 (ref +0.194455, tol 0.01) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd0 (μB)             +0.455112 (ref +0.461307, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd2 (μB)             +0.45129 (ref +0.454062, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn1_3rd0 (μB)             +0.404613 (ref +0.405601, tol 0.01) pass    
+B5b  c112 kA vs kB                      aligned Zn − Cu 3d level (eV)            -0.96199 (ref -0.938298, tol 0.05) pass    
+B5b  c112 kA vs kB                      Δq(Zn sphere) (e)                        +0.819462 (ref +0.820651, tol 0.02) pass    
+B5b  c112 kA vs kB                      twin |m(Cu)| (μB)                        +0.358576 (ref +0.360538, tol 0.01) pass    
+B5b  c112 kA model k-error              worst split error (e), model             +0.0440129 (ref +0, tol NaN) report  moments 2.58 pp, twin 6.94 %; Gate K fail
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 137, failed 15
+
+#### 2026-12-02T05:49:40.642  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_k4x4x1s_t003               joint density residual                   +1.32386e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               joint Hubbard residual                   +9.72839e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.10e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_k4x4x1s_t003               Hubbard change in verification           +1.70812e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kA_t003                   joint density residual                   +5.50399e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   joint Hubbard residual                   +4.61602e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 3.71e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kA_t003                   Hubbard change in verification           +6.11948e-06 (ref +0, tol 1e-07) FAIL    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+G1   c126_twin_kA_t003                  joint density residual                   +6.9253e-09 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  joint Hubbard residual                   +6.26646e-10 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 9.18e-09 < 1e-07 after 1 step(s)
+G1   c126_twin_kA_t003                  Hubbard change in verification           +3.00352e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % 4x4x1s − kA                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.1174 e, model +0.0480 e
+B5a  12.5 % 4x4x1s − kB                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.0583 e, model +0.0477 e
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+B5b  c112 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.358576 (ref +0.345729, tol 0.005) FAIL    
+B5b  c112 kA vs kB                      doped electrons, spin up (e)             +2.3582 (ref +2.38482, tol 0.02) FAIL    
+B5b  c112 kA vs kB                      net moment per Zn (μB)                   +1.3164 (ref +1.36963, tol 0.05) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn0_nnn0_3rd0 (μB)             +0.320203 (ref +0.328116, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.205765 (ref +0.194455, tol 0.01) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd0 (μB)             +0.455112 (ref +0.461307, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd2 (μB)             +0.45129 (ref +0.454062, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn1_3rd0 (μB)             +0.404613 (ref +0.405601, tol 0.01) pass    
+B5b  c112 kA vs kB                      aligned Zn − Cu 3d level (eV)            -0.96199 (ref -0.938298, tol 0.05) pass    
+B5b  c112 kA vs kB                      Δq(Zn sphere) (e)                        +0.819462 (ref +0.820651, tol 0.02) pass    
+B5b  c112 kA vs kB                      twin |m(Cu)| (μB)                        +0.358576 (ref +0.360538, tol 0.01) pass    
+B5b  c112 kA model k-error              worst split error (e), model             +0.0440129 (ref +0, tol NaN) report  moments 2.58 pp, twin 6.94 %; Gate K fail
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 137, failed 15
+
+#### 2026-12-07T00:38:46.808  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_k4x4x1s_t003               joint density residual                   +1.32386e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               joint Hubbard residual                   +9.72839e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.10e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_k4x4x1s_t003               Hubbard change in verification           +1.70812e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kA_t003                   joint density residual                   +5.50399e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   joint Hubbard residual                   +4.61602e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 3.71e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kA_t003                   Hubbard change in verification           +6.11948e-06 (ref +0, tol 1e-07) FAIL    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+G1   c126_twin_kA_t003                  joint density residual                   +6.9253e-09 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  joint Hubbard residual                   +6.26646e-10 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 9.18e-09 < 1e-07 after 1 step(s)
+G1   c126_twin_kA_t003                  Hubbard change in verification           +3.00352e-09 (ref +0, tol 1e-07) pass    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % 4x4x1s − kA                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.1174 e, model +0.0480 e
+B5a  12.5 % 4x4x1s − kB                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.0583 e, model +0.0477 e
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+B5b  c112 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.358576 (ref +0.345729, tol 0.005) FAIL    
+B5b  c112 kA vs kB                      doped electrons, spin up (e)             +2.3582 (ref +2.38482, tol 0.02) FAIL    
+B5b  c112 kA vs kB                      net moment per Zn (μB)                   +1.3164 (ref +1.36963, tol 0.05) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn0_nnn0_3rd0 (μB)             +0.320203 (ref +0.328116, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.205765 (ref +0.194455, tol 0.01) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd0 (μB)             +0.455112 (ref +0.461307, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd2 (μB)             +0.45129 (ref +0.454062, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn1_3rd0 (μB)             +0.404613 (ref +0.405601, tol 0.01) pass    
+B5b  c112 kA vs kB                      aligned Zn − Cu 3d level (eV)            -0.96199 (ref -0.938298, tol 0.05) pass    
+B5b  c112 kA vs kB                      Δq(Zn sphere) (e)                        +0.819462 (ref +0.820651, tol 0.02) pass    
+B5b  c112 kA vs kB                      twin |m(Cu)| (μB)                        +0.358576 (ref +0.360538, tol 0.01) pass    
+B5b  c112 kA model k-error              worst split error (e), model             +0.0440129 (ref +0, tol NaN) report  moments 2.58 pp, twin 6.94 %; Gate K fail
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 137, failed 15
+
+#### 2026-12-07T13:24:13  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/gates_b5.jl'`  [ECCO_B5_KEEP_TOTAL_GIB=5, ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+G0   B-Infinite                         explicit_k_c28                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         explicit_k_c56                           +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         regression                               +1 (ref +1, tol 0) pass    fft=90x90x80; nk=8; iterations=13; nsym=8; dEF_Ha=3.5506969586762693e-10; dMabs_muB=7.250156031091137e-10; elapsed_s=1369.518000125885; maxrss_GiB=6.936847686767578; dE_Ha=3.433342499192804e-11
+G0   B-Infinite                         series_analysis_test                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b2r_sizing.csv                    +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b4_sizing.csv                     +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         sizing_b5                                +1 (ref +1, tol 0) pass    
+G0   B-Infinite                         versions                                 +1 (ref +1, tol 0) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint density residual                   +8.06731e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    joint Hubbard residual                   +7.53535e-10 (ref +0, tol 1e-08) pass    
+G1   regress_i9_c28_twin_k3x3x1_t003    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 6.83e-09 < 1e-08 after 1 step(s)
+G1   regress_i9_c28_twin_k3x3x1_t003    Hubbard change in verification           +1.22986e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t003                   joint density residual                   +9.43534e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   joint Hubbard residual                   +3.18506e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.58e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t003                   Hubbard change in verification           +2.24107e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t003                    joint density residual                   +4.5716e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    joint Hubbard residual                   +9.35726e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.18e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t003                    Hubbard change in verification           +2.50659e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kB_t003                   joint density residual                   +9.91043e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   joint Hubbard residual                   +6.98786e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 8.95e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kB_t003                   Hubbard change in verification           +4.1793e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kB_t003                    joint density residual                   +3.4118e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    joint Hubbard residual                   +8.28002e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kB_t003                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.90e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kB_t003                    Hubbard change in verification           +2.59414e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_kA_t005                   joint density residual                   +2.04679e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   joint Hubbard residual                   +7.39606e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_kA_t005                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.22e-09 < 5e-08 after 1 step(s)
+G1   c56_twin_kA_t005                   Hubbard change in verification           +1.49989e-09 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_kA_t005                    joint density residual                   +3.17513e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    joint Hubbard residual                   +9.95312e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_kA_t005                    ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.65e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_kA_t005                    Hubbard change in verification           +3.78929e-08 (ref +0, tol 1e-07) pass    
+G1   c56_twin_k4x4x1s_t003              joint density residual                   +2.07343e-09 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              joint Hubbard residual                   +7.6416e-10 (ref +0, tol 1e-08) pass    
+G1   c56_twin_k4x4x1s_t003              ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.11e-08 < 5e-08 after 1 step(s)
+G1   c56_twin_k4x4x1s_t003              Hubbard change in verification           +1.39893e-08 (ref +0, tol 1e-07) pass    
+G1   c56_zn1_k4x4x1s_t003               joint density residual                   +1.32386e-09 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               joint Hubbard residual                   +9.72839e-10 (ref +0, tol 1e-08) pass    
+G1   c56_zn1_k4x4x1s_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.10e-08 < 5e-08 after 1 step(s)
+G1   c56_zn1_k4x4x1s_t003               Hubbard change in verification           +1.70812e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k6x6x2_t003               joint density residual                   +3.62257e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               joint Hubbard residual                   +7.7147e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k6x6x2_t003               ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.62e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k6x6x2_t003               Hubbard change in verification           +2.18977e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k6x6x2_t003                joint density residual                   +2.9223e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                joint Hubbard residual                   +9.83139e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k6x6x2_t003                ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.08e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k6x6x2_t003                Hubbard change in verification           +1.31892e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint density residual                   +3.25764e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           joint Hubbard residual                   +9.08153e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_E50           ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.30e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_E50           Hubbard change in verification           +7.86017e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint density residual                   +5.31303e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            joint Hubbard residual                   +6.58644e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_E50            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.27e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_E50            Hubbard change in verification           +1.74923e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint density residual                   +1.76737e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            joint Hubbard residual                   +6.53972e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U5            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 7.66e-09 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U5            Hubbard change in verification           +6.99269e-09 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint density residual                   +4.06337e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             joint Hubbard residual                   +7.23077e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U5             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.66e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U5             Hubbard change in verification           +1.63173e-08 (ref +0, tol 1e-07) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint density residual                   +2.45578e-09 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            joint Hubbard residual                   +9.54826e-10 (ref +0, tol 1e-08) pass    
+G1   c28_twin_k3x3x1_t003_U9            ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.25e-08 < 5e-08 after 1 step(s)
+G1   c28_twin_k3x3x1_t003_U9            Hubbard change in verification           +1.38105e-08 (ref +0, tol 1e-07) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint density residual                   +3.92683e-09 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             joint Hubbard residual                   +7.19323e-10 (ref +0, tol 1e-08) pass    
+G1   c28_zn1_k3x3x1_t003_U9             ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.57e-08 < 5e-08 after 1 step(s)
+G1   c28_zn1_k3x3x1_t003_U9             Hubbard change in verification           +5.87604e-09 (ref +0, tol 1e-07) pass    
+G1   c112_twin_kA_t003                  joint density residual                   +7.58008e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  joint Hubbard residual                   +5.9143e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.64e-08 < 1e-07 after 1 step(s)
+G1   c112_twin_kA_t003                  Hubbard change in verification           +1.09228e-08 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kA_t003                   joint density residual                   +5.50399e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   joint Hubbard residual                   +4.61602e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 3.71e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kA_t003                   Hubbard change in verification           +6.11948e-06 (ref +0, tol 1e-07) FAIL    
+G1   c112_twin_kB_t003                  joint density residual                   +2.02189e-09 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  joint Hubbard residual                   +7.62665e-10 (ref +0, tol 1e-08) pass    
+G1   c112_twin_kB_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 2.81e-09 < 1e-07 after 1 step(s)
+G1   c112_twin_kB_t003                  Hubbard change in verification           +3.36727e-09 (ref +0, tol 1e-07) pass    
+G1   c112_zn1_kB_t003                   joint density residual                   +6.60447e-07 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   joint Hubbard residual                   +5.63807e-08 (ref +0, tol 1e-08) FAIL    
+G1   c112_zn1_kB_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.96e-06 < 5e-06 after 1 step(s)
+G1   c112_zn1_kB_t003                   Hubbard change in verification           +3.33333e-06 (ref +0, tol 1e-07) FAIL    
+G1   c126_twin_kA_t003                  joint density residual                   +6.9253e-09 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  joint Hubbard residual                   +6.26646e-10 (ref +0, tol 1e-08) pass    
+G1   c126_twin_kA_t003                  ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 9.18e-09 < 1e-07 after 1 step(s)
+G1   c126_twin_kA_t003                  Hubbard change in verification           +3.00352e-09 (ref +0, tol 1e-07) pass    
+G1   c126_zn1_kA_t003                   joint density residual                   +8.3329e-08 (ref +0, tol 1e-08) FAIL    
+G1   c126_zn1_kA_t003                   joint Hubbard residual                   +2.31323e-08 (ref +0, tol 1e-08) FAIL    
+G1   c126_zn1_kA_t003                   ordinary verification converged          +1 (ref +1, tol 0) pass    Δρ 1.63e-06 < 5e-06 after 1 step(s)
+G1   c126_zn1_kA_t003                   Hubbard change in verification           +2.70884e-06 (ref +0, tol 1e-07) FAIL    
+B5a  12.5 % kA vs kB                    doped electrons, spin up (e)             +0.885955 (ref +0.826809, tol 0.02) FAIL    sets share no k-point
+B5a  12.5 % kA vs kB                    net moment per Zn (μB)                   -0.428089 (ref -0.546382, tol 0.05) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.297105 (ref +0.302832, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302537 (ref +0.274835, tol 0.01) FAIL    
+B5a  12.5 % kA vs kB                    |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341455 (ref +0.331955, tol 0.01) pass    
+B5a  12.5 % kA vs kB                    aligned Zn − Cu 3d level (eV)            -1.08329 (ref -1.09639, tol 0.05) pass    
+B5a  12.5 % kA vs kB                    Δq(Zn sphere) (e)                        +0.809792 (ref +0.809034, tol 0.02) pass    
+B5a  12.5 % kA vs kB                    twin |m(Cu)| (μB)                        +0.338223 (ref +0.335935, tol 0.01) pass    
+B5a  12.5 % 4x4x1s − kA                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.1174 e, model +0.0480 e
+B5a  12.5 % 4x4x1s − kB                 split change as the model predicts       +0 (ref +1, tol 0) FAIL    DFT -0.0583 e, model +0.0477 e
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       doped electrons, spin up (e)             +0.881412 (ref +0.885955, tol 0.01) pass    half the B5a tolerances
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       net moment per Zn (μB)                   -0.437177 (ref -0.428089, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.298289 (ref +0.297105, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn0_3rd4 (μB)             +0.302046 (ref +0.302537, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       |m| Cu_up_nn0_nnn2_3rd0 (μB)             +0.341321 (ref +0.341455, tol 0.005) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       aligned Zn − Cu 3d level (eV)            -1.08249 (ref -1.08329, tol 0.025) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       Δq(Zn sphere) (e)                        +0.809885 (ref +0.809792, tol 0.01) pass    
+B5a  12.5 % σ 0.005 vs 0.003 (kA)       twin |m(Cu)| (μB)                        +0.338646 (ref +0.338223, tol 0.005) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| (μB)                      +0.264311 (ref +0.268222, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Zn sphere moment (μB)                    -0.0196468 (ref -0.017027, tol 0.01) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           aligned Zn − Cu 3d level (eV)            -0.961618 (ref -0.92324, tol 0.1) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(Zn sphere) (e)                        +0.81399 (ref +0.817738, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           Δq(shell-1 Cu) (e)                       +0.0348442 (ref +0.0361543, tol 0.02) pass    
+B5a  25 % 6x6x2 vs B2-R 3x3x2           shell-1 Cu |m| change (μB)               -0.0816938 (ref -0.0907437, tol NaN) report  
+B5a  25 % 6x6x2 vs B2-R 3x3x2           net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      doped electrons, spin up (e)             +0.6 (ref +0.6, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      net moment per Zn (μB)                   -0.4 (ref -0.4, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.264224 (ref +0.263987, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.319878 (ref +0.319405, tol 0.01) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      aligned Zn − Cu 3d level (eV)            -0.93789 (ref -0.938951, tol 0.05) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      Δq(Zn sphere) (e)                        +0.816455 (ref +0.816969, tol 0.02) pass    
+B5a  25 % Ecut 50 vs 40 Ha (3x3x1)      twin |m(Cu)| (μB)                        +0.354676 (ref +0.354388, tol 0.01) pass    
+B5a  25 % U = 5 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.258495 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.080422 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.291372 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0475453 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -1.7282 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.827651 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 5 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96548 (ref +1.96446, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         net moment per Zn (μB)                   -0.4 (ref -0.4, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_dn_nn2_nnn0_3rd0 (μB)             +0.252999 (ref +0.263987, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_dn_nn2_nnn0_3rd0 (μB)      -0.104839 (ref -0.0904007, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| Cu_up_nn0_nnn4_3rd0 (μB)             +0.323976 (ref +0.319405, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         |m| change Cu_up_nn0_nnn4_3rd0 (μB)      -0.0338613 (ref -0.0349824, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         aligned Zn − Cu 3d level (eV)            -0.164245 (ref -0.938951, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Δq(Zn sphere) (e)                        +0.805084 (ref +0.816969, tol NaN) report  
+B5a  25 % U = 9 vs 7 eV (3x3x1)         Zn d(x²−y²) count                        +1.96275 (ref +1.96446, tol NaN) report  
+B5b  c112 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.358576 (ref +0.345729, tol 0.005) FAIL    
+B5b  c112 kA vs kB                      doped electrons, spin up (e)             +2.3582 (ref +2.38482, tol 0.02) FAIL    
+B5b  c112 kA vs kB                      net moment per Zn (μB)                   +1.3164 (ref +1.36963, tol 0.05) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn0_nnn0_3rd0 (μB)             +0.320203 (ref +0.328116, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_dn_nn1_nnn0_3rd0 (μB)             +0.205765 (ref +0.194455, tol 0.01) FAIL    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd0 (μB)             +0.455112 (ref +0.461307, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn0_3rd2 (μB)             +0.45129 (ref +0.454062, tol 0.01) pass    
+B5b  c112 kA vs kB                      |m| Cu_up_nn0_nnn1_3rd0 (μB)             +0.404613 (ref +0.405601, tol 0.01) pass    
+B5b  c112 kA vs kB                      aligned Zn − Cu 3d level (eV)            -0.96199 (ref -0.938298, tol 0.05) pass    
+B5b  c112 kA vs kB                      Δq(Zn sphere) (e)                        +0.819462 (ref +0.820651, tol 0.02) pass    
+B5b  c112 kA vs kB                      twin |m(Cu)| (μB)                        +0.358576 (ref +0.360538, tol 0.01) pass    
+B5b  c112 kA model k-error              worst split error (e), model             +0.0440129 (ref +0, tol NaN) report  moments 2.58 pp, twin 6.94 %; Gate K fail
+B5b  c126 twin (kA)                     twin |m(Cu)| against the host (μB)       +0.348406 (ref +0.345729, tol 0.005) pass    
+B5b  c126                               a second k-set or the σ = 0.005 Ha run   +NaN (ref +NaN, tol NaN) missing 
+B5b  c126 kA model k-error              worst split error (e), model             +0.0789379 (ref +0, tol NaN) report  moments 3.03 pp, twin 5.61 %; Gate K fail
+GATES_B5_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\gates_b5.csv  tests 142, failed 18

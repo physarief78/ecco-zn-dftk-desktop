@@ -1,0 +1,128 @@
+net_moment_zn_cell_muB = -0.3999999999999852
+EF_zn_minus_EF_twin_eV = 0.04387413713136645
+abs_moment_zn_cell_muB = 1.4284524294638563
+abs_moment_twin_cell_muB = 2.0987813156303883
+twin_id = "c28_twin_k3x3x1_t003_E50"
+net_moment_twin_cell_muB = -5.912555643653012e-8
+E_twin_Ha = -1350.6272767733683
+EF_zn_minus_EF_twin_aligned_eV = 0.06695311851162998
+potential_alignment_min_max_eV = [-0.06518579696008842, 0.012547610348581067]
+zn_percent = 25.0
+E_zn_Ha = -1370.2525280838945
+net_moment_per_Zn_muB = -0.3999999999999852
+EF_zn_eV = 7.024367447960894
+potential_alignment_eV = -0.02307898138026353
+lattice_vectors_A = [[7.815559999999999, 0.0, 0.0], [0.0, 7.815559999999999, 0.0], [1.9538899999999997, 1.9538899999999997, 5.9311]]
+id = "c28_zn1_k3x3x1_t003_E50"
+Cu_3d_level_twin_eV = 1.468175028491526
+EF_twin_eV = 6.9804933108295275
+mesh = "k3x3x1"
+tag = "zn1"
+n_Zn = 1
+
+[[spin_channels_twin]]
+highest_occupied_eV = -0.521294004641588
+lowest_empty_eV = 0.010937504445535194
+electrons = 130.29999997043723
+[[spin_channels_twin]]
+highest_occupied_eV = -0.5212940264837642
+lowest_empty_eV = 0.010937484872942225
+electrons = 130.30000002956285
+
+[sphere_radii_A]
+Cu = 1.1
+O1 = 0.8
+O2 = 0.8
+Zn = 1.1
+RE = 1.4
+
+[[Zn_sites]]
+Zn_minus_Cu_level_eV = -0.9609685385898112
+sphere_moment_muB = -0.016808771135437137
+dx2y2_count_twin_Cu = 1.5778956818478802
+dq_sphere_e = 0.8164550835022375
+d_count = 9.915676790737463
+d_width_eV = 1.614612863127118
+level_eV = 0.5072065134255617
+Zn_minus_Cu_level_aligned_eV = -0.9378895572095477
+level_twin_Cu_eV = 1.468175052015373
+dx2y2_count = 1.964473830803699
+position_A = [0.0, 0.0, 0.0]
+sphere_moment_twin_Cu_muB = 0.36858191515970173
+atom = 1
+d_centre_from_EF_eV = -6.517160934535332
+
+    [Zn_sites.d_levels_twin_Cu]
+    d_spin2_count = 4.575884366574321
+    dx2y2_spin2_width_eV = 3.6292911427164403
+    d_spin1_count = 4.930560288031285
+    d_spin2_centre_eV = -5.247801021564374
+    d_spin2_width_eV = 2.0034646772127704
+    dx2y2_spin2_centre_eV = -4.3575744419882065
+    dx2y2_spin1_centre_eV = -6.23575236947648
+    dx2y2_spin1_count = 0.9643594436730896
+    d_spin1_centre_eV = -5.757807659594607
+    dx2y2_spin1_width_eV = 3.434251871425748
+    dx2y2_spin2_count = 0.6135362381747907
+    d_spin1_width_eV = 2.0718671025614843
+
+    [Zn_sites.d_levels]
+    d_spin2_count = 4.9615644669420895
+    dx2y2_spin2_width_eV = 2.846278303149614
+    d_spin1_count = 4.954112323795373
+    d_spin2_centre_eV = -6.517840141003481
+    d_spin2_width_eV = 1.6286000024518492
+    dx2y2_spin2_centre_eV = -6.341063253714895
+    dx2y2_spin1_centre_eV = -6.365221615429591
+    dx2y2_spin1_count = 0.9784586649789536
+    d_spin1_centre_eV = -6.516480706381866
+    dx2y2_spin1_width_eV = 2.776033622027408
+    dx2y2_spin2_count = 0.9860151658247456
+    d_spin1_width_eV = 1.6006257238023867
+
+[classes.Cu_dn_nn2_nnn0_3rd0]
+sphere_moment_twin_muB = -0.3685819356064412
+sphere_moment_zn_muB = -0.279926257952517
+dq_sphere_e = 0.03565614852288235
+abs_moment_twin_muB = 0.35467593938820396
+abs_moment_zn_muB = 0.2642240251987329
+n_atoms = 2
+abs_sphere_moment_change_muB = -0.08865567765392418
+change_muB = -0.09045191418947107
+
+[classes.O2_zn1]
+sphere_moment_twin_muB = -1.6944981619806682e-9
+sphere_moment_zn_muB = -0.044049754337204185
+dq_sphere_e = 0.012444237077200215
+n_atoms = 4
+abs_sphere_moment_change_muB = 0.044049752642706025
+
+[classes.O2_zn0]
+sphere_moment_twin_muB = -1.6944981622209993e-9
+sphere_moment_zn_muB = 0.003483947126143687
+dq_sphere_e = -0.002302962465312808
+n_atoms = 4
+abs_sphere_moment_change_muB = 0.0034839454316455245
+
+[classes.Cu_up_nn0_nnn4_3rd0]
+sphere_moment_twin_muB = 0.3685819151597025
+sphere_moment_zn_muB = 0.3364112537775706
+dq_sphere_e = 0.014807266953155818
+abs_moment_twin_muB = 0.35467592145695903
+abs_moment_zn_muB = 0.31987769942726363
+n_atoms = 1
+abs_sphere_moment_change_muB = -0.032170661382131926
+change_muB = -0.0347982220296954
+
+[[spin_channels_zn]]
+highest_occupied_eV = -0.17392432792062876
+lowest_empty_eV = 0.07225407535956534
+electrons = 130.60000000000002
+[[spin_channels_zn]]
+highest_occupied_eV = -0.7438769009220536
+lowest_empty_eV = 0.6568652198490545
+electrons = 131.0
+
+[Cu_3d_level_aligned_eV]
+Cu_dn_nn2_nnn0_3rd0 = 2.018306349102224
+Cu_up_nn0_nnn4_3rd0 = 1.7398053682597034

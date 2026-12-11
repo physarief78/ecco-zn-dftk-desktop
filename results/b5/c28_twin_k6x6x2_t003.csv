@@ -1,0 +1,2 @@
+id,cell,zn,mesh,temperature_Ha,converged,N_electrons,E_total_Ha,E_without_entropy_Ha,EF_Ha,M_muB_cell,M_absolute_cell,residual,iterations,elapsed_s,nk_spin_resolved,nsym,fft,nbands,maxrss_GiB,warm_path,U_eV,Ecut_Ha
+c28_twin_k6x6x2_t003,c28,false,k6x6x2,0.003,true,260.6,-1350.631054081456,-1350.6307454349856,0.25571802115375913,-1.1236413364725902e-8,2.041443846675914,1.624563991142446e-8,24,16143.779000043869,52,8,90x90x80,158,37.361083984375,data/b2r/warm_c28_twin_k3x3x2_t003.jld2,7,40.0

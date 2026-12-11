@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the accompanying manuscript and this archive."
+title: "Reproducibility package for: Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+U supercell calculations of Zn-substituted Eu1.85Ce0.15CuO4"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+authors:
+  - family-names: Mulyana
+    given-names: Muhammad Arief
+    orcid: "https://orcid.org/0009-0004-6211-3876"
+    affiliation: "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Sumedang 45363, West Java, Indonesia"
+  - family-names: Shiddiq
+    given-names: Daffa Syafiq
+    orcid: "https://orcid.org/0009-0000-0261-9315"
+    affiliation: "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Sumedang 45363, West Java, Indonesia"
+  - family-names: Adiperdana
+    given-names: Budi
+    email: "budi.adiperdana@phys.unpad.ac.id"
+    orcid: "https://orcid.org/0000-0001-8393-6282"
+    affiliation: "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Sumedang 45363, West Java, Indonesia"
+  - family-names: Risdiana
+    given-names: ""
+    orcid: "https://orcid.org/0000-0002-9746-165X"
+    affiliation: "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Sumedang 45363, West Java, Indonesia"
+keywords:
+  - "DFT+U"
+  - "DFTK"
+  - "plane-wave DFT"
+  - "memory optimization"
+  - "self-consistent field"
+  - "fixed spin moment"
+  - "electron-doped cuprates"
+  - "Eu1.85Ce0.15CuO4"
+  - "reproducibility"
+references:
+  - type: software
+    title: "DFTK.jl fork (fractional-electrons branch with first-step interpolation memory fix)"
+    url: "https://github.com/physarief78/DFTK.jl/tree/d4fc61858ba1d1112a317bd8de85d01996978c99"

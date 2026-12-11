@@ -1,0 +1,107 @@
+
+#### 2026-11-13T11:17:15.299  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=8 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' P8_one_per_core`  [ECCO_THREADS=8, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0x5555]
+AFFINITY mask=0x5555 processors=[0, 2, 4, 6, 8, 10, 12, 14]
+BENCH_BEGIN 2026-11-13T11:17:18.599 label=P8_one_per_core threads=8 fft_threads=1 affinity=0x5555 heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 954.8 s maxrss 16.97 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684133e-07
+BENCH_STEP 2 108.0 s maxrss 16.97 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420979e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 8
+│   n_DFTK = 8
+│   n_fft = 1
+└   n_blas = 8
+BENCH_RESULT label=P8_one_per_core step1=954.8 s step2=108.0 s total=1065.9 s maxrss=16.97 GiB
+
+#### 2026-11-13T11:38:05.235  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' P16_hyperthreads`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+BENCH_BEGIN 2026-11-13T11:38:08.574 label=P16_hyperthreads threads=16 fft_threads=1 affinity=0xFFFF heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 902.3 s maxrss 16.32 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684134e-07
+BENCH_STEP 2 106.4 s maxrss 16.32 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420980e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+BENCH_RESULT label=P16_hyperthreads step1=902.3 s step2=106.4 s total=1011.8 s maxrss=16.32 GiB
+
+#### 2026-11-13T11:57:55.844  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=24 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' all24`  [ECCO_THREADS=24, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+BENCH_BEGIN 2026-11-13T11:57:59.123 label=all24 threads=24 fft_threads=1 affinity=none heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 920.8 s maxrss 17.88 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684135e-07
+BENCH_STEP 2 108.2 s maxrss 17.88 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420981e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 24
+│   n_DFTK = 24
+│   n_fft = 1
+└   n_blas = 24
+BENCH_RESULT label=all24 step1=920.8 s step2=108.2 s total=1032.2 s maxrss=17.88 GiB
+
+#### 2026-11-13T12:18:07.884  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=32 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' all32`  [ECCO_THREADS=32, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+BENCH_BEGIN 2026-11-13T12:18:11.300 label=all32 threads=32 fft_threads=1 affinity=none heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 919.3 s maxrss 17.43 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684133e-07
+BENCH_STEP 2 108.8 s maxrss 17.43 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420979e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 32
+│   n_DFTK = 32
+│   n_fft = 1
+└   n_blas = 32
+BENCH_RESULT label=all32 step1=919.3 s step2=108.8 s total=1031.2 s maxrss=17.43 GiB
+
+#### 2026-11-13T12:38:19.880  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' best_fft16`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=16, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+BENCH_BEGIN 2026-11-13T12:38:23.312 label=best_fft16 threads=16 fft_threads=16 affinity=0xFFFF heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+
+Please submit a bug report with steps to reproduce this fault, and any error messages that follow (in their entirety). Thanks.
+Exception: EXCEPTION_ACCESS_VIOLATION at 0xd5ff63 -- spawn_apply at C:\Users\x-user\.julia\artifacts\178d708a23607a2c7d9ce18cc149e0f42cc92d88\bin\libfftw3-3.dll (unknown line)
+in expression starting at D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\bench.jl:31
+spawn_apply at C:\Users\x-user\.julia\artifacts\178d708a23607a2c7d9ce18cc149e0f42cc92d88\bin\libfftw3-3.dll (unknown line)
+#spawnloop##0 at C:\Users\x-user\.julia\packages\FFTW\uNgRy\src\providers.jl:49
+jfptr_YY.spawnloopYY.YY.0_48817 at C:\Users\x-user\.julia\compiled\v1.13\DFTK\zs81u_uytHk.dll (unknown line)
+jl_apply at C:/workdir/src\julia.h:2319 [inlined]
+start_task at C:/workdir/src\task.c:1287
+Allocations: 19342272 (Pool: 19341705; Big: 567); GC: 19
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 16
+└   n_blas = 16
+
+#### 2026-11-13T12:38:27.599  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' pair_P`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+BENCH_BEGIN 2026-11-13T12:38:31.174 label=pair_P threads=16 fft_threads=1 affinity=0xFFFF heap_hint=none cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 1336.0 s maxrss 17.31 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684133e-07
+BENCH_STEP 2 172.4 s maxrss 17.31 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420980e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+BENCH_RESULT label=pair_P step1=1336.0 s step2=172.4 s total=1512.7 s maxrss=17.31 GiB
+
+#### 2026-11-13T13:14:38.481  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' --heap-size-hint=12G 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/bench.jl' best_heap12G`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=12G, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+BENCH_BEGIN 2026-11-13T13:14:53.323 label=best_heap12G threads=16 fft_threads=1 affinity=0xFFFF heap_hint=12G cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2 N -> 521.2
+BENCH_STEP 1 922.7 s maxrss 17.02 GiB
+JOINT_RES iteration=1 density=8.776541e-07 Hubbard=1.684134e-07
+BENCH_STEP 2 106.6 s maxrss 17.02 GiB
+JOINT_RES iteration=2 density=3.045535e-07 Hubbard=2.420980e-07
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+BENCH_RESULT label=best_heap12G step1=922.7 s step2=106.6 s total=1032.4 s maxrss=17.02 GiB

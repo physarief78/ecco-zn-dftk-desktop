@@ -1,0 +1,10 @@
+LAUNCH C:\Users\x-user\AppData\Local\Microsoft\WindowsApps\julia.exe +1.13.3 --startup-file=no --threads=16 --heap-size-hint=42G --project=D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\env_i9 D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b5\trial_selftest.jl
+Test Summary:              | Pass  Total  Time
+c56 Zn settings round trip |   22     22  0.2s
+Test Summary:              | Pass  Total  Time
+supercell spin translation |   23     23  3.9s
+AFM_DEFECT iteration=1 density=0.000000000e+00 Hubbard=2.828427125e-05 raw_M=0.000000000e+00
+JOINT_RES iteration=1 density=0.000000e+00 Hubbard=2.828427e-05
+RELEASE_RAW density=1.000000000e-07 Hubbard=2.828427125e-05
+Test Summary:                            | Pass  Total  Time
+projection cannot create raw convergence |    6      6  0.7s

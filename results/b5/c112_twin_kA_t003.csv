@@ -1,0 +1,2 @@
+id,cell,zn,mesh,temperature_Ha,converged,N_electrons,E_total_Ha,E_without_entropy_Ha,EF_Ha,M_muB_cell,M_absolute_cell,residual,iterations,elapsed_s,nk_spin_resolved,nsym,fft,nbands,maxrss_GiB,warm_path,U_eV,Ecut_Ha
+c112_twin_kA_t003,c112,false,kA,0.003,true,1042.4,-5402.485580000129,-5402.483089444046,0.2539043580141941,-6.126399875668804e-10,8.495518304373464,2.6368374889919577e-8,7,9787.220999956131,2,32,192x192x80,627,49.65653610229492,data/b5/seed_c112_twin_kA_t003_afm.jld2,7,40.0

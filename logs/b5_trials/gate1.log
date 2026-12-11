@@ -1,0 +1,4 @@
+2026-12-02 10:38:43  GATE1_BEGIN job=c56_zn1_kA_t003 threads=16 affinity=0xFFFF heap=none
+2026-12-02 10:38:43  RUN trial_c56_ldos free_GiB=49.1 log=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5_trials\trial_c56_ldos.log
+2026-12-02 13:47:47  EXIT trial_c56_ldos ok=false elapsed_s=11344
+2026-12-02 13:47:47  RUN trial_c56_ldos_xc free_GiB=47.6 log=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\logs\b5_trials\trial_c56_ldos_xc.log

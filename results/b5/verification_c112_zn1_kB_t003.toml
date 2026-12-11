@@ -1,0 +1,7 @@
+ordinary_tolerance = 5.0e-6
+Hubbard_change = 3.3333334232953986e-6
+id = "c112_zn1_kB_t003"
+ordinary_scf_converged = true
+ordinary_density_residual = 1.9567423849619074e-6
+ordinary_iterations = 1
+ordinary_max_iterations = 6

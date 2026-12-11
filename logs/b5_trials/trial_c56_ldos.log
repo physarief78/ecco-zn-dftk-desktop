@@ -1,0 +1,116 @@
+
+#### 2026-12-02T10:38:43.784  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/run_b5.jl' c56_zn1_kA_t003 phase=b5_trials warm=data/b5/scfres_c56_twin_kA_t003.jld2 damping=0.20 anderson_threshold=0.02 print_spin_diag=true tol=1e-6 hubbard_tol=1e-6 verify_tol=5e-6 verify_hubbard_change=1e-4 maxiter=12 save_psi=false id=trial_c56_ldos mixing=ldos`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+OVERRIDE phase=b5_trials
+OVERRIDE warm=data/b5/scfres_c56_twin_kA_t003.jld2
+OVERRIDE damping=0.2
+OVERRIDE anderson_threshold=0.02
+OVERRIDE print_spin_diag=true
+OVERRIDE tol=1.0e-6
+OVERRIDE hubbard_tol=1.0e-6
+OVERRIDE verify_tol=5.0e-6
+OVERRIDE verify_hubbard_change=0.0001
+OVERRIDE maxiter=12
+OVERRIDE save_psi=false
+OVERRIDE id=trial_c56_ldos
+OVERRIDE mixing=ldos
+B5_BEGIN 2026-12-02T10:38:49.759 id=trial_c56_ldos threads=16 fft_threads=1 julia_threads=16 affinity=0xFFFF host=B-Infinite cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32 total_GiB=63.8 free_GiB=48.1
+
+==== JOB trial_c56_ldos 2026-12-02T10:38:49.821 ====
+START id=trial_c56_ldos cell=c56 zn=true mesh=kA N=522.2 nk=12 nsym=4 fft=(128, 128, 80) 2026-12-02T10:49:05.295
+CODE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=[1]
+SETTINGS U_eV=7 Ecut_Ha=40 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.083333, -0.083333, 0.0], [-0.083333, -0.25, 0.0], [-0.25, -0.25, 0.0], [-0.416667, -0.083333, 0.0], [-0.416667, -0.25, 0.0], [-0.416667, -0.416667, 0.0]] kweights=[0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/scfres_c56_twin_kA_t003.jld2 N -> 522.2
+MIXING LdosMixing(RPA=true, reltol=0.01)
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -2714.820602411                   -0.16   -1.079    4.600   0.20   26.8    1996s
+RSS_GiB 25.02
+STEP_WALL_S 2009.7 FREE_GiB 32.4
+SPIN_DIAG iteration=1 charge=9.533624e-01 spin=2.364865e-01 max_dCu=NaN
+JOINT_RES iteration=1 density=6.945595e-01 Hubbard=3.338454e-01
+MIXING_MODE iteration=1 mode=damped max_res=6.946e-01 threshold=2.000e-02
+  2   -2718.531619603        0.57       -0.30   -0.651    4.606   0.20   15.0    1316s
+RSS_GiB 29.40
+STEP_WALL_S 1313.3 FREE_GiB 22.4
+SPIN_DIAG iteration=2 charge=6.838801e-01 spin=2.058847e-01 max_dCu=3.780726e-02
+JOINT_RES iteration=2 density=5.050151e-01 Hubbard=2.970915e-01
+  3   -2719.381557938       -0.07       -0.40   -0.221    4.795   0.20    8.1     928s
+RSS_GiB 29.40
+STEP_WALL_S 927.3 FREE_GiB 23.1
+SPIN_DIAG iteration=3 charge=5.364042e-01 spin=1.870432e-01 max_dCu=3.242140e-02
+JOINT_RES iteration=3 density=4.016931e-01 Hubbard=2.486405e-01
+  4   -2719.842285421       -0.34       -0.49   -0.024    4.736   0.20    7.5     783s
+RSS_GiB 30.36
+STEP_WALL_S 783.1 FREE_GiB 22.4
+SPIN_DIAG iteration=4 charge=4.316235e-01 spin=1.601000e-01 max_dCu=2.624568e-02
+JOINT_RES iteration=4 density=3.255233e-01 Hubbard=2.036251e-01
+  5   -2720.170105707       -0.48       -0.57    0.200    4.562   0.20    7.0     811s
+RSS_GiB 30.36
+STEP_WALL_S 811.7 FREE_GiB 29.0
+SPIN_DIAG iteration=5 charge=3.543285e-01 spin=1.414312e-01 max_dCu=3.923247e-02
+JOINT_RES iteration=5 density=2.697698e-01 Hubbard=1.899815e-01
+  6   -2720.353421850       -0.74       -0.63    0.200    4.376   0.20    7.0     746s
+RSS_GiB 31.13
+STEP_WALL_S 745.7 FREE_GiB 22.9
+SPIN_DIAG iteration=6 charge=3.054534e-01 spin=1.311205e-01 max_dCu=2.515384e-02
+JOINT_RES iteration=6 density=2.350472e-01 Hubbard=1.857105e-01
+  7   -2720.470314139       -0.93       -0.68    0.200    4.266   0.20    6.9     732s
+RSS_GiB 31.13
+STEP_WALL_S 731.7 FREE_GiB 23.4
+SPIN_DIAG iteration=7 charge=2.706414e-01 spin=1.230996e-01 max_dCu=1.654276e-02
+JOINT_RES iteration=7 density=2.102383e-01 Hubbard=1.741411e-01
+  8   -2720.550438729       -1.10       -0.72    0.200    4.202   0.20    6.8     677s
+RSS_GiB 31.13
+STEP_WALL_S 676.8 FREE_GiB 29.1
+SPIN_DIAG iteration=8 charge=2.432635e-01 spin=1.147569e-01 max_dCu=1.082678e-02
+JOINT_RES iteration=8 density=1.901924e-01 Hubbard=1.559925e-01
+  9   -2720.609233436       -1.23       -0.76    0.200    4.159   0.20    6.2     661s
+RSS_GiB 31.13
+STEP_WALL_S 662.2 FREE_GiB 20.0
+SPIN_DIAG iteration=9 charge=2.200976e-01 spin=1.060205e-01 max_dCu=7.651186e-03
+JOINT_RES iteration=9 density=1.727474e-01 Hubbard=1.355291e-01
+ 10   -2720.654506022       -1.34       -0.80    0.200    4.125   0.20    6.2     680s
+RSS_GiB 31.13
+STEP_WALL_S 679.3 FREE_GiB 20.9
+SPIN_DIAG iteration=10 charge=1.995319e-01 spin=9.715535e-02 max_dCu=5.695105e-03
+JOINT_RES iteration=10 density=1.569270e-01 Hubbard=1.152870e-01
+ 11   -2720.690551485       -1.44       -0.85    0.200    4.096   0.20    6.2     684s
+RSS_GiB 31.13
+STEP_WALL_S 684.3 FREE_GiB 19.8
+SPIN_DIAG iteration=11 charge=1.807777e-01 spin=8.837198e-02 max_dCu=5.375320e-03
+JOINT_RES iteration=11 density=1.422853e-01 Hubbard=9.671481e-02
+ 12   -2720.719907609       -1.53       -0.89    0.200    4.067   0.20    6.2     686s
+RSS_GiB 31.13
+STEP_WALL_S 686.2 FREE_GiB 21.6
+SPIN_DIAG iteration=12 charge=1.634592e-01 spin=7.981873e-02 max_dCu=6.194842e-03
+JOINT_RES iteration=12 density=1.286272e-01 Hubbard=8.071584e-02
+RSS_GiB 31.13
+STEP_WALL_S 6.3 FREE_GiB 21.1
+JOB_DONE id=trial_c56_ldos status=failed elapsed_s=11336.0
+SCF trial_c56_ldos did not converge (checkpoint kept for restart)
+Stacktrace:
+ [1] error(s::String)
+   @ Base .\error.jl:44
+ [2] _run_or_resume_joint_scf(basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, cell::@NamedTuple{name::String, zn::Bool, lattice::Matrix{Float64}, species::Vector{Symbol}, positions::Vector{Vector{Float64}}, moments::Vector{Float64}, M::Matrix{Int64}, n_fu::Int64, a::Float64, c::Float64, zn_index::Vector{Int64}, keep_cu::Vector{Int64}}, config::Dict{String, Any}, bands::AdaptiveBands, tol::Float64, checkpoint::String, unverified::String)
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:587
+ [3] solve(config::Dict{String, Any})
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:717
+ [4] main(args::Vector{String})
+   @ Main D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:49
+ [5] top-level scope
+   @ D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:65
+ [6] include(mod::Module, _path::String)
+   @ Base .\Base.jl:309
+ [7] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:344
+ [8] _start()
+   @ Base .\client.jl:577
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+B5_STOPPED_ON_FAILURE 2026-12-02T13:47:46.833

@@ -1,0 +1,47 @@
+{
+  "title": "Reproducibility package for: Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+U supercell calculations of Zn-substituted Eu1.85Ce0.15CuO4",
+  "description": "Study-specific Julia coupled density-occupation and fixed-spin-moment solver drivers, supercell builders, PseudoDojo ONCVPSP pseudopotentials, certified verification TOML records, converged observable cards, full-FFT-grid CuO2 spin-density maps, verbatim workstation timing and memory logs, and portable Python/PowerShell analysis scripts reproducing all performance models and figure datasets for the desktop DFT+U study of Zn-substituted Eu1.85Ce0.15CuO4 in DFTK.",
+  "upload_type": "software",
+  "license": "mit",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Mulyana, Muhammad Arief",
+      "affiliation": "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Indonesia",
+      "orcid": "0009-0004-6211-3876"
+    },
+    {
+      "name": "Shiddiq, Daffa Syafiq",
+      "affiliation": "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Indonesia",
+      "orcid": "0009-0000-0261-9315"
+    },
+    {
+      "name": "Adiperdana, Budi",
+      "affiliation": "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Indonesia",
+      "orcid": "0000-0001-8393-6282"
+    },
+    {
+      "name": "Risdiana",
+      "affiliation": "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Indonesia",
+      "orcid": "0000-0002-9746-165X"
+    }
+  ],
+  "keywords": [
+    "DFT+U",
+    "DFTK",
+    "plane-wave DFT",
+    "memory optimization",
+    "self-consistent field",
+    "fixed spin moment",
+    "electron-doped cuprates",
+    "Eu1.85Ce0.15CuO4",
+    "Computational Materials Science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/physarief78/DFTK.jl/tree/d4fc61858ba1d1112a317bd8de85d01996978c99",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ]
+}

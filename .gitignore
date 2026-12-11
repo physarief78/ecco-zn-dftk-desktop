@@ -1,0 +1,15 @@
+# Binary wavefunctions & checkpoints
+*.jld2
+*.bin
+
+# Temporary analysis outputs
+figures_and_analysis/scripts/perf/
+figures_and_analysis/reproduced_data/
+__pycache__/
+*.pyc
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~

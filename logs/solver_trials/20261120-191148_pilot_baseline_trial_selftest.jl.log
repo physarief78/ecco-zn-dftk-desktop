@@ -1,0 +1,7 @@
+Test Summary:              | Pass  Total  Time
+supercell spin translation |   23     23  3.7s
+AFM_DEFECT iteration=1 density=0.000000000e+00 Hubbard=2.828427125e-05 raw_M=0.000000000e+00
+JOINT_RES iteration=1 density=0.000000e+00 Hubbard=2.828427e-05
+RELEASE_RAW density=1.000000000e-07 Hubbard=2.828427125e-05
+Test Summary:                            | Pass  Total  Time
+projection cannot create raw convergence |    6      6  0.7s

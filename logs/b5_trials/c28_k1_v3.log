@@ -1,0 +1,691 @@
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+FSM_BEGIN 2026-12-04T13:45:19.017 job=c28_zn1_k3x3x1_t003_U5 tag=c28_k1_v3 threads=16 affinity=0xFFFF free_GiB=45.3
+FSM_SETTINGS mixing=LdosMixing(RPA=true, reltol=1.0e-6) history=20 damping=0.3 maxiter_pt=60 tol_coarse=1.0e-5 tol_fine=5.0e-7 m_tol=1.0e-7 max_points=3 diagtol_first=1.0e-7 free_tol=4.9999999999999996e-6 free_maxiter=10
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5_trials/fsm_c28_k1_v2_pt01.jld2 N -> 261.6
+FSM_SEED M=-0.35000000 M_KS=-0.40000000 h=-5.000e-02 warm_M=-0.35000000 (not re-evaluated)
+
+==== FSM_POINT 1 M=-0.40000000 tol=1.0e-5 2026-12-04T13:46:00.228 ====
+KBLOCK_START block=1 free_GiB=44.7 maxrss_GiB=2.17
+KBLOCK_END block=1 iterations=53 free_GiB=44.5 maxrss_GiB=3.63 gc_s=0.1
+KBLOCK_START block=2 free_GiB=44.2 maxrss_GiB=3.63
+KBLOCK_END block=2 iterations=28 free_GiB=44.3 maxrss_GiB=3.74 gc_s=0.1
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -1370.275313180                   -1.54   -0.400    1.752   0.30   40.5    84.0s
+RSS_GiB 3.74
+STEP_WALL_S 87.9 FREE_GiB 44.3
+SPIN_DIAG iteration=1 charge=3.643766e-02 spin=1.792808e-02 max_dCu=NaN
+FSM_DIAG iteration=1 M=-0.400000 eF_up=0.276408153 eF_down=0.264842508 deF=+1.156565e-02
+JOINT_RES iteration=1 density=2.871514e-02 Hubbard=4.783769e-02
+KBLOCK_START block=3 free_GiB=44.1 maxrss_GiB=3.74
+KBLOCK_END block=3 iterations=15 free_GiB=44.3 maxrss_GiB=3.86 gc_s=0.1
+KBLOCK_START block=4 free_GiB=44.3 maxrss_GiB=3.86
+KBLOCK_END block=4 iterations=16 free_GiB=44.2 maxrss_GiB=3.96 gc_s=0.1
+  2   -1370.275523968       -3.68       -1.59   -0.400    1.747   0.30   15.5    46.6s
+RSS_GiB 3.96
+STEP_WALL_S 44.4 FREE_GiB 44.0
+SPIN_DIAG iteration=2 charge=3.299964e-02 spin=1.599305e-02 max_dCu=4.003333e-03
+FSM_DIAG iteration=2 M=-0.400000 eF_up=0.276628491 eF_down=0.264349386 deF=+1.227910e-02
+JOINT_RES iteration=2 density=2.593023e-02 Hubbard=3.612690e-02
+KBLOCK_START block=5 free_GiB=44.2 maxrss_GiB=3.96
+KBLOCK_END block=5 iterations=8 free_GiB=44.3 maxrss_GiB=3.96 gc_s=0.1
+KBLOCK_START block=6 free_GiB=44.3 maxrss_GiB=3.96
+KBLOCK_END block=6 iterations=8 free_GiB=44.2 maxrss_GiB=3.96 gc_s=0.1
+  3   -1370.276155889       -3.20       -1.76   -0.400    1.728   0.30    8.0    25.0s
+RSS_GiB 3.96
+STEP_WALL_S 25.0 FREE_GiB 44.0
+SPIN_DIAG iteration=3 charge=2.258547e-02 spin=9.062525e-03 max_dCu=1.198459e-02
+FSM_DIAG iteration=3 M=-0.400000 eF_up=0.276777860 eF_down=0.262809118 deF=+1.396874e-02
+JOINT_RES iteration=3 density=1.720803e-02 Hubbard=1.026156e-02
+KBLOCK_START block=7 free_GiB=44.3 maxrss_GiB=3.96
+KBLOCK_END block=7 iterations=8 free_GiB=44.3 maxrss_GiB=3.96 gc_s=0.1
+KBLOCK_START block=8 free_GiB=44.3 maxrss_GiB=3.96
+KBLOCK_END block=8 iterations=6 free_GiB=44.2 maxrss_GiB=4.00 gc_s=0.1
+  4   -1370.276700106       -3.26       -2.03   -0.400    1.722   0.30    7.0    22.5s
+RSS_GiB 4.00
+STEP_WALL_S 22.4 FREE_GiB 44.0
+SPIN_DIAG iteration=4 charge=1.223182e-02 spin=4.665154e-03 max_dCu=5.493563e-03
+FSM_DIAG iteration=4 M=-0.400000 eF_up=0.275186444 eF_down=0.262472064 deF=+1.271438e-02
+JOINT_RES iteration=4 density=9.256921e-03 Hubbard=4.326503e-03
+KBLOCK_START block=9 free_GiB=44.2 maxrss_GiB=4.00
+KBLOCK_END block=9 iterations=8 free_GiB=44.3 maxrss_GiB=4.00 gc_s=0.1
+KBLOCK_START block=10 free_GiB=44.3 maxrss_GiB=4.00
+KBLOCK_END block=10 iterations=9 free_GiB=44.2 maxrss_GiB=4.00 gc_s=0.1
+  5   -1370.276902055       -3.69       -2.33   -0.400    1.722   0.30    8.5    22.9s
+RSS_GiB 4.00
+STEP_WALL_S 22.9 FREE_GiB 44.1
+SPIN_DIAG iteration=5 charge=6.404744e-03 spin=1.721041e-03 max_dCu=3.954714e-03
+FSM_DIAG iteration=5 M=-0.400000 eF_up=0.273976285 eF_down=0.262350881 deF=+1.162540e-02
+JOINT_RES iteration=5 density=4.689495e-03 Hubbard=1.379895e-03
+KBLOCK_START block=11 free_GiB=44.2 maxrss_GiB=4.00
+KBLOCK_END block=11 iterations=7 free_GiB=44.3 maxrss_GiB=4.00 gc_s=0.1
+KBLOCK_START block=12 free_GiB=44.3 maxrss_GiB=4.00
+KBLOCK_END block=12 iterations=6 free_GiB=44.1 maxrss_GiB=4.00 gc_s=0.1
+  6   -1370.276950617       -4.31       -2.48   -0.400    1.721   0.30    6.5    20.5s
+RSS_GiB 4.00
+STEP_WALL_S 20.6 FREE_GiB 43.9
+SPIN_DIAG iteration=6 charge=4.492851e-03 spin=1.142876e-03 max_dCu=1.494639e-03
+FSM_DIAG iteration=6 M=-0.400000 eF_up=0.273532345 eF_down=0.262289402 deF=+1.124294e-02
+JOINT_RES iteration=6 density=3.278100e-03 Hubbard=7.873289e-04
+KBLOCK_START block=13 free_GiB=44.2 maxrss_GiB=4.00
+KBLOCK_END block=13 iterations=9 free_GiB=44.2 maxrss_GiB=4.00 gc_s=0.1
+KBLOCK_START block=14 free_GiB=44.2 maxrss_GiB=4.00
+KBLOCK_END block=14 iterations=9 free_GiB=43.9 maxrss_GiB=4.06 gc_s=0.1
+  7   -1370.276997824       -4.33       -2.81   -0.400    1.720   0.30    9.0    25.1s
+RSS_GiB 4.06
+STEP_WALL_S 25.2 FREE_GiB 43.7
+SPIN_DIAG iteration=7 charge=2.085888e-03 spin=6.197077e-04 max_dCu=2.219848e-03
+FSM_DIAG iteration=7 M=-0.400000 eF_up=0.272885261 eF_down=0.262139328 deF=+1.074593e-02
+JOINT_RES iteration=7 density=1.538663e-03 Hubbard=4.588658e-04
+KBLOCK_START block=15 free_GiB=43.9 maxrss_GiB=4.06
+KBLOCK_END block=15 iterations=9 free_GiB=44.0 maxrss_GiB=4.06 gc_s=0.1
+KBLOCK_START block=16 free_GiB=44.0 maxrss_GiB=4.06
+KBLOCK_END block=16 iterations=9 free_GiB=43.9 maxrss_GiB=4.06 gc_s=0.1
+  8   -1370.277005237       -5.13       -2.98   -0.400    1.719   0.30    9.0    24.8s
+RSS_GiB 4.06
+STEP_WALL_S 24.7 FREE_GiB 43.7
+SPIN_DIAG iteration=8 charge=1.410156e-03 spin=4.420245e-04 max_dCu=6.605429e-04
+FSM_DIAG iteration=8 M=-0.400000 eF_up=0.272686234 eF_down=0.262020178 deF=+1.066606e-02
+JOINT_RES iteration=8 density=1.044970e-03 Hubbard=4.617573e-04
+KBLOCK_START block=17 free_GiB=44.0 maxrss_GiB=4.06
+KBLOCK_END block=17 iterations=6 free_GiB=44.2 maxrss_GiB=4.06 gc_s=0.1
+KBLOCK_START block=18 free_GiB=44.2 maxrss_GiB=4.06
+KBLOCK_END block=18 iterations=6 free_GiB=44.0 maxrss_GiB=4.09 gc_s=0.1
+  9   -1370.277007253       -5.70       -3.01   -0.400    1.718   0.30    6.0    20.2s
+RSS_GiB 4.09
+STEP_WALL_S 20.2 FREE_GiB 43.8
+SPIN_DIAG iteration=9 charge=1.297586e-03 spin=4.557454e-04 max_dCu=2.224997e-04
+FSM_DIAG iteration=9 M=-0.400000 eF_up=0.272627228 eF_down=0.261993360 deF=+1.063387e-02
+JOINT_RES iteration=9 density=9.724793e-04 Hubbard=4.019812e-04
+KBLOCK_START block=19 free_GiB=44.0 maxrss_GiB=4.09
+KBLOCK_END block=19 iterations=10 free_GiB=44.2 maxrss_GiB=4.09 gc_s=0.1
+KBLOCK_START block=20 free_GiB=44.2 maxrss_GiB=4.09
+KBLOCK_END block=20 iterations=10 free_GiB=44.1 maxrss_GiB=4.12 gc_s=0.1
+ 10   -1370.277010812       -5.45       -3.57   -0.400    1.714   0.30   10.0    25.8s
+RSS_GiB 4.12
+STEP_WALL_S 25.8 FREE_GiB 44.0
+SPIN_DIAG iteration=10 charge=3.413809e-04 spin=1.586596e-04 max_dCu=2.113613e-03
+FSM_DIAG iteration=10 M=-0.400000 eF_up=0.272430359 eF_down=0.261794671 deF=+1.063569e-02
+JOINT_RES iteration=10 density=2.661896e-04 Hubbard=1.550913e-04
+KBLOCK_START block=21 free_GiB=44.1 maxrss_GiB=4.12
+KBLOCK_END block=21 iterations=11 free_GiB=44.1 maxrss_GiB=4.12 gc_s=0.1
+KBLOCK_START block=22 free_GiB=44.1 maxrss_GiB=4.12
+KBLOCK_END block=22 iterations=12 free_GiB=44.0 maxrss_GiB=4.17 gc_s=0.1
+ 11   -1370.277011635       -6.08       -4.04   -0.400    1.713   0.30   11.5    28.5s
+RSS_GiB 4.17
+STEP_WALL_S 28.5 FREE_GiB 43.9
+SPIN_DIAG iteration=11 charge=1.230078e-04 spin=3.412146e-05 max_dCu=4.426910e-04
+FSM_DIAG iteration=11 M=-0.400000 eF_up=0.272358236 eF_down=0.261737071 deF=+1.062117e-02
+JOINT_RES iteration=11 density=9.026402e-05 Hubbard=1.197269e-05
+KBLOCK_START block=23 free_GiB=44.0 maxrss_GiB=4.17
+KBLOCK_END block=23 iterations=11 free_GiB=44.1 maxrss_GiB=4.17 gc_s=0.1
+KBLOCK_START block=24 free_GiB=44.1 maxrss_GiB=4.17
+KBLOCK_END block=24 iterations=10 free_GiB=44.0 maxrss_GiB=4.17 gc_s=0.1
+ 12   -1370.277011422   +   -6.67       -4.08   -0.400    1.712   0.30   10.5    27.2s
+RSS_GiB 4.17
+STEP_WALL_S 27.2 FREE_GiB 43.8
+SPIN_DIAG iteration=12 charge=1.135848e-04 spin=3.061467e-05 max_dCu=3.210254e-05
+FSM_DIAG iteration=12 M=-0.400000 eF_up=0.272354345 eF_down=0.261726594 deF=+1.062775e-02
+JOINT_RES iteration=12 density=8.318284e-05 Hubbard=1.220370e-05
+KBLOCK_START block=25 free_GiB=44.0 maxrss_GiB=4.17
+KBLOCK_END block=25 iterations=10 free_GiB=44.1 maxrss_GiB=4.17 gc_s=0.1
+KBLOCK_START block=26 free_GiB=44.1 maxrss_GiB=4.17
+KBLOCK_END block=26 iterations=10 free_GiB=44.0 maxrss_GiB=4.17 gc_s=0.1
+ 13   -1370.277011773       -6.45       -4.44   -0.400    1.712   0.30   10.0    25.9s
+RSS_GiB 4.17
+STEP_WALL_S 26.0 FREE_GiB 43.7
+SPIN_DIAG iteration=13 charge=5.048652e-05 spin=7.965756e-06 max_dCu=5.909566e-05
+FSM_DIAG iteration=13 M=-0.400000 eF_up=0.272334863 eF_down=0.261716162 deF=+1.061870e-02
+JOINT_RES iteration=13 density=3.614098e-05 Hubbard=6.989660e-06
+KBLOCK_START block=27 free_GiB=44.0 maxrss_GiB=4.17
+KBLOCK_END block=27 iterations=11 free_GiB=44.1 maxrss_GiB=4.17 gc_s=0.1
+KBLOCK_START block=28 free_GiB=44.1 maxrss_GiB=4.17
+KBLOCK_END block=28 iterations=11 free_GiB=43.7 maxrss_GiB=4.17 gc_s=0.1
+ 14   -1370.277011918       -6.84       -4.89   -0.400    1.712   0.30   11.0    28.7s
+RSS_GiB 4.17
+STEP_WALL_S 28.7 FREE_GiB 43.5
+SPIN_DIAG iteration=14 charge=1.792678e-05 spin=2.468980e-06 max_dCu=1.990307e-05
+FSM_DIAG iteration=14 M=-0.400000 eF_up=0.272325327 eF_down=0.261710447 deF=+1.061488e-02
+JOINT_RES iteration=14 density=1.279581e-05 Hubbard=1.586276e-06
+KBLOCK_START block=29 free_GiB=43.7 maxrss_GiB=4.17
+KBLOCK_END block=29 iterations=11 free_GiB=43.7 maxrss_GiB=4.17 gc_s=0.1
+KBLOCK_START block=30 free_GiB=43.7 maxrss_GiB=4.17
+KBLOCK_END block=30 iterations=11 free_GiB=43.6 maxrss_GiB=4.19 gc_s=0.1
+ 15   -1370.277011948       -7.52       -5.32   -0.400    1.712   0.30   11.0    28.6s
+RSS_GiB 4.19
+STEP_WALL_S 28.6 FREE_GiB 43.4
+SPIN_DIAG iteration=15 charge=6.775557e-06 spin=6.801417e-07 max_dCu=1.023140e-05
+FSM_DIAG iteration=15 M=-0.400000 eF_up=0.272321502 eF_down=0.261707428 deF=+1.061407e-02
+JOINT_RES iteration=15 density=4.815120e-06 Hubbard=1.313149e-06
+RSS_GiB 4.19
+STEP_WALL_S 1.6 FREE_GiB 43.9
+FSM_SUMMARY step=1 M=-0.40000000 M_KS=-0.40000000 h=-2.779e-09 F=-1370.277763933809 deF=+1.061e-02 iters=15 time_s=461.5
+
+==== FSM_POINT 2 M=-0.40000000 tol=5.0e-7 2026-12-04T13:53:42.042 ====
+KBLOCK_START block=1 free_GiB=43.9 maxrss_GiB=4.19
+KBLOCK_END block=1 iterations=2 free_GiB=44.0 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=2 free_GiB=44.0 maxrss_GiB=4.19
+KBLOCK_END block=2 iterations=2 free_GiB=44.0 maxrss_GiB=4.19 gc_s=0.1
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -1370.277011948                   -4.79   -0.400    1.712   0.30    2.0    9.24s
+RSS_GiB 4.19
+STEP_WALL_S 11.0 FREE_GiB 43.8
+SPIN_DIAG iteration=1 charge=2.278487e-05 spin=1.483300e-06 max_dCu=NaN
+FSM_DIAG iteration=1 M=-0.400000 eF_up=0.272316484 eF_down=0.261702440 deF=+1.061404e-02
+JOINT_RES iteration=1 density=1.614544e-05 Hubbard=4.250901e-06
+KBLOCK_START block=3 free_GiB=43.8 maxrss_GiB=4.19
+KBLOCK_END block=3 iterations=1 free_GiB=44.0 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=4 free_GiB=44.0 maxrss_GiB=4.19
+KBLOCK_END block=4 iterations=1 free_GiB=43.9 maxrss_GiB=4.19 gc_s=0.1
+  2   -1370.277011951       -8.59       -4.80   -0.400    1.712   0.30    1.0    8.79s
+RSS_GiB 4.19
+STEP_WALL_S 8.8 FREE_GiB 43.7
+SPIN_DIAG iteration=2 charge=2.237424e-05 spin=1.997752e-06 max_dCu=7.672732e-07
+FSM_DIAG iteration=2 M=-0.400000 eF_up=0.272316692 eF_down=0.261702720 deF=+1.061397e-02
+JOINT_RES iteration=2 density=1.588392e-05 Hubbard=3.709793e-06
+KBLOCK_START block=5 free_GiB=43.9 maxrss_GiB=4.19
+KBLOCK_END block=5 iterations=11 free_GiB=43.9 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=6 free_GiB=43.9 maxrss_GiB=4.19
+KBLOCK_END block=6 iterations=11 free_GiB=43.7 maxrss_GiB=4.19 gc_s=0.1
+  3   -1370.277011957       -8.22       -5.00   -0.400    1.712   0.30   11.0    27.5s
+RSS_GiB 4.19
+STEP_WALL_S 27.5 FREE_GiB 43.4
+SPIN_DIAG iteration=3 charge=1.378350e-05 spin=2.864043e-06 max_dCu=1.627321e-06
+FSM_DIAG iteration=3 M=-0.400000 eF_up=0.272317171 eF_down=0.261703352 deF=+1.061382e-02
+JOINT_RES iteration=3 density=9.954587e-06 Hubbard=3.031168e-06
+KBLOCK_START block=7 free_GiB=43.7 maxrss_GiB=4.19
+KBLOCK_END block=7 iterations=7 free_GiB=43.8 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=8 free_GiB=43.8 maxrss_GiB=4.19
+KBLOCK_END block=8 iterations=7 free_GiB=43.7 maxrss_GiB=4.19 gc_s=0.1
+  4   -1370.277011958       -8.88       -5.05   -0.400    1.712   0.30    7.0    20.9s
+RSS_GiB 4.19
+STEP_WALL_S 20.9 FREE_GiB 43.7
+SPIN_DIAG iteration=4 charge=1.217935e-05 spin=2.636673e-06 max_dCu=3.530973e-07
+FSM_DIAG iteration=4 M=-0.400000 eF_up=0.272317335 eF_down=0.261703550 deF=+1.061379e-02
+JOINT_RES iteration=4 density=8.811598e-06 Hubbard=2.475552e-06
+KBLOCK_START block=9 free_GiB=43.8 maxrss_GiB=4.19
+KBLOCK_END block=9 iterations=10 free_GiB=43.7 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=10 free_GiB=43.7 maxrss_GiB=4.19
+KBLOCK_END block=10 iterations=10 free_GiB=43.7 maxrss_GiB=4.19 gc_s=0.1
+  5   -1370.277011963       -8.28       -5.39   -0.400    1.712   0.30   10.0    27.1s
+RSS_GiB 4.19
+STEP_WALL_S 27.2 FREE_GiB 43.5
+SPIN_DIAG iteration=5 charge=5.590902e-06 spin=1.499237e-06 max_dCu=1.305134e-06
+FSM_DIAG iteration=5 M=-0.400000 eF_up=0.272318131 eF_down=0.261704483 deF=+1.061365e-02
+JOINT_RES iteration=5 density=4.093037e-06 Hubbard=2.697596e-07
+KBLOCK_START block=11 free_GiB=43.7 maxrss_GiB=4.19
+KBLOCK_END block=11 iterations=8 free_GiB=43.8 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=12 free_GiB=43.8 maxrss_GiB=4.19
+KBLOCK_END block=12 iterations=7 free_GiB=43.7 maxrss_GiB=4.19 gc_s=0.1
+  6   -1370.277011963   +   -9.02       -5.43   -0.400    1.712   0.30    7.5    23.1s
+RSS_GiB 4.19
+STEP_WALL_S 23.0 FREE_GiB 43.5
+SPIN_DIAG iteration=6 charge=5.195937e-06 spin=9.757333e-07 max_dCu=6.237701e-07
+FSM_DIAG iteration=6 M=-0.400000 eF_up=0.272318323 eF_down=0.261704649 deF=+1.061367e-02
+JOINT_RES iteration=6 density=3.738303e-06 Hubbard=2.726634e-07
+KBLOCK_START block=13 free_GiB=43.7 maxrss_GiB=4.19
+KBLOCK_END block=13 iterations=7 free_GiB=43.8 maxrss_GiB=4.19 gc_s=0.1
+KBLOCK_START block=14 free_GiB=43.8 maxrss_GiB=4.19
+KBLOCK_END block=14 iterations=7 free_GiB=43.5 maxrss_GiB=4.19 gc_s=0.1
+  7   -1370.277011961   +   -8.90       -5.50   -0.400    1.712   0.30    7.0    22.3s
+RSS_GiB 4.30
+STEP_WALL_S 22.3 FREE_GiB 43.3
+SPIN_DIAG iteration=7 charge=4.390157e-06 spin=6.737058e-07 max_dCu=8.932447e-07
+FSM_DIAG iteration=7 M=-0.400000 eF_up=0.272318518 eF_down=0.261704808 deF=+1.061371e-02
+JOINT_RES iteration=7 density=3.140650e-06 Hubbard=2.309696e-07
+KBLOCK_START block=15 free_GiB=43.6 maxrss_GiB=4.30
+KBLOCK_END block=15 iterations=6 free_GiB=43.7 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=16 free_GiB=43.7 maxrss_GiB=4.30
+KBLOCK_END block=16 iterations=6 free_GiB=43.6 maxrss_GiB=4.30 gc_s=0.1
+  8   -1370.277011961   +   -9.22       -5.54   -0.400    1.712   0.30    6.0    20.2s
+RSS_GiB 4.30
+STEP_WALL_S 20.2 FREE_GiB 43.6
+SPIN_DIAG iteration=8 charge=4.057034e-06 spin=5.689603e-07 max_dCu=4.131161e-07
+FSM_DIAG iteration=8 M=-0.400000 eF_up=0.272318614 eF_down=0.261704888 deF=+1.061373e-02
+JOINT_RES iteration=8 density=2.896829e-06 Hubbard=1.838412e-07
+KBLOCK_START block=17 free_GiB=43.7 maxrss_GiB=4.30
+KBLOCK_END block=17 iterations=10 free_GiB=43.9 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=18 free_GiB=43.9 maxrss_GiB=4.30
+KBLOCK_END block=18 iterations=10 free_GiB=43.8 maxrss_GiB=4.30 gc_s=0.1
+  9   -1370.277011959   +   -8.78       -5.85   -0.400    1.712   0.30   10.0    28.4s
+RSS_GiB 4.30
+STEP_WALL_S 28.4 FREE_GiB 43.6
+SPIN_DIAG iteration=9 charge=1.967058e-06 spin=2.565737e-07 max_dCu=1.253142e-06
+FSM_DIAG iteration=9 M=-0.400000 eF_up=0.272319088 eF_down=0.261705315 deF=+1.061377e-02
+JOINT_RES iteration=9 density=1.402702e-06 Hubbard=6.092998e-08
+KBLOCK_START block=19 free_GiB=43.7 maxrss_GiB=4.30
+KBLOCK_END block=19 iterations=10 free_GiB=43.9 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=20 free_GiB=43.9 maxrss_GiB=4.30
+KBLOCK_END block=20 iterations=9 free_GiB=43.6 maxrss_GiB=4.30 gc_s=0.1
+ 10   -1370.277011958   +   -9.15       -5.92   -0.400    1.712   0.30    9.5    25.0s
+RSS_GiB 4.30
+STEP_WALL_S 25.0 FREE_GiB 43.4
+SPIN_DIAG iteration=10 charge=1.698831e-06 spin=1.867424e-07 max_dCu=1.647150e-07
+FSM_DIAG iteration=10 M=-0.400000 eF_up=0.272319183 eF_down=0.261705389 deF=+1.061379e-02
+JOINT_RES iteration=10 density=1.208490e-06 Hubbard=8.279934e-08
+KBLOCK_START block=21 free_GiB=43.7 maxrss_GiB=4.30
+KBLOCK_END block=21 iterations=7 free_GiB=43.9 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=22 free_GiB=43.9 maxrss_GiB=4.30
+KBLOCK_END block=22 iterations=7 free_GiB=43.8 maxrss_GiB=4.30 gc_s=0.1
+ 11   -1370.277011958   +   -9.22       -5.99   -0.400    1.712   0.30    7.0    22.4s
+RSS_GiB 4.30
+STEP_WALL_S 22.5 FREE_GiB 43.5
+SPIN_DIAG iteration=11 charge=1.443067e-06 spin=1.596759e-07 max_dCu=9.375499e-08
+FSM_DIAG iteration=11 M=-0.400000 eF_up=0.272319248 eF_down=0.261705437 deF=+1.061381e-02
+JOINT_RES iteration=11 density=1.026630e-06 Hubbard=6.729650e-08
+KBLOCK_START block=23 free_GiB=43.8 maxrss_GiB=4.30
+KBLOCK_END block=23 iterations=11 free_GiB=43.8 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=24 free_GiB=43.8 maxrss_GiB=4.30
+KBLOCK_END block=24 iterations=11 free_GiB=43.7 maxrss_GiB=4.30 gc_s=0.1
+ 12   -1370.277011956   +   -8.80       -6.36   -0.400    1.712   0.30   11.0    28.9s
+RSS_GiB 4.30
+STEP_WALL_S 28.9 FREE_GiB 43.4
+SPIN_DIAG iteration=12 charge=6.088750e-07 spin=7.070395e-08 max_dCu=3.200322e-07
+FSM_DIAG iteration=12 M=-0.400000 eF_up=0.272319462 eF_down=0.261705607 deF=+1.061386e-02
+JOINT_RES iteration=12 density=4.334327e-07 Hubbard=2.134700e-08
+RSS_GiB 4.30
+STEP_WALL_S 0.7 FREE_GiB 43.9
+FSM_SUMMARY step=2 M=-0.40000000 M_KS=-0.40000000 h=-2.778e-09 F=-1370.277763934010 deF=+1.061e-02 iters=12 time_s=266.5
+
+==== FREE_CHECK at M*=-0.40000000 h=-2.778e-09 ====
+KBLOCK_START block=1 free_GiB=44.1 maxrss_GiB=4.30
+KBLOCK_END block=1 iterations=15 free_GiB=44.0 maxrss_GiB=4.30 gc_s=0.1
+KBLOCK_START block=2 free_GiB=44.0 maxrss_GiB=4.30
+KBLOCK_END block=2 iterations=15 free_GiB=43.4 maxrss_GiB=4.30 gc_s=0.1
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -1370.277763934                   -5.78   -0.400    1.712   0.30   15.0    38.7s
+RSS_GiB 4.30
+STEP_WALL_S 40.7 FREE_GiB 43.2
+SPIN_DIAG iteration=1 charge=2.329544e-06 spin=2.372771e-07 max_dCu=NaN
+JOINT_RES iteration=1 density=1.655759e-06 Hubbard=5.704676e-07
+RSS_GiB 4.30
+STEP_WALL_S 0.9 FREE_GiB 43.3
+FREE_CHECK_RESULT converged=true iters=1 d_rho=1.656e-06 M=-0.40000000 E=-1370.277763934001
+SAVED_SEED D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5_trials/seed_c28_fsm_v3.jld2
+SEED_SHA256 25ee4747e98d954fec4746b8b5657f6498100f6f726be9e6d9bb46358f5071d5
+FSM_END 2026-12-04T13:58:50.608 maxrss_GiB=4.3
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Debug: xc: Negative ρcore: -4.922044627261961e-8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\terms\xc.jl:43
+┌ Debug: determine_n_bands
+│   n_bands_converge = 148
+│   n_bands_compute = 158
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:80
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 2
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.2965114894111517e-5
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 3
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 8.60401553735535e-6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 4
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.6284605990376605e-6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 5
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 2.3447476254693317e-6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.6390500108157404e-6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 7.693314360043919e-7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 5.224852014656568e-7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.862396596221785e-7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 10
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.3309480012986596e-7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 11
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.5132008870719654e-8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 12
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.1591419260682624e-8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 13
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.807049239466611e-8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson adaptive depth: Deleting [1, 2]
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:95
+┌ Debug: Anderson depth: 12
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 6.397904707358646e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 2
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 7.941959923988049e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 3
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.977293387515944e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 4
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 4.405799219129898e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 5
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 2.0465183765801635e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 17 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 6
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.86915130967808e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 7
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.5703248298707566e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 8
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 1.4484146036061224e-9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 9
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 7.013509629114132e-10
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 10
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 6.04245171227623e-10
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: Anderson depth: 11
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\anderson.jl:66
+┌ Debug: AdaptiveDiagtol: 5.133151104028347e-10
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:218
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 18 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369
+┌ Debug: determine_n_bands
+│   n_bands_converge = 138
+│   n_bands_compute = 158
+│   n_bands_occ = 131
+│   n_bands_compute_ε = 139
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\nbands_algorithm.jl:108
+┌ Debug: Mixing smearing and temperature: DFTK.Smearing.Gaussian() 0.1
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\chi0models.jl:29
+┌ Debug: χ0Mixing GMRES on ε_adj converged in 19 ε-vec-products.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\mixing.jl:369

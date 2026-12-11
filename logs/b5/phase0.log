@@ -1,0 +1,161 @@
+
+#### 2026-11-13T10:21:50.112  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/versions.jl' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\phase0_versions.txt'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+
+#### 2026-11-13T10:21:53.512  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r/sizing.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+c28,false,2x2x2,28,260.6,0.0,1.9539,2.2951,90x90x80,8,8,6,12,9.2
+c28,true,2x2x2,28,261.6,-1.0,1.9539,2.2951,90x90x75,4,4,6,12,9.2
+c28,false,3x3x2,28,260.6,0.0,1.9539,2.2951,90x90x80,8,8,8,16,11.3
+c28,true,3x3x2,28,261.6,-1.0,1.9539,2.2951,90x90x75,4,4,8,16,11.3
+c28,false,4x4x2,28,260.6,0.0,1.9539,2.2951,90x90x80,8,8,14,28,17.6
+c28,true,4x4x2,28,261.6,-1.0,1.9539,2.2951,90x90x75,4,4,14,28,17.6
+c28,false,6x6x2,28,260.6,0.0,1.9539,2.2951,90x90x80,8,8,26,52,30.0
+c28,true,6x6x2,28,261.6,-1.0,1.9539,2.2951,90x90x75,4,4,26,52,30.0
+c56,false,1x1x1,56,521.2,0.0,1.9539,2.2951,128x128x80,16,16,1,2,7.2
+c56,true,1x1x1,56,522.2,-1.0,1.9539,2.2951,125x125x75,4,4,1,2,7.2
+c56,false,1x1x2,56,521.2,0.0,1.9539,2.2951,128x128x80,16,16,2,4,11.3
+c56,true,1x1x2,56,522.2,-1.0,1.9539,2.2951,125x125x75,4,4,2,4,11.3
+c56,false,2x2x1,56,521.2,0.0,1.9539,2.2951,128x128x80,16,16,4,8,19.6
+c56,true,2x2x1,56,522.2,-1.0,1.9539,2.2951,125x125x75,4,4,4,8,19.6
+c56,false,2x2x2,56,521.2,0.0,1.9539,2.2951,128x128x80,16,16,8,16,36.3
+c56,true,2x2x2,56,522.2,-1.0,1.9539,2.2951,125x125x75,4,4,8,16,36.3
+B2R_SIZING_DONE
+
+#### 2026-11-13T10:22:01.174  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b4/sizing_b4.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+c56,twin,0.0,k2x2x1,0 0 0,56,521.2,0.0,0,,128x128x80,16,16,4,4,8,20.4,26.3
+c56,twin,0.0,k2x2x1s,1//2 1//2 0//1,56,521.2,0.0,0,,128x128x80,16,16,4,1,2,7.5,8.1
+c56,twin,0.0,k2x2x2s,1//2 1//2 0//1,56,521.2,0.0,0,,128x128x80,16,16,8,2,4,11.8,14.2
+c56,twin,0.0,k2x2x1sx,1//2 0//1 0//1,56,521.2,0.0,0,,128x128x80,16,16,4,2,4,11.8,14.2
+c56,twin,0.0,k4x4x1s,1//2 1//2 0//1,56,521.2,0.0,0,,128x128x80,16,16,16,4,8,20.4,26.3
+c56,zn1,12.5,k2x2x1,0 0 0,56,522.2,-1.0,1,6.543,128x128x80,4,4,4,4,8,20.4,26.3
+c56,zn1,12.5,k2x2x1s,1//2 1//2 0//1,56,522.2,-1.0,1,6.543,128x128x80,4,4,4,1,2,7.5,8.1
+c56,zn1,12.5,k2x2x2s,1//2 1//2 0//1,56,522.2,-1.0,1,6.543,128x128x80,4,4,8,2,4,11.8,14.2
+c56,zn1,12.5,k2x2x1sx,1//2 0//1 0//1,56,522.2,-1.0,1,6.543,128x128x80,4,4,4,2,4,11.8,14.2
+c56,zn1,12.5,k4x4x1s,1//2 1//2 0//1,56,522.2,-1.0,1,6.543,128x128x80,4,4,16,4,8,20.4,26.3
+c56,zn2,25.0,k2x2x1,0 0 0,56,523.2,-2.0,2,6.543,128x128x80,8,8,4,4,8,20.4,26.3
+c56,zn2,25.0,k2x2x1s,1//2 1//2 0//1,56,523.2,-2.0,2,6.543,128x128x80,8,8,4,1,2,7.5,8.1
+c56,zn2,25.0,k2x2x2s,1//2 1//2 0//1,56,523.2,-2.0,2,6.543,128x128x80,8,8,8,2,4,11.8,14.2
+c56,zn2,25.0,k2x2x1sx,1//2 0//1 0//1,56,523.2,-2.0,2,6.543,128x128x80,8,8,4,2,4,11.8,14.2
+c56,zn2,25.0,k4x4x1s,1//2 1//2 0//1,56,523.2,-2.0,2,6.543,128x128x80,8,8,16,4,8,20.4,26.3
+c56,zn3,37.5,k2x2x1,0 0 0,56,524.2,-3.0,3,5.526,128x128x80,4,4,4,4,8,20.4,26.3
+c56,zn3,37.5,k2x2x1s,1//2 1//2 0//1,56,524.2,-3.0,3,5.526,128x128x80,4,4,4,1,2,7.5,8.1
+c56,zn3,37.5,k2x2x2s,1//2 1//2 0//1,56,524.2,-3.0,3,5.526,128x128x80,4,4,8,2,4,11.8,14.2
+c56,zn3,37.5,k2x2x1sx,1//2 0//1 0//1,56,524.2,-3.0,3,5.526,128x128x80,4,4,4,2,4,11.8,14.2
+c56,zn3,37.5,k4x4x1s,1//2 1//2 0//1,56,524.2,-3.0,3,5.526,128x128x80,4,4,16,4,8,20.4,26.3
+c56,zn2p,25.0,k2x2x1,0 0 0,56,523.2,0.0,2,3.908,128x128x80,1,1,4,4,8,20.4,26.3
+c56,zn2p,25.0,k2x2x1s,1//2 1//2 0//1,56,523.2,0.0,2,3.908,128x128x80,1,1,4,4,8,20.4,26.3
+c56,zn2p,25.0,k2x2x2s,1//2 1//2 0//1,56,523.2,0.0,2,3.908,128x128x80,1,1,8,8,16,37.5,50.6
+c56,zn2p,25.0,k2x2x1sx,1//2 0//1 0//1,56,523.2,0.0,2,3.908,128x128x80,1,1,4,4,8,20.4,26.3
+c56,zn2p,25.0,k4x4x1s,1//2 1//2 0//1,56,523.2,0.0,2,3.908,128x128x80,1,1,16,16,32,71.8,99.3
+B4_SIZING_DONE
+
+#### 2026-11-13T10:22:08.987  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b4/test_series_analysis.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+CARD c28_zn_k3x3x1_t003 (1 Zn, 25.0%): M = -0.4000 μB (-0.4000 per Zn), ∫|m| 1.4270 (twin 2.0973); E_F − E_F(twin) = +0.044 eV (aligned +0.067)
+  spin 1: 130.6000 e, highest occupied -0.174 eV, lowest empty +0.072 eV
+  spin 2: 131.0000 e, highest occupied -0.743 eV, lowest empty +0.657 eV
+  Zn atom 1: m = -0.0169 μB, Δq = +0.817 e, 3d count 9.916, d(x²−y²) 1.964 (Cu in twin 1.578), level − Cu level (aligned) -0.939 eV
+  Cu_dn_nn2_nnn0_3rd0    (2): |m| 0.3544 -> 0.2640 μB (-0.0904), Δq +0.0356 e
+  Cu_up_nn0_nnn4_3rd0    (1): |m| 0.3544 -> 0.3194 μB (-0.0350), Δq +0.0149 e
+  O2_zn0                 (4): sphere m -0.0000 -> +0.0035 μB, Δq -0.0023 e
+  O2_zn1                 (4): sphere m -0.0000 -> -0.0440 μB, Δq +0.0125 e
+  RE2O2-layer potential offset -0.0231 eV (atoms -0.0652 … +0.0126)
+net moment of the Zn cell (μB)     new -0.40000000  accepted -0.40000000  difference +5.55e-17
+∫|m| of the Zn cell (μB)           new +1.42702980  accepted +1.42702980  difference +0.00e+00
+Zn sphere moment (μB)              new -0.01685306  accepted -0.01685306  difference +0.00e+00
+Zn sphere charge change (e)        new +0.81696924  accepted +0.81696924  difference +0.00e+00
+shell-1 Cu |m| change (μB)         new -0.09040067  accepted -0.09040067  difference +0.00e+00
+shell-1 Cu Δq (e)                  new +0.03559082  accepted +0.03559082  difference +0.00e+00
+Zn d(x²−y²) count                  new +1.96445656  accepted +1.96445656  difference -9.55e-15
+Zn 3d centre, spin 1 (eV)          new -6.51581135  accepted -6.51581135  difference +7.99e-15
+E_F − E_F(twin) (eV)               new +0.04396689  accepted +0.04396689  difference +9.71e-17
+aligned Zn − Cu 3d level (eV)      new -0.938951  accepted -0.938950
+class of the Cu next to the Zn: Cu_dn_nn2_nnn0_3rd0
+SERIES_ANALYSIS_TEST_PASS
+
+#### 2026-11-13T10:27:52.051  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/test_explicit_k.jl' c28`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+EXPLICIT_K_TEST 2026-11-13T10:28:01.678 cell=c28 source=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b2r\scfres_c28_twin_k3x3x1_t003.jld2
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ------
+  1   -1350.622902728                   -7.59    0.000    2.097    4.9    92.7s
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ------
+  1   -1350.622902728                   -7.59    0.000    2.097    4.9    68.1s
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+k-points                           difference 0.000e+00 (tolerance 0e+00) pass
+k-weights                          difference 0.000e+00 (tolerance 0e+00) pass
+symmetry count                     difference 0.000e+00 (tolerance 0e+00) pass
+symmetry operations                difference 0.000e+00 (tolerance 0e+00) pass
+FFT grid                           difference 0.000e+00 (tolerance 0e+00) pass
+plane waves per k-point            difference 0.000e+00 (tolerance 0e+00) pass
+energy of the stored state (Ha)    difference 0.000e+00 (tolerance 1e-10) pass
+energy after one SCF step (Ha)     difference 0.000e+00 (tolerance 1e-09) pass
+stored energy -1350.622902727550; state energy on the mesh basis -1350.622902727585 (difference -3.43e-11); after one step -1350.622902727585
+k-points 8 spin-resolved, symmetries 8, FFT 90x90x80
+EXPLICIT_K_TEST_PASS
+
+#### 2026-11-13T10:34:49.489  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/test_explicit_k.jl' c56`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+EXPLICIT_K_TEST 2026-11-13T10:34:56.459 cell=c56 source=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data\b4\scfres_c56_twin_k2x2x2s_t003.jld2
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ------
+  1   -2701.260746590                   -7.06    0.000    4.063    5.0     292s
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ------
+  1   -2701.260746590                   -7.06    0.000    4.063    5.0     282s
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+k-points                           difference 0.000e+00 (tolerance 0e+00) pass
+k-weights                          difference 0.000e+00 (tolerance 0e+00) pass
+symmetry count                     difference 0.000e+00 (tolerance 0e+00) pass
+symmetry operations                difference 0.000e+00 (tolerance 0e+00) pass
+FFT grid                           difference 0.000e+00 (tolerance 0e+00) pass
+plane waves per k-point            difference 0.000e+00 (tolerance 0e+00) pass
+energy of the stored state (Ha)    difference 0.000e+00 (tolerance 1e-10) pass
+energy after one SCF step (Ha)     difference 0.000e+00 (tolerance 1e-09) pass
+stored energy -2701.260746590468; state energy on the mesh basis -2701.260746590467 (difference 1.82e-12); after one step -2701.260746590466
+k-points 4 spin-resolved, symmetries 16, FFT 128x128x80
+EXPLICIT_K_TEST_PASS
+
+#### 2026-11-13T10:53:00.648  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/sizing_b5.jl'`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=, ECCO_FFT_THREADS=1, ECCO_AFFINITY=]
+regress_i9_c28_twin_k3x3x1_t003,c28,twin,k3x3x1,0.003,7,40,28,260.6,0.0,0.0,NaN,90x90x80,8,8,4,8,9.7
+c56_twin_kA_t003,c56,twin,kA,0.003,7,40,56,521.2,0.0,0.0,NaN,128x128x80,16,16,6,12,46.2
+c56_zn1_kA_t003,c56,zn1,kA,0.003,7,40,56,522.2,12.5,-1.0,6.543,128x128x80,4,4,6,12,46.2
+c56_twin_kB_t003,c56,twin,kB,0.003,7,40,56,521.2,0.0,0.0,NaN,128x128x80,16,16,6,12,46.2
+c56_zn1_kB_t003,c56,zn1,kB,0.003,7,40,56,522.2,12.5,-1.0,6.543,128x128x80,4,4,6,12,46.2
+c56_twin_kA_t005,c56,twin,kA,0.005,7,40,56,521.2,0.0,0.0,NaN,128x128x80,16,16,6,12,46.2
+c56_zn1_kA_t005,c56,zn1,kA,0.005,7,40,56,522.2,12.5,-1.0,6.543,128x128x80,4,4,6,12,46.2
+c56_twin_k4x4x1s_t003,c56,twin,k4x4x1s,0.003,7,40,56,521.2,0.0,0.0,NaN,128x128x80,16,16,4,8,31.6
+c56_zn1_k4x4x1s_t003,c56,zn1,k4x4x1s,0.003,7,40,56,522.2,12.5,-1.0,6.543,128x128x80,4,4,4,8,31.6
+c56_zn3_k4x4x1s_t003,c56,zn3,k4x4x1s,0.003,7,40,56,524.2,37.5,-3.0,5.526,128x128x80,4,4,4,8,31.6
+c28_twin_k6x6x2_t003,c28,twin,k6x6x2,0.003,7,40,28,260.6,0.0,0.0,NaN,90x90x80,8,8,26,52,49.8
+c28_zn1_k6x6x2_t003,c28,zn1,k6x6x2,0.003,7,40,28,261.6,25.0,-1.0,6.543,90x90x80,4,4,26,52,49.8
+c28_twin_k3x3x1_t003_E50,c28,twin,k3x3x1,0.003,7,50,28,260.6,0.0,0.0,NaN,100x100x90,8,8,4,8,12.6
+c28_zn1_k3x3x1_t003_E50,c28,zn1,k3x3x1,0.003,7,50,28,261.6,25.0,-1.0,6.543,100x100x90,4,4,4,8,12.6
+c28_twin_k3x3x1_t003_U5,c28,twin,k3x3x1,0.003,5,40,28,260.6,0.0,0.0,NaN,90x90x80,8,8,4,8,9.7
+c28_zn1_k3x3x1_t003_U5,c28,zn1,k3x3x1,0.003,5,40,28,261.6,25.0,-1.0,6.543,90x90x80,4,4,4,8,9.7
+c28_twin_k3x3x1_t003_U9,c28,twin,k3x3x1,0.003,9,40,28,260.6,0.0,0.0,NaN,90x90x80,8,8,4,8,9.7
+c28_zn1_k3x3x1_t003_U9,c28,zn1,k3x3x1,0.003,9,40,28,261.6,25.0,-1.0,6.543,90x90x80,4,4,4,8,9.7
+c112_twin_kA_t003,c112,twin,kA,0.003,7,40,112,1042.4,0.0,0.0,NaN,192x192x80,32,32,1,2,31.6
+c112_zn1_kA_t003,c112,zn1,kA,0.003,7,40,112,1043.4,6.25,-1.0,6.543,192x192x80,4,4,1,2,31.6
+c112_twin_kB_t003,c112,twin,kB,0.003,7,40,112,1042.4,0.0,0.0,NaN,192x192x80,32,32,1,2,31.6
+c112_zn1_kB_t003,c112,zn1,kB,0.003,7,40,112,1043.4,6.25,-1.0,6.543,192x192x80,4,4,1,2,31.6
+c112_twin_kA_t005,c112,twin,kA,0.005,7,40,112,1042.4,0.0,0.0,NaN,192x192x80,32,32,1,2,31.6
+c112_zn1_kA_t005,c112,zn1,kA,0.005,7,40,112,1043.4,6.25,-1.0,6.543,192x192x80,4,4,1,2,31.6
+c126_twin_kA_t003,c126,twin,kA,0.003,7,40,126,1172.7,0.0,0.0,NaN,192x192x75,36,36,1,2,39.3
+c126_zn1_kA_t003,c126,zn1,kA,0.003,7,40,126,1173.7,5.555555555555555,-1.0,6.543,192x192x75,4,4,1,2,39.3
+c126_twin_kA_t005,c126,twin,kA,0.005,7,40,126,1172.7,0.0,0.0,NaN,192x192x75,36,36,1,2,39.3
+c126_zn1_kA_t005,c126,zn1,kA,0.005,7,40,126,1173.7,5.555555555555555,-1.0,6.543,192x192x75,4,4,1,2,39.3
+B5_SIZING_DONE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\results\b5\sizing.csv

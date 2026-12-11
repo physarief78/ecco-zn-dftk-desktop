@@ -1,0 +1,24 @@
+logical_cpus = 32
+"sizing_b4_sizing.csv" = true
+date = "2026-11-13T10:21:49.916"
+explicit_k_c28 = true
+"sizing_b2r_sizing.csv" = true
+series_analysis_test = true
+sizing_b5 = true
+explicit_k_c56 = true
+cpu = "13th Gen Intel(R) Core(TM) i9-13900K"
+versions = true
+host = "B-Infinite"
+ram_GB = 63.774269104003906
+
+[regression]
+maxrss_GiB = "6.936847686767578"
+pass = true
+nk = "8"
+iterations = "13"
+nsym = "8"
+dEF_Ha = 3.5506969586762693e-10
+dMabs_muB = 7.250156031091137e-10
+elapsed_s = "1369.518000125885"
+dE_Ha = 3.433342499192804e-11
+fft = "90x90x80"

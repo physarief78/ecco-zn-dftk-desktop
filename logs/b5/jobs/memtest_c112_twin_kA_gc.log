@@ -1,0 +1,128 @@
+
+#### 2026-11-29T22:35:47.819  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' --heap-size-hint=42G 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/run_b5.jl' c112_twin_kA_t003 afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 warm=data/b5/seed_c112_twin_kA_t003_afm.jld2 diagtol_first=1e-10 id=memtest_c112_twin_kA_gc maxiter=1 gc_kblocks=true`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=42G, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+OVERRIDE afm_translation=true
+OVERRIDE tol=1.0e-8
+OVERRIDE hubbard_tol=1.0e-9
+OVERRIDE verify_maxiter=1
+OVERRIDE verify_release=true
+OVERRIDE verify_tol=1.0e-7
+OVERRIDE release_limit=1.0e-7
+OVERRIDE verify_hubbard_change=1.0e-7
+OVERRIDE warm=data/b5/seed_c112_twin_kA_t003_afm.jld2
+OVERRIDE diagtol_first=1.0e-10
+OVERRIDE id=memtest_c112_twin_kA_gc
+OVERRIDE maxiter=1
+OVERRIDE gc_kblocks=true
+B5_BEGIN 2026-11-29T22:35:53.603 id=memtest_c112_twin_kA_gc threads=16 fft_threads=1 julia_threads=16 affinity=0xFFFF host=B-Infinite cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32 total_GiB=63.8 free_GiB=48.1
+
+==== JOB memtest_c112_twin_kA_gc 2026-11-29T22:35:53.655 ====
+START id=memtest_c112_twin_kA_gc cell=c112 zn=false mesh=kA N=1042.4 nk=2 nsym=32 fft=(192, 192, 80) 2026-11-29T22:42:08.042
+CODE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=Any[]
+SETTINGS U_eV=7 Ecut_Ha=40 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.416667, -0.416667, 0.0]] kweights=[1.0]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/seed_c112_twin_kA_t003_afm.jld2 N -> 1042.4
+AFM_TRANSLATION fft_shift=(48, 0, 0) order=4 Cu_sites=16
+KBLOCK_START block=1 free_GiB=35.4 maxrss_GiB=14.77
+KBLOCK_END block=1 iterations=75 free_GiB=36.9 maxrss_GiB=26.04 gc_s=0.5
+KBLOCK_START block=2 free_GiB=5.2 maxrss_GiB=44.62
+KBLOCK_END block=2 iterations=51 free_GiB=34.9 maxrss_GiB=44.62 gc_s=0.3
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -5402.485580000                   -7.35    0.000    8.496   0.30   63.0    1.50h
+RSS_GiB 44.62
+STEP_WALL_S 5420.7 FREE_GiB 37.5
+AFM_DEFECT iteration=1 density=3.678856064e-12 Hubbard=4.020952981e-13 raw_M=1.042883005e-12
+JOINT_RES iteration=1 density=4.477874e-08 Hubbard=2.185519e-08
+RSS_GiB 44.62
+STEP_WALL_S 8.0 FREE_GiB 37.1
+JOB_DONE id=memtest_c112_twin_kA_gc status=failed elapsed_s=5803.0
+SCF memtest_c112_twin_kA_gc did not converge (checkpoint kept for restart)
+Stacktrace:
+ [1] error(s::String)
+   @ Base .\error.jl:44
+ [2] _run_or_resume_joint_scf(basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, cell::@NamedTuple{name::String, zn::Bool, lattice::Matrix{Float64}, species::Vector{Symbol}, positions::Vector{Vector{Float64}}, moments::Vector{Float64}, M::Matrix{Int64}, n_fu::Int64, a::Float64, c::Float64, zn_index::Vector{Any}, keep_cu::Vector{Int64}}, config::Dict{String, Any}, bands::AdaptiveBands, callback::Function, tol::Float64, checkpoint::String, unverified::String)
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:458
+ [3] solve(config::Dict{String, Any})
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:588
+ [4] main(args::Vector{String})
+   @ Main D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:49
+ [5] top-level scope
+   @ D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:65
+ [6] include(mod::Module, _path::String)
+   @ Base .\Base.jl:309
+ [7] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:344
+ [8] _start()
+   @ Base .\client.jl:577
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+B5_STOPPED_ON_FAILURE 2026-11-30T00:12:37.670
+
+#### 2026-11-30T00:59:18.379  `'C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\bin\julia.exe' -C native '-JC:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\lib\julia\sys.dll' -g1 --startup-file=no --startup-file=no --threads=16 '--project=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\env_i9' --heap-size-hint=42G 'D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5/run_b5.jl' c112_twin_kA_t003 afm_translation=true tol=1e-8 hubbard_tol=1e-9 verify_maxiter=1 verify_release=true verify_tol=1e-7 release_limit=1e-7 verify_hubbard_change=1e-7 warm=data/b5/seed_c112_twin_kA_t003_afm.jld2 diagtol_first=1e-10 id=memtest_c112_twin_kA_gc maxiter=1 gc_kblocks=true`  [ECCO_THREADS=16, JULIA_LOAD_PATH=@;@stdlib, ECCO_HEAP_HINT=42G, ECCO_FFT_THREADS=1, ECCO_AFFINITY=0xFFFF]
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+OVERRIDE afm_translation=true
+OVERRIDE tol=1.0e-8
+OVERRIDE hubbard_tol=1.0e-9
+OVERRIDE verify_maxiter=1
+OVERRIDE verify_release=true
+OVERRIDE verify_tol=1.0e-7
+OVERRIDE release_limit=1.0e-7
+OVERRIDE verify_hubbard_change=1.0e-7
+OVERRIDE warm=data/b5/seed_c112_twin_kA_t003_afm.jld2
+OVERRIDE diagtol_first=1.0e-10
+OVERRIDE id=memtest_c112_twin_kA_gc
+OVERRIDE maxiter=1
+OVERRIDE gc_kblocks=true
+B5_BEGIN 2026-11-30T00:59:28.795 id=memtest_c112_twin_kA_gc threads=16 fft_threads=1 julia_threads=16 affinity=0xFFFF host=B-Infinite cpu=13th Gen Intel(R) Core(TM) i9-13900K logical_cpus=32 total_GiB=63.8 free_GiB=48.7
+
+==== JOB memtest_c112_twin_kA_gc 2026-11-30T00:59:28.858 ====
+START id=memtest_c112_twin_kA_gc cell=c112 zn=false mesh=kA N=1042.4 nk=2 nsym=32 fft=(192, 192, 80) 2026-11-30T01:05:45.106
+CODE D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=Any[]
+SETTINGS U_eV=7 Ecut_Ha=40 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.416667, -0.416667, 0.0]] kweights=[1.0]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5/seed_c112_twin_kA_t003_afm.jld2 N -> 1042.4
+AFM_TRANSLATION fft_shift=(48, 0, 0) order=4 Cu_sites=16
+KBLOCK_START block=1 free_GiB=36.0 maxrss_GiB=14.77
+KBLOCK_END block=1 iterations=75 free_GiB=37.1 maxrss_GiB=26.05 gc_s=0.3
+KBLOCK_START block=2 free_GiB=32.7 maxrss_GiB=26.05
+KBLOCK_END block=2 iterations=52 free_GiB=34.9 maxrss_GiB=27.92 gc_s=0.3
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -5402.485580000                   -7.35    0.000    8.496   0.30   63.5    1.50h
+RSS_GiB 27.92
+STEP_WALL_S 5423.6 FREE_GiB 23.5
+AFM_DEFECT iteration=1 density=3.150531045e-12 Hubbard=4.014753615e-13 raw_M=2.760429957e-13
+JOINT_RES iteration=1 density=4.477866e-08 Hubbard=2.185509e-08
+RSS_GiB 27.92
+STEP_WALL_S 8.2 FREE_GiB 33.0
+JOB_DONE id=memtest_c112_twin_kA_gc status=failed elapsed_s=5809.0
+SCF memtest_c112_twin_kA_gc did not converge (checkpoint kept for restart)
+Stacktrace:
+ [1] error(s::String)
+   @ Base .\error.jl:44
+ [2] _run_or_resume_joint_scf(basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, cell::@NamedTuple{name::String, zn::Bool, lattice::Matrix{Float64}, species::Vector{Symbol}, positions::Vector{Vector{Float64}}, moments::Vector{Float64}, M::Matrix{Int64}, n_fu::Int64, a::Float64, c::Float64, zn_index::Vector{Any}, keep_cu::Vector{Int64}}, config::Dict{String, Any}, bands::AdaptiveBands, callback::Function, tol::Float64, checkpoint::String, unverified::String)
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:458
+ [3] solve(config::Dict{String, Any})
+   @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:588
+ [4] main(args::Vector{String})
+   @ Main D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:49
+ [5] top-level scope
+   @ D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\b5\run_b5.jl:65
+ [6] include(mod::Module, _path::String)
+   @ Base .\Base.jl:309
+ [7] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:344
+ [8] _start()
+   @ Base .\client.jl:577
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+┌ Warning: SCF not converged.
+└ @ DFTK D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\DFTK.jl-ecco\src\scf\scf_callbacks.jl:67
+B5_STOPPED_ON_FAILURE 2026-11-30T02:36:17.937

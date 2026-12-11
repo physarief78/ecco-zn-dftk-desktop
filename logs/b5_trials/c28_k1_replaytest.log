@@ -1,0 +1,40 @@
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+FSM_BEGIN 2026-12-04T21:22:10.742 job=c28_zn1_k3x3x1_t003_U5 tag=c28_k1_replaytest threads=16 affinity=0xFFFF free_GiB=46.7
+FSM_SETTINGS mixing=LdosMixing(RPA=true, reltol=1.0e-6) history=20 damping=0.3 maxiter_pt=60 tol_coarse=1.0e-5 tol_fine=5.0e-7 m_tol=1.0e-7 max_points=3 diagtol_first=1.0e-7 free_tol=4.9999999999999996e-6 free_maxiter=10 replay_points=2
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5_trials/seed_c28_fsm_v3.jld2 N -> 261.6
+FSM_SEED M=-0.35000000 M_KS=-0.40000000 h=-5.000e-02 warm_M=-0.40000000 (not re-evaluated)
+FSM_REPLAY step=1 M=-0.40000000 M_KS=-0.40000000 h=-2.779e-09 tol=1.0e-05
+FSM_REPLAY step=2 M=-0.40000000 M_KS=-0.40000000 h=-2.778e-09 tol=5.0e-07
+
+==== FREE_CHECK at M*=-0.40000000 h=-2.778e-09 ====
+KBLOCK_START block=1 free_GiB=45.7 maxrss_GiB=2.25
+KBLOCK_END block=1 iterations=78 free_GiB=45.9 maxrss_GiB=3.64 gc_s=0.1
+KBLOCK_START block=2 free_GiB=45.7 maxrss_GiB=3.64
+KBLOCK_END block=2 iterations=53 free_GiB=45.8 maxrss_GiB=3.75 gc_s=0.1
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -1370.277763934                   -5.29   -0.400    1.712   0.30   65.5     117s
+RSS_GiB 3.75
+STEP_WALL_S 120.7 FREE_GiB 45.7
+SPIN_DIAG iteration=1 charge=7.243828e-06 spin=3.873031e-07 max_dCu=NaN
+JOINT_RES iteration=1 density=5.129476e-06 Hubbard=1.137289e-06
+KBLOCK_START block=3 free_GiB=45.6 maxrss_GiB=3.75
+KBLOCK_END block=3 iterations=12 free_GiB=45.7 maxrss_GiB=3.75 gc_s=0.1
+KBLOCK_START block=4 free_GiB=45.7 maxrss_GiB=3.75
+KBLOCK_END block=4 iterations=12 free_GiB=45.6 maxrss_GiB=3.97 gc_s=0.1
+  2   -1370.277763934      -10.53       -5.39   -0.400    1.712   0.30   12.0    39.7s
+RSS_GiB 3.97
+STEP_WALL_S 37.6 FREE_GiB 45.5
+SPIN_DIAG iteration=2 charge=5.712288e-06 spin=5.090280e-07 max_dCu=1.358481e-07
+JOINT_RES iteration=2 density=4.055203e-06 Hubbard=9.076112e-07
+RSS_GiB 3.97
+STEP_WALL_S 1.5 FREE_GiB 45.6
+FREE_CHECK_RESULT converged=true iters=2 d_rho=4.055e-06 M=-0.40000000 E=-1370.277763933944
+SAVED_SEED D:\_data_xuser\Arief\ECCO-daffa-research\ecco_b5\02_dftk\ecco_zn_dilute\data/b5_trials/seed_c28_fsm_replaytest.jld2
+SEED_SHA256 9e6e7e488506f1d87b3d24ec1327363b122bc56f7386cc6b29f944f0623c064e
+FSM_END 2026-12-04T21:25:31.093 maxrss_GiB=3.97
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16

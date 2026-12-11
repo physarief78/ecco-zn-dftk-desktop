@@ -1,0 +1,13 @@
+c56_step2_s = "106.4"
+source = "bench_i9.csv 2026-11-13T13:35:03.608: fastest P16_hyperthreads 1011.8 s; chosen P16_hyperthreads 1011.8 s; heap hint 12G: maxrss 17.02 vs 16.32 GiB"
+pair_P_alone_total_s = 1011.8
+pair_P_total_s = 1512.7
+second_job_on_E_cores = false
+e_core_mask = "0xFFFF0000"
+fft_threads = 1
+affinity = "0xFFFF"
+heap_size_hint = ""
+pair_E_total_s = 1791.4
+threads = 16
+e_core_threads = 16
+processors = "hybrid: 8 P-cores with 16 threads (mask 0xFFFF, one per core 0x5555) and 16 E-core threads (mask 0xFFFF0000)"

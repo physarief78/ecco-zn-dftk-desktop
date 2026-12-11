@@ -1,0 +1,65 @@
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 16
+│   n_DFTK = 16
+│   n_fft = 1
+└   n_blas = 16
+SOLVER_TRIAL id=trial_twin_kA_2a5f7f0f2867d9f7_afm warm=data\b5\checkpoint_c112_twin_kA_t003.jld2 min_Δρ_of_seed=6.597137839271797e-7
+START id=trial_twin_kA_2a5f7f0f2867d9f7_afm cell=c112 zn=false mesh=kA N=1042.4 nk=2 nsym=32 fft=(192, 192, 80) 2026-11-20T19:18:41.350
+CODE D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=Any[]
+SETTINGS U_eV=7 Ecut_Ha=40.0 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.416667, -0.416667, 0.0]] kweights=[1.0]
+WARM_START cell_state=D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\checkpoint_c112_twin_kA_t003.jld2 N -> 1042.4
+AFM_TRANSLATION fft_shift=(48, 0, 0) order=4 Cu_sites=16
+ERROR: LoadError: OutOfMemoryError()
+Stacktrace:
+  [1] GenericMemory
+    @ .\boot.jl:588 [inlined]
+  [2] new_as_memoryref
+    @ .\boot.jl:605 [inlined]
+  [3] Array
+    @ .\boot.jl:652 [inlined]
+  [4] Array
+    @ .\boot.jl:662 [inlined]
+  [5] zeros
+    @ .\array.jl:626 [inlined]
+  [6] Matrix{ComplexF64}(s::UniformScaling{Bool}, dims::Tuple{Int64, Int64})
+    @ LinearAlgebra C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\share\julia\stdlib\v1.13\LinearAlgebra\src\uniformscaling.jl:438
+  [7] Array
+    @ C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\share\julia\stdlib\v1.13\LinearAlgebra\src\uniformscaling.jl:445 [inlined]
+  [8] Array
+    @ C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\share\julia\stdlib\v1.13\LinearAlgebra\src\abstractq.jl:314 [inlined]
+  [9] convert
+    @ C:\Users\x-user\.julia\juliaup\julia-1.13.3+0.x64.w64.mingw32\share\julia\stdlib\v1.13\LinearAlgebra\src\abstractq.jl:52 [inlined]
+ [10] ortho_qr(φk::Matrix{ComplexF64})
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\common\ortho.jl:1
+ [11] interpolate_kpoint(data_in::Matrix{ComplexF64}, basis_in::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, kpoint_in::Kpoint{Float64, Vector{StaticArraysCore.SVector{3, Int64}}, Vector{Int64}}, basis_out::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, kpoint_out::Kpoint{Float64, Vector{StaticArraysCore.SVector{3, Int64}}, Vector{Int64}})
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\interpolation.jl:115
+ [12] interpolate_kpoint(data_in::Matrix{ComplexF64}, basis_in::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, kpoint_in::Kpoint{Float64, Vector{StaticArraysCore.SVector{3, Int64}}, Vector{Int64}}, basis_out::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, kpoint_out::Kpoint{Float64, Vector{StaticArraysCore.SVector{3, Int64}}, Vector{Int64}}, ::Val{1})
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\interpolation.jl:123
+ [13] diagonalize_all_kblocks(eigensolver::typeof(lobpcg_hyper), ham::Hamiltonian, nev_per_kpoint::Int64; ψguess::Nothing, prec_type::Type{PreconditionerTPA}, interpolate_kpoints::Bool, tol::Float64, miniter::Int64, maxiter::Int64, n_conv_check::Int64)
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\eigen\diag.jl:46
+ [14] next_density(ham::Hamiltonian, nbandsalg::AdaptiveBands, fermialg::FermiBisection; eigensolver::Function, ψ::Nothing, eigenvalues::Nothing, occupation::Nothing, kwargs::@Kwargs{miniter::Int64, tol::Float64})
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\scf\self_consistent_field.jl:101
+ [15] (::DFTK.var"#fixpoint_map#1181"{ScfConvergenceDensity, Int64, χ0Mixing, Float64, typeof(lobpcg_hyper), AdaptiveDiagtol, AdaptiveBands, FermiBisection, AceExx, ComposedFunction{Main.ECCOB2R.var"#solve##2#solve##3"{Base.RefValue{Float64}, Float64, Bool, Bool, ScfDefaultCallback, Float64}, ScfSaveCheckpoints}, Bool, Int64, PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, Dates.DateTime, UInt64})(Din::Array{Float64, 4}, info::@NamedTuple{basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, ρ::Array{Float64, 4}, τ::Nothing, hubbard_n::Vector{Array{Matrix{ComplexF64}, 3}}, ψ::Nothing, occupation::Nothing, eigenvalues::Nothing, εF::Nothing, n_iter::Int64, n_matvec::Int64, timedout::Bool, converged::Bool, history_Etot::Vector{Float64}, history_Δρ::Vector{Float64}, history_Δτ::Vector{Float64}})
+    @ DFTK .\none:-1
+ [16] (::Main.ECCOB2R.var"#projected_update#64"{DFTK.var"#fixpoint_map#1181"{ScfConvergenceDensity, Int64, χ0Mixing, Float64, typeof(lobpcg_hyper), AdaptiveDiagtol, AdaptiveBands, FermiBisection, AceExx, ComposedFunction{Main.ECCOB2R.var"#solve##2#solve##3"{Base.RefValue{Float64}, Float64, Bool, Bool, ScfDefaultCallback, Float64}, ScfSaveCheckpoints}, Bool, Int64, PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, Dates.DateTime, UInt64}, Main.ECCOB2R.SpinTranslation})(ρ::Array{Float64, 4}, info::@NamedTuple{basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, ρ::Array{Float64, 4}, τ::Nothing, hubbard_n::Vector{Array{Matrix{ComplexF64}, 3}}, ψ::Nothing, occupation::Nothing, eigenvalues::Nothing, εF::Nothing, n_iter::Int64, n_matvec::Int64, timedout::Bool, converged::Bool, history_Etot::Vector{Float64}, history_Δρ::Vector{Float64}, history_Δτ::Vector{Float64}})
+    @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b2r\trial_solver.jl:94
+ [17] (::Main.ECCOB1.CoupledHubbardSolver)(f::Main.ECCOB2R.var"#projected_update#64"{DFTK.var"#fixpoint_map#1181"{ScfConvergenceDensity, Int64, χ0Mixing, Float64, typeof(lobpcg_hyper), AdaptiveDiagtol, AdaptiveBands, FermiBisection, AceExx, ComposedFunction{Main.ECCOB2R.var"#solve##2#solve##3"{Base.RefValue{Float64}, Float64, Bool, Bool, ScfDefaultCallback, Float64}, ScfSaveCheckpoints}, Bool, Int64, PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, Dates.DateTime, UInt64}, Main.ECCOB2R.SpinTranslation}, density0::Array{Float64, 4}, info0::@NamedTuple{basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}, ρ::Array{Float64, 4}, τ::Nothing, hubbard_n::Vector{Array{Matrix{ComplexF64}, 3}}, ψ::Nothing, occupation::Nothing, eigenvalues::Nothing, εF::Nothing, n_iter::Int64, n_matvec::Int64, timedout::Bool, converged::Bool, history_Etot::Vector{Float64}, history_Δρ::Vector{Float64}, history_Δτ::Vector{Float64}}; maxiter::Int64, damping::Float64)
+    @ Main.ECCOB1 D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b1\coupled_solver.jl:49
+ [18] #_#63
+    @ D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b2r\trial_solver.jl:104 [inlined]
+ [19] self_consistent_field(basis::PlaneWaveBasis{Float64, Float64, DFTK.CPU, FFTGrid{Float64, Float64, Array{StaticArraysCore.SVector{3, Int64}, 3}, Array{StaticArraysCore.SVector{3, Float64}, 3}}, Vector{StaticArraysCore.SVector{3, Int64}}}; ρ::Array{Float64, 4}, τ::Nothing, hubbard_n::Vector{Array{Matrix{ComplexF64}, 3}}, ψ::Nothing, occupation::Nothing, eigenvalues::Nothing, tol::Float64, is_converged::ScfConvergenceDensity, miniter::Int64, maxiter::Int64, maxtime::Dates.Year, mixing::χ0Mixing, damping::Float64, solver::Main.ECCOB2R.SupercellAFMSolver, eigensolver::typeof(lobpcg_hyper), diagtolalg::AdaptiveDiagtol, nbandsalg::AdaptiveBands, fermialg::FermiBisection, exxalg::AceExx, callback::ComposedFunction{Main.ECCOB2R.var"#solve##2#solve##3"{Base.RefValue{Float64}, Float64, Bool, Bool, ScfDefaultCallback, Float64}, ScfSaveCheckpoints}, compute_consistent_energies::Bool, seed::Int64, response::ResponseOptions)
+    @ DFTK D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\DFTK.jl-ecco\src\scf\self_consistent_field.jl:165
+ [20] solve(config::Dict{String, Any})
+    @ Main.ECCOB2R D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b2r\common_b2r.jl:355
+ [21] main(args::Vector{String})
+    @ Main D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b5\solver_trial.jl:135
+ [22] top-level scope
+    @ D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b5\solver_trial.jl:139
+ [23] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [24] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [25] _start()
+    @ Base .\client.jl:577
+in expression starting at D:\_data_xuser\Arief\ECCO-B5-solver-20261120\work\ecco_b5\02_dftk\ecco_zn_dilute\b5\solver_trial.jl:139

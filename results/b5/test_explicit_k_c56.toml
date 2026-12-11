@@ -1,0 +1,42 @@
+source = "scfres_c56_twin_k2x2x2s_t003.jld2"
+date = "2026-11-13T10:53:00.225"
+E_stored_Ha = -2701.2607465904684
+cell = "c56"
+pass = true
+E_state_explicit_Ha = -2701.2607465904666
+code = "D:\\_data_xuser\\Arief\\ECCO-daffa-research\\ecco_b5\\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb"
+E_state_mesh_Ha = -2701.2607465904666
+E_step_explicit_Ha = -2701.260746590466
+E_step_mesh_Ha = -2701.260746590466
+
+[checks.k-weights]
+difference = 0.0
+tolerance = 0.0
+
+[checks."energy of the stored state (Ha)"]
+difference = 0.0
+tolerance = 1.0e-10
+
+[checks.k-points]
+difference = 0.0
+tolerance = 0.0
+
+[checks."energy after one SCF step (Ha)"]
+difference = 0.0
+tolerance = 1.0e-9
+
+[checks."symmetry count"]
+difference = 0.0
+tolerance = 0.0
+
+[checks."symmetry operations"]
+difference = 0.0
+tolerance = 0.0
+
+[checks."plane waves per k-point"]
+difference = 0.0
+tolerance = 0.0
+
+[checks."FFT grid"]
+difference = 0.0
+tolerance = 0.0
