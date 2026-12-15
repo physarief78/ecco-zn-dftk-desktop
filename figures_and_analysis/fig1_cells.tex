@@ -1,0 +1,145 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\begin{document}
+\begin{minipage}{510pt}
+
+\centering
+\newcommand{\plane}[3]{%
+\begin{tikzpicture}[scale=0.44]
+  \begin{scope}
+    \clip (-4.55,-4.55) rectangle (4.55,4.55);
+    \fill[znc!8] #2;
+    \foreach \i in {-5,...,5} {
+      \draw[ochrec!20, line width=0.35pt] (\i,-5) -- (\i,5);
+      \draw[ochrec!20, line width=0.35pt] (-5,\i) -- (5,\i);}
+    \foreach \i in {-5,...,4} \foreach \j in {-5,...,5} {
+      \fill[ochrec] (\i+0.5,\j) circle (0.075);
+      \fill[ochrec] (\j,\i+0.5) circle (0.075);}
+    \foreach \i in {-5,...,5} \foreach \j in {-5,...,5} {
+      \pgfmathtruncatemacro{\parity}{mod(\i+\j+40,2)}
+      \pgfmathtruncatemacro{\iszn}{#1}
+      \ifnum\iszn=1
+        \fill[znc, draw=znc!60!black, line width=0.35pt] (\i,\j) circle (0.30);
+      \else
+        \ifnum\parity=0
+          \fill[upc, draw=upc!65!black, line width=0.25pt] (\i,\j) circle (0.21);
+        \else
+          \fill[dnc, draw=dnc!65!black, line width=0.25pt] (\i,\j) circle (0.21);
+        \fi
+      \fi}
+    \draw[line width=1.1pt, black] #2;
+  \end{scope}
+  \draw[line width=0.8pt, black] (-4.55,-4.55) rectangle (4.55,4.55);
+  \node[above=3pt, font=\normalsize, black] at (0,4.55) {#3};
+\end{tikzpicture}}%
+\plane{and(mod(\i+40,2)==0,mod(\j+40,2)==0)}{(-1,-1) rectangle (1,1)}{(a) c28, 25\,\%}\hfill
+\plane{and(mod(\i+\j+40,4)==0,mod(\j-\i+40,4)==0)}{(0,-2) -- (2,0) -- (0,2) -- (-2,0) -- cycle}{(b) c56, 12.5\,\%}\hfill
+\plane{and(mod(\i+40,4)==0,mod(\j+40,4)==0)}{(-2,-2) rectangle (2,2)}{(c) c112, 6.25\,\%}\hfill
+\plane{and(mod(\i+\j+60,6)==0,mod(\j-\i+60,6)==0)}{(0,-3) -- (3,0) -- (0,3) -- (-3,0) -- cycle}{(d) c126, 5.56\,\%}\\[6pt]
+{\small
+\begin{tikzpicture}[baseline=-0.5ex]
+  \fill[upc, draw=upc!65!black, line width=0.25pt] (0,0) circle (2.6pt);
+  \node[right=3pt] at (0,0) {Cu ($\up$)};
+  \fill[dnc, draw=dnc!65!black, line width=0.25pt] (2.0,0) circle (2.6pt);
+  \node[right=3pt] at (2.0,0) {Cu ($\dn$)};
+  \fill[znc, draw=znc!60!black, line width=0.35pt] (4.0,0) circle (3.5pt);
+  \node[right=4pt] at (4.0,0) {Zn};
+  \fill[ochrec] (5.3,0) circle (1.4pt);
+  \node[right=3pt] at (5.3,0) {O2};
+  \fill[znc!8, draw=black, line width=0.9pt] (6.4,-3pt) rectangle (7.0,3pt);
+  \node[right=3pt] at (7.0,0) {supercell};
+\end{tikzpicture}}
+
+\end{minipage}
+\end{document}

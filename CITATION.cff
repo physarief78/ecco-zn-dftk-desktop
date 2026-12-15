@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or dataset, please cite the accompanying manuscript and this archive."
-title: "Reproducibility package for: Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+U supercell calculations of Zn-substituted Eu1.85Ce0.15CuO4"
-version: "1.0.0"
-date-released: "2026-12-11"
+title: "Reproducibility package for: Memory optimisation and verified self-consistency for plane-wave DFT+U supercells on a desktop workstation: Zn in Eu1.85Ce0.15CuO4"
+version: "1.1.0"
+date-released: "2026-12-16"
 license: MIT
 authors:
   - family-names: Mulyana
@@ -26,7 +26,7 @@ keywords:
   - "DFT+U"
   - "DFTK"
   - "plane-wave DFT"
-  - "memory optimization"
+  - "memory optimisation"
   - "self-consistent field"
   - "fixed spin moment"
   - "electron-doped cuprates"

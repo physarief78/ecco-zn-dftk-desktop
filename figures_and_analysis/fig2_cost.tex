@@ -1,0 +1,165 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\setlength{\textwidth}{510pt}
+\setlength{\linewidth}{510pt}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=3 by 1, horizontal sep=1.52cm},
+  height=6.15cm,
+  axis line style={line width=0.8pt, black},
+  tick align=inside,
+  tick style={black, line width=0.6pt},
+  major tick length=3.5pt,
+  minor tick length=1.8pt,
+  tick label style={font=\small, black},
+  label style={font=\normalsize, black},
+  title style={font=\normalsize, black},
+  legend style={draw=none, fill=none, font=\small, inner sep=1pt, row sep=0pt},
+  legend cell align=left
+]
+\nextgroupplot[width=0.32\textwidth, xbar, bar width=3.2pt, xmin=0, xmax=88,
+  ymin=-0.6, ymax=6.6, y dir=reverse, ytick={0,1,2,3,4,5,6},
+  ytick pos=left, xtick pos=both, minor x tick num=1,
+  yticklabels={{16 on P-cores (ref.)}, {8, one per P-core}, {24 unpinned}, {32 unpinned}, {P job beside E job}, {E-core job}, {16 P, heap hint 12G}},
+  yticklabel style={font=\footnotesize, black},
+  xlabel={Slowdown (\%)}, title={(a) Thread placement, c56 twin},
+  legend style={at={(0.96,0.96)}, anchor=north east}]
+\addplot[fill=dnc, area legend, draw=dnc!60!black, line width=0.35pt] coordinates {(0,0) (5.3,1) (2.0,2) (1.9,3) (49.5,4) (77.1,5) (2.0,6)};
+\addlegendentry{both steps}
+\addplot[fill=trialB, area legend, draw=trialB!55!black, line width=0.35pt] coordinates {(0,0) (1.5,1) (1.7,2) (2.3,3) (62.0,4) (23.0,5) (0.2,6)};
+\addlegendentry{light step}
+\nextgroupplot[width=0.30\textwidth, ymode=log, xmin=0, xmax=23, ymin=2, ymax=3000,
+  minor x tick num=1,
+  xlabel={LOBPCG iterations\\per $k$-point, $D$}, xlabel style={align=center}, ylabel={$t_{\mathrm{step}}/\nks$ (s)},
+  title={(b) Cost of an SCF step},
+  legend style={at={(0.96,0.04)}, anchor=south east, legend columns=2, column sep=5pt,
+    /tikz/every even column/.append style={column sep=5pt}},
+  legend image post style={mark size=1.4pt, fill opacity=1, draw opacity=1}]
+\addplot[only marks, mark=*, mark size=0.65pt, upc, fill opacity=0.55, draw opacity=0.55,
+  restrict expr to domain={\thisrow{cell}}{1:1}] table[x=D, y=tpk] {data/perf_steps.dat};
+\addlegendentry{c28}
+\addplot[only marks, mark=*, mark size=0.65pt, znc, fill opacity=0.55, draw opacity=0.55,
+  restrict expr to domain={\thisrow{cell}}{3:3}] table[x=D, y=tpk] {data/perf_steps.dat};
+\addlegendentry{c112}
+\addplot[only marks, mark=*, mark size=0.65pt, dnc, fill opacity=0.55, draw opacity=0.55,
+  restrict expr to domain={\thisrow{cell}}{2:2}] table[x=D, y=tpk] {data/perf_steps.dat};
+\addlegendentry{c56}
+\addplot[only marks, mark=*, mark size=0.65pt, c126c, fill opacity=0.55, draw opacity=0.55,
+  restrict expr to domain={\thisrow{cell}}{4:4}] table[x=D, y=tpk] {data/perf_steps.dat};
+\addlegendentry{c126}
+\addplot[upc, line width=1.0pt, domain=0.5:22.5, samples=2, forget plot] {3.49 + 1.08*x};
+\addplot[dnc, line width=1.0pt, domain=0.5:22.5, samples=2, forget plot] {21.21 + 7.26*x};
+\addplot[znc, line width=1.0pt, domain=0.5:22.5, samples=2, forget plot] {104.0 + 55.7*x};
+\addplot[c126c, line width=1.0pt, domain=0.5:22.5, samples=2, forget plot] {221.4 + 61.75*x};
+\nextgroupplot[width=0.27\textwidth, xmode=log, ymode=log, xmin=22, xmax=145, ymin=0.6, ymax=6000,
+  xtick={28,56,112}, xticklabels={28,56,112},
+  xlabel={Atoms $N$}, ylabel={Time (s)}, title={(c) Size scaling},
+  legend style={at={(0.04,0.98)}, anchor=north west, font=\small}]
+\addplot[black, mark=*, mark size=1.9pt, line width=1.0pt] coordinates {(28,12.44) (56,79.26) (112,561.8)};
+\addlegendentry{$\tau$: step/$\nks$}
+\addplot[black, mark=o, mark size=1.9pt, line width=1.0pt, mark options={fill=white}] coordinates {(28,1.08) (56,7.26) (112,55.7)};
+\addlegendentry{$b$: iteration/$\nks$}
+\addplot[only marks, c126c, mark=square*, mark size=1.7pt] coordinates {(126,635.5)};
+\addlegendentry{c126: $\tau$}
+\addplot[only marks, c126c, mark=square, mark size=1.7pt, line width=0.9pt] coordinates {(126,61.75)};
+\addlegendentry{c126: $b$}
+\addplot[tealc, dashed, line width=0.7pt, domain=24:140, samples=2, forget plot] {1.08*(x/28)^2};
+\addplot[ochrec, densely dotted, line width=0.8pt, domain=24:140, samples=2, forget plot] {1.08*(x/28)^3};
+\node[font=\footnotesize, tealc, anchor=north west] at (axis cs:100,13.8) {$N^2$};
+\node[font=\footnotesize, ochrec, anchor=south east] at (axis cs:100,49.2) {$N^3$};
+\end{groupplot}
+\end{tikzpicture}
+
+\end{document}

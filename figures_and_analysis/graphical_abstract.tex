@@ -1,0 +1,164 @@
+% Graphical abstract for "Memory optimisation and verified self-consistency for plane-wave DFT+U
+% supercells on a desktop workstation: Zn in Eu1.85Ce0.15CuO4".
+% Elsevier format: 2.5:1 landscape (20 x 8 cm; 2362 x 945 px at 300 dpi), Helvetica (Arial metrics).
+% Every curve and point is read from data/ (the same files as the manuscript figures):
+%   perf_extrap.dat  peak-memory models u(9n+30) and u(9n+10) at n_k = 2 (columns peak2, after2)
+%   (the measured peaks of perf_memory.dat lie on these curves; they are left out to avoid overlaps)
+%   c126_*.dat       density residual of every SCF step of the 126-atom Zn cell
+%   dmap_c126_kA.dat Zn-induced spin-density change in the CuO2 plane, 126-atom cell
+% The 64 GB line is 59.6 GiB minus the 15 GiB reserve of the manuscript (Table 4), 44.6 GiB;
+% the model crossings are 28*sqrt(44.6/(48 u28)) = 102 and 28*sqrt(44.6/(28 u28)) = 134 atoms.
+% Build: pdflatex --disable-installer graphical_abstract
+%        pdftoppm -r 300 -png -singlefile graphical_abstract.pdf graphical_abstract
+\documentclass{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{textcomp}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% colours of the manuscript
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{c126c}{HTML}{762A83}
+\definecolor{arrowc}{HTML}{BDBDBD}
+
+\newcommand{\ttl}{\fontsize{11}{13}\selectfont\bfseries}
+\newcommand{\lbl}{\fontsize{10}{12}\selectfont}
+\newcommand{\gabig}{\fontsize{12}{14}\selectfont\bfseries}
+\newcommand{\tck}{\fontsize{9}{10}\selectfont}
+\newcommand{\badge}[1]{\tikz[baseline=(b.base)]\node[circle, fill=black, text=white, inner sep=1.2pt,
+  font=\fontsize{9}{9}\selectfont\bfseries] (b) {#1};}
+\newcommand{\minus}{\textminus}
+
+\pgfplotsset{
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)},
+  ga/.style={scale only axis, width=3.3cm, height=5.35cm,
+    axis line style={line width=0.8pt, black}, tick align=inside,
+    tick style={black, line width=0.6pt}, major tick length=3pt,
+    tick label style={font=\tck, black, /pgf/number format/assume math mode=true},
+    label style={font=\lbl, black}, clip mode=individual}}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm]
+\useasboundingbox (0,0) rectangle (20,8);
+\fill[white] (0,0) rectangle (20,8);
+
+% ------------------------------------------------------------------ panel A: the system
+\node[font=\ttl, anchor=north] at (2.2,7.9) {Zn in Eu\textsubscript{1.85}Ce\textsubscript{0.15}CuO\textsubscript{4}};
+\begin{scope}[shift={(2.2,5.25)}, scale=0.5]
+  \begin{scope}
+    \clip (-3.55,-3.55) rectangle (3.55,3.55);
+    \foreach \i in {-4,...,4} {
+      \draw[ochrec!25, line width=0.4pt] (\i,-4) -- (\i,4);
+      \draw[ochrec!25, line width=0.4pt] (-4,\i) -- (4,\i);}
+    \foreach \i in {-4,...,3} \foreach \j in {-4,...,4} {
+      \fill[ochrec] (\i+0.5,\j) circle (0.08);
+      \fill[ochrec] (\j,\i+0.5) circle (0.08);}
+    \foreach \i in {-4,...,4} \foreach \j in {-4,...,4} {
+      \pgfmathtruncatemacro{\parity}{mod(\i+\j+40,2)}
+      \pgfmathtruncatemacro{\iszn}{and(mod(\i+\j+60,6)==0,mod(\j-\i+60,6)==0)}
+      \ifnum\iszn=1
+        \fill[znc, draw=znc!60!black, line width=0.4pt] (\i,\j) circle (0.34);
+      \else
+        \ifnum\parity=0
+          \fill[upc, draw=upc!65!black, line width=0.3pt] (\i,\j) circle (0.23);
+        \else
+          \fill[dnc, draw=dnc!65!black, line width=0.3pt] (\i,\j) circle (0.23);
+        \fi
+      \fi}
+    \draw[line width=1.0pt, black!70] (-1,-1) rectangle (1,1);
+    \draw[line width=1.0pt, black!70] (0,-2) -- (2,0) -- (0,2) -- (-2,0) -- cycle;
+    \draw[line width=1.0pt, black!70] (-2,-2) rectangle (2,2);
+    \draw[line width=1.6pt, c126c] (0,-3) -- (3,0) -- (0,3) -- (-3,0) -- cycle;
+  \end{scope}
+  \draw[line width=0.8pt, black] (-3.55,-3.55) rectangle (3.55,3.55);
+\end{scope}
+\node[font=\lbl, anchor=north] at (2.2,3.38) {supercells of 28\textendash126 atoms};
+% workstation icon
+\begin{scope}[shift={(0.5,0.25)}]
+  \draw[line width=0.9pt, fill=black!6, rounded corners=1.5pt] (0,0.55) rectangle (2.15,2.05);
+  \fill[dnc!12] (0.12,0.67) rectangle (2.03,1.93);
+  \fill[black!45] (0.95,0.55) rectangle (1.2,0.28);
+  \fill[black!45, rounded corners=1pt] (0.6,0.18) rectangle (1.55,0.3);
+  \node[font=\gabig] at (1.075,1.47) {64 GB};
+  \node[font=\lbl] at (1.075,0.98) {DFTK};
+  \draw[line width=0.9pt, fill=black!6, rounded corners=1.5pt] (2.4,0.18) rectangle (3.05,2.05);
+  \foreach \y in {1.75,1.55} \draw[black!50, line width=0.6pt] (2.5,\y) -- (2.95,\y);
+  \fill[znc] (2.725,0.4) circle (0.06);
+\end{scope}
+
+% ------------------------------------------------------------------ arrows
+\foreach \x in {4.25,9.62,15.1}
+  \fill[arrowc] (\x,4.25) -- ++(0.3,0) -- ++(0,0.22) -- ++(0.32,-0.42) -- ++(-0.32,-0.42)
+               -- ++(0,0.22) -- ++(-0.3,0) -- cycle;
+
+% ------------------------------------------------------------------ panel B: memory
+\node[font=\ttl, anchor=north] at (7.55,7.9) {\badge{1}\ Remove the memory spike};
+\draw[black, thick, densely dotted] (5.95,7.02) -- (6.43,7.02);
+\node[font=\fontsize{8}{9}\selectfont,anchor=west,inner sep=1pt] at (6.48,7.02) {Job budget after reserve};
+\begin{axis}[ga, at={(6.1cm,1.25cm)}, anchor=south west,
+  xmin=20, xmax=230, ymin=0, ymax=100, xtick={50,100,150,200}, ytick={0,20,40,60,80,100},
+  xlabel={atoms}, ylabel={peak memory (GiB)}, xlabel style={yshift=2pt}, ylabel style={yshift=-3pt}]
+\addplot[upc, very thick, dashed] table[x=N, y=peak2] {data/perf_extrap.dat};
+\addplot[znc, very thick] table[x=N, y=after2] {data/perf_extrap.dat};
+\draw[black, thick, densely dotted] (axis cs:20,44.6) -- (axis cs:230,44.6);
+% Budget identified by the matching dotted key above the plot.
+% size limits on 64 GB: where the two models cross the usable-memory line (102 and 134 atoms)
+\fill[upc] (axis cs:102,44.6) circle (2.4pt);
+\fill[znc] (axis cs:134,44.6) circle (2.4pt);
+\node[font=\lbl\bfseries, upc, anchor=south east, inner sep=1.5pt] at (axis cs:99,45.5) {100};
+\node[font=\lbl\bfseries, znc, anchor=north west, inner sep=1.5pt] at (axis cs:137,43.5) {135};
+\node[font=\lbl, upc, anchor=south east, inner sep=1pt] at (axis cs:128,82) {without fix};
+\node[font=\lbl, znc, anchor=north east, inner sep=1pt] at (axis cs:212,24) {with fix};
+\end{axis}
+
+% ------------------------------------------------------------------ panel C: recovery and verification
+\node[font=\ttl, anchor=north] at (13.05,7.9) {\badge{2}\ Recover a stalled SCF};
+\begin{axis}[ga, at={(11.45cm,1.25cm)}, anchor=south west, ymode=log, log basis y=10,
+  xmin=0, xmax=300, ymin=1e-8, ymax=3, xtick={0,100,200,300},
+  ytick={1e-8,1e-6,1e-4,1e-2,1},
+  yticklabels={10\textsuperscript{\minus8},10\textsuperscript{\minus6},10\textsuperscript{\minus4},10\textsuperscript{\minus2},1},
+  xlabel={SCF step}, ylabel={density residual}, xlabel style={yshift=2pt}, ylabel style={yshift=-3pt}]
+\addplot[stallc, thick] table[x=it, y=drho] {data/c126_run1.dat};
+\addplot[stallc, thick] table[x=it, y=drho] {data/c126_run2.dat};
+\addplot[stallc!55, thick] table[x=it, y=drho] {data/c126_blend.dat};
+\addplot[c126c!60, thick] table[x=it, y=drho] {data/c126_fsm1.dat};
+\addplot[c126c, thick] table[x=it, y=drho] {data/c126_fsm2.dat};
+\addplot[c126c, thick] table[x=it, y=drho] {data/c126_fsm3.dat};
+\addplot[black, thick] table[x=it, y=drho] {data/c126_free.dat};
+\addplot[znc, very thick] table[x=it, y=drho] {data/c126_prod1.dat};
+\addplot[znc, very thick] table[x=it, y=drho] {data/c126_prod2.dat};
+\node[font=\lbl, stallc, anchor=north] at (axis cs:45,1.2e-2) {stall};
+\node[font=\lbl, c126c, anchor=north, align=center] at (axis cs:221,1.4e-1) {fixed spin\\[-1pt]moment};
+\node[font=\lbl\bfseries, znc, anchor=south east, inner sep=1pt] at (axis cs:297,1.6e-8)
+  {verified \ding{51}};
+\end{axis}
+
+% ------------------------------------------------------------------ panel D: result
+\node[font=\fontsize{10}{11}\selectfont\bfseries, anchor=north,align=center] at (17.75,7.9) {\badge{3}\ Verified 126-atom\\[-1pt]solution};
+\begin{axis}[at={(16.0cm,3.2cm)}, anchor=south west, scale only axis, width=3.5cm, height=3.5cm,
+  view={0}{90}, colormap name=turbo, point meta min=-0.25, point meta max=0.25,
+  xmin=-8.29, xmax=8.29, ymin=-8.29, ymax=8.29, enlargelimits=false, hide axis]
+\addplot3[surf, shader=interp, mesh/ordering=x varies, point meta=explicit]
+  table[x=x, y=y, z expr=0, meta=dm] {data/dmap_c126_kA.dat};
+\addplot3[only marks, mark=o, mark size=2.8pt, white, line width=1pt] coordinates {(0,0,0)};
+\end{axis}
+\draw[line width=0.8pt] (16.0,3.2) rectangle (19.5,6.7);
+\node[font=\tck, anchor=north] at (17.75,3.15) {spin-density change, 126 atoms};
+\node[font=\fontsize{9}{11}\selectfont\bfseries, anchor=north, align=center] at (17.75,2.5) {23 campaign runs\\+ 4 follow-ups verified};
+\node[font=\lbl, anchor=north, align=center] at (17.75,1.2) {Model estimate\\$\sim$135 atoms on 64 GB};
+\end{tikzpicture}
+\end{document}

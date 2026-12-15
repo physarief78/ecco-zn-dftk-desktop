@@ -1,0 +1,32 @@
+All 141 recorded input hashes matched.
+sampling   9/9 within limits   exceeded []
+smearing   7/9 within limits   exceeded ['M_per_Zn', 'doped_spin_up']
+c126_zn1_kA_t003   spin totals 586.691836707 587.008163293   M = -0.316326586 muB
+    587 up    -0.0289200 eV  0.691816055 e
+    588 up    +0.2366725 eV  2.06515946e-05 e
+    587 down  -0.2307233 eV  0.999967925 e
+    588 down  +0.1385434 eV  0.00819536727 e
+    589 down  +0.3514817 eV  5.68100386e-10 e
+    two-edge delta N_down 1.0081632925   absolute error 5.681e-10 e
+c126_zn1_kA_t005   spin totals 586.612003208 587.087996792   M = -0.475993585 muB
+    587 up    -0.0257740 eV  0.605612591 e
+    588 up    +0.2396417 eV  0.00637095487 e
+    587 down  -0.2428701 eV  0.994206187 e
+    588 down  +0.1268948 eV  0.0935879449 e
+    589 down  +0.3404615 eV  0.000200936183 e
+    two-edge delta N_down 1.0877941318   absolute error 0.0002027 e
+c126_zn1_kC_t003   spin totals 586.682043012 587.017956988   M = -0.335913975 muB
+    587 up    -0.0272004 eV  0.681255963 e
+    588 up    +0.1824464 eV  0.000787049297 e
+    587 down  -0.2359159 eV  0.999978147 e
+    588 down  +0.1210708 eV  0.0179788357 e
+    589 down  +0.3306059 eV  5.10060163e-09 e
+    two-edge delta N_down 1.0179569825   absolute error 5.101e-09 e
+Full kA width change -0.159666998 muB. Star change -0.019587389 muB.
+Fixed c126_zn1_kA_t003   -0.316326586 -> -0.438359362 muB   change -0.122032776   76.4%   max |dN| 0
+Fixed c126_zn1_kA_t005   -0.330459364 -> -0.475993585 muB   change -0.145534221   91.1%   max |dN| 0
+    Cu             -0.111787340 muB  +70.013 %
+    in-plane O2    -0.039801064 muB  +24.928 %
+    Zn             -0.000510459 muB  +0.320 %
+    O1 and RE      +0.000335588 muB  -0.210 %
+    outside        -0.007903725 muB  +4.950 %

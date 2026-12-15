@@ -1,0 +1,9 @@
+twin = "c126_twin_kC_t003"
+sensitivity_pass = true
+failed_quantities = []
+scope = "Two-point sensitivity only. No dense-grid or ground-state conclusion."
+reference = "c126_zn1_kA_t003"
+completed = "2026-12-14T22:17:42.285"
+zn = "c126_zn1_kC_t003"
+comparison_sha256 = "5783850038446262fc807f67ffa0df061d8fb5e3b37041d073bcfc6e27fbd593"
+case = "sampling"

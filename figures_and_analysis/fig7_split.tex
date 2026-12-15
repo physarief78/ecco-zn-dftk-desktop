@@ -1,0 +1,181 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\begin{document}
+\begin{minipage}{510pt}
+
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1, horizontal sep=1.7cm},
+  height=6.55cm,
+  axis line style={line width=0.8pt, black},
+  tick align=inside, tick style={black, line width=0.6pt},
+  major tick length=3.5pt, minor tick length=1.8pt,
+  tick label style={font=\scriptsize, black},
+  label style={font=\footnotesize, black},
+  title style={font=\footnotesize, black},
+  legend style={draw=none, fill=none, font=\scriptsize, inner sep=1pt, row sep=0.5pt},
+  legend cell align=left
+]
+\nextgroupplot[width=0.5\textwidth, xmin=1.5, xmax=20.0, ymin=-1.35, ymax=2.15,
+  xtick={4,8,12,16,20}, minor x tick num=1,
+  ytick={-1,0,1,2}, minor y tick num=1,
+  xtick pos=bottom,
+  xlabel={Cu per Zn, $1/c = N_{\mathrm{Cu}}/n_{\mathrm{Zn}}$},
+  ylabel={$M/n_{\mathrm{Zn}}$ ($\muB$)},
+  legend style={at={(0.02,0.95)}, anchor=north west}]
+% Reference ladder lines (exact straight lines in 1/c)
+\addplot[znc, thick, domain=1.5:20.0, samples=2, forget plot] {0.15*x - 1}
+  node[pos=0.52, sloped, above=1.5pt, font=\scriptsize, text=znc] {half-metal, $x/c-1$};
+\addplot[c126c, dashed, thick, domain=11.0:20.0, samples=2, forget plot] {0.15*x - 3}
+  node[pos=0.455, sloped, above=2.2pt, font=\scriptsize, text=c126c] {$j=1$ rung, $x/c-3$};
+\addplot[dnc, dash dot, line width=0.75pt, domain=1.5:20.0, samples=2, forget plot] {-1};
+\node[anchor=north west, font=\scriptsize, text=dnc, inner sep=1pt] at (axis cs:1.85,-1.03) {unpolarised doping, $-1$};
+% Data series (compact 3-entry marker legend)
+\addplot[only marks, mark=*, mark size=1.95pt, black] coordinates {
+  (2.6667,-0.6) (4,-0.4)
+  (8,-0.428) (8,-0.546) (8,-0.663)
+  (16,1.316) (16,1.370)
+  (18,-0.316) (18,-0.336)
+};
+\addlegendentry{DFT+$U$, $\sigma=0.003$~Ha (all $k$-sets)}
+\addplot[only marks, mark=triangle, mark size=3.6pt, line width=0.9pt, tealc] coordinates {
+  (8,-0.437) (18,-0.476)
+};
+\addlegendentry{DFT+$U$, $\sigma=0.005$~Ha (kA)}
+\addplot[only marks, mark=o, mark size=2.6pt, upc, thick] coordinates {
+  (8,-0.8155) (16,-0.723)
+};
+\addlegendentry{one-band vacancy model}
+% Clean cell tags (exact values in Tables 2 and 3)
+\node[anchor=north, font=\scriptsize, inner sep=1pt] at (axis cs:2.75,-0.71) {3\,Zn};
+\node[anchor=south, font=\scriptsize, inner sep=1pt] at (axis cs:4.0,-0.24) {c28};
+\node[anchor=south, font=\scriptsize, inner sep=1pt] at (axis cs:8.0,-0.28) {c56};
+\node[anchor=north, font=\scriptsize, inner sep=1pt] at (axis cs:16.0,1.20) {c112};
+\node[anchor=south, font=\scriptsize, inner sep=1pt] at (axis cs:18.0,-0.11) {c126};
+\nextgroupplot[width=0.43\textwidth, symbolic x coords={kA,kB,4x4x1s}, xtick=data,
+  xticklabels={kA, kB, $4\times4\times1$s}, enlarge x limits=0.25, ymin=0.6, ymax=1.02,
+  minor y tick num=1,
+  xlabel={$k$-point set}, ylabel={$\delta N_\up$ ($e$)},
+  legend pos=north east]
+\addplot[black, thick, mark=*, mark size=2.2pt] coordinates {(kA,0.8860) (kB,0.8268) (4x4x1s,0.7685)};
+\addlegendentry{DFT+$U$}
+\addplot[upc, thick, mark=o, mark size=2.6pt, mark options={solid}, dashed] coordinates {(kA,0.6924) (kB,0.6926) (4x4x1s,0.7404)};
+\addlegendentry{model, same $k$-sets}
+\addplot[upc, densely dotted, thick] coordinates {(kA,0.6922) (4x4x1s,0.6922)};
+\addlegendentry{model, dense reference}
+\end{groupplot}
+% Secondary top x-axis on panel (a) showing Zn concentration c (%)
+\begin{axis}[
+  at={(group c1r1.south west)}, anchor=south west,
+  width=0.5\textwidth, height=6.55cm,
+  xmin=1.5, xmax=20.0, ymin=-1.35, ymax=2.15,
+  axis x line*=top, axis y line=none,
+  axis line style={line width=0.8pt, black},
+  tick align=inside, tick style={black, line width=0.6pt},
+  major tick length=3.5pt,
+  xtick={2.6667,4,8,16,18},
+  xticklabels={37.5,25,12.5,6.25,5.56},
+  xticklabel style={font=\scriptsize, black, yshift=-1.5pt},
+  xlabel={Zn per Cu, $c$ (\%)},
+  xlabel style={font=\footnotesize, black, yshift=-4pt}
+]
+\end{axis}
+% Aligned panel titles outside above both axes
+\node[anchor=south, font=\footnotesize, black] at ($(group c1r1.north)+(0,21pt)$) {(a) Net moment per Zn};
+\node[anchor=south, font=\footnotesize, black] at ($(group c2r1.north)+(0,21pt)$) {(b) 12.5\,\%: doped spin-up electrons};
+\end{tikzpicture}
+
+\end{minipage}
+\end{document}

@@ -1,0 +1,9 @@
+twin = "c126_twin_kA_t005"
+sensitivity_pass = false
+failed_quantities = ["M_per_Zn", "doped_spin_up"]
+scope = "Two-point sensitivity only. No dense-grid or ground-state conclusion."
+reference = "c126_zn1_kA_t003"
+completed = "2026-12-15T08:02:24.145"
+zn = "c126_zn1_kA_t005"
+comparison_sha256 = "899493a74fe8df4388e4ead8ce71b2f8a6b9392e0ebdfcfeaf84d9b72a193cfd"
+case = "smearing"

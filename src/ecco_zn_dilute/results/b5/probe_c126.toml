@@ -1,0 +1,19 @@
+options = ["afm_translation=true", "tol=1e-8", "hubbard_tol=1e-9", "verify_maxiter=1", "verify_release=true", "verify_tol=1e-7", "release_limit=1e-7", "verify_hubbard_change=1e-7", "gc_kblocks=true", "maxiter=3"]
+exit_code = 1
+date = "2026-11-30T11:15:55.754"
+limit_step_s = 1800.0
+kblock_lines = ["KBLOCK_START block=1 free_GiB=32.9 maxrss_GiB=18.31", "KBLOCK_END block=1 iterations=31 free_GiB=34.2 maxrss_GiB=30.75 gc_s=0.4", "KBLOCK_START block=2 free_GiB=28.6 maxrss_GiB=30.75", "KBLOCK_END block=2 iterations=16 free_GiB=31.4 maxrss_GiB=33.48 gc_s=0.4", "KBLOCK_START block=3 free_GiB=33.5 maxrss_GiB=33.48", "KBLOCK_END block=3 iterations=5 free_GiB=32.4 maxrss_GiB=33.48 gc_s=0.4", "KBLOCK_START block=4 free_GiB=32.4 maxrss_GiB=33.48", "KBLOCK_END block=4 iterations=6 free_GiB=29.6 maxrss_GiB=34.55 gc_s=0.4", "KBLOCK_START block=5 free_GiB=33.9 maxrss_GiB=34.55", "KBLOCK_END block=5 iterations=6 free_GiB=29.9 maxrss_GiB=34.55 gc_s=0.4", "KBLOCK_START block=6 free_GiB=29.9 maxrss_GiB=34.55", "KBLOCK_END block=6 iterations=7 free_GiB=26.8 maxrss_GiB=34.63 gc_s=0.4"]
+limit_working_set_GiB = 52.0
+commit_headroom_at_start_GiB = 74.27470016479492
+memtest_verdict = "GO"
+affinity = "0xFFFF"
+heap_size_hint = "42G"
+steps_s = [3892.8, 1218.3, 1400.0, 9.9]
+threads = 16
+id = "c126_twin_kA_t003"
+min_free_GiB = 12.400405883789062
+working_set_maybe_trimmed = false
+verdict = "GO"
+peak_working_set_GiB = 35.58
+elapsed_s = 7140.0
+peak_commit_GiB = 40.70578384399414

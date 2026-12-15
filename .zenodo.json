@@ -1,9 +1,9 @@
 {
-  "title": "Reproducibility package for: Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+U supercell calculations of Zn-substituted Eu1.85Ce0.15CuO4",
-  "description": "Study-specific Julia coupled density-occupation and fixed-spin-moment solver drivers, supercell builders, PseudoDojo ONCVPSP pseudopotentials, certified verification TOML records, converged observable cards, full-FFT-grid CuO2 spin-density maps, verbatim workstation timing and memory logs, and portable Python/PowerShell analysis scripts reproducing all performance models and figure datasets for the desktop DFT+U study of Zn-substituted Eu1.85Ce0.15CuO4 in DFTK.",
+  "title": "Reproducibility package for: Memory optimisation and verified self-consistency for plane-wave DFT+U supercells on a desktop workstation: Zn in Eu1.85Ce0.15CuO4",
+  "description": "Unified v1.1.0 reproducibility archive for the Computational Materials Science manuscript. Combines the 23 verified campaign DFT+U calculations (28-126 atoms), coupled density-occupation and fixed-spin-moment Julia drivers, PseudoDojo pseudopotentials, verification records, raw per-step logs, performance analysis scripts, four 126-atom follow-up calculations (kC star and 0.005 Ha broadening) with spectra and refill.py occupation audit, portable warm-start densities, matched regeneration drivers, corrected fixed-spin diagnostic table, and standalone TikZ/PGFPlots figure sources and submitted vector PDFs.",
   "upload_type": "software",
   "license": "mit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Mulyana, Muhammad Arief",
@@ -30,7 +30,7 @@
     "DFT+U",
     "DFTK",
     "plane-wave DFT",
-    "memory optimization",
+    "memory optimisation",
     "self-consistent field",
     "fixed spin moment",
     "electron-doped cuprates",

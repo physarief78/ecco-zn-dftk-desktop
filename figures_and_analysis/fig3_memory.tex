@@ -1,0 +1,163 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\begin{document}
+\begin{minipage}{510pt}
+
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1, horizontal sep=1.6cm},
+  height=6.35cm,
+  axis line style={line width=0.8pt, black},
+  tick align=inside,
+  tick style={black, line width=0.6pt},
+  major tick length=3.5pt,
+  minor tick length=1.8pt,
+  tick label style={font=\small, black},
+  label style={font=\normalsize, black},
+  title style={font=\normalsize, black},
+  legend style={draw=none, fill=none, font=\small, inner sep=1pt, row sep=0pt},
+  legend cell align=left
+]
+\nextgroupplot[width=0.58\textwidth, xmin=-0.6, xmax=9.6, ymin=0, ymax=82,
+  xtick={0,1,2,3,4,5,6,7,8,9}, xtick pos=bottom, ytick pos=both, minor y tick num=1,
+  xticklabels={{c28\\8}, {c28\\52}, {c56\\2}, {c56\\8}, {c56\\12}, {c112\\2}, {c112\\2\\(1-step)},
+               {c56\\12}, {c112\\2\\(1-step)}, {c126\\2}},
+  xticklabel style={font=\footnotesize, align=center, black},
+  xlabel={Supercell (top) and spin-resolved $k$-points $\nks$ (bottom)}, ylabel={Memory (GiB)},
+  title={(a) Measured and modelled memory},
+  unbounded coords=discard,
+  legend style={at={(0.47,-0.365)}, anchor=north, legend columns=2, column sep=5pt}]
+\addplot[ybar, bar width=9pt, fill=steadyc, draw=dnc!60!black, line width=0.4pt, area legend] table[x=idx, y=W] {data/perf_memory.dat};
+\addlegendentry{steady working set $W$}
+\addplot[only marks, mark=*, mark size=1.9pt, black, error bars/.cd, y dir=both, y explicit]
+  table[x=idx, y=Pmid, y error=Perr] {data/perf_memory.dat};
+\addlegendentry{measured peak (range)}
+\addplot[only marks, mark=triangle, mark size=2.6pt, upc, line width=0.9pt] table[x=idx, y=old] {data/perf_memory.dat};
+\addlegendentry{a priori $P_0$}
+\addplot[only marks, mark=diamond*, mark size=2.4pt, znc] table[x=idx, y=before] {data/perf_memory.dat};
+\addlegendentry{$u(9\nks+30)$, without the fix}
+\addplot[only marks, mark=square*, mark size=1.8pt, c126c] table[x=idx, y=after] {data/perf_memory.dat};
+\addlegendentry{$u(9\nks+10)$, with the fix}
+\draw[dnc!72, line width=0.6pt] (axis cs:6.5,0) -- (axis cs:6.5,82);
+\node[font=\small, anchor=north, black] at (axis cs:3,81) {without the fix};
+\node[font=\small, anchor=north, black] at (axis cs:8,81) {with the fix};
+\draw[red!70!black, dashed, line width=0.7pt] (axis cs:-0.6,63.77) -- (axis cs:9.6,63.77) node[pos=0.3, below, font=\small, inner sep=1.5pt] {physical RAM 63.8};
+\draw[ochrec, densely dotted, line width=0.7pt] (axis cs:-0.6,52) -- (axis cs:6.5,52) node[pos=0.42, below, font=\small, inner sep=1.5pt] {probe limit 52};
+\nextgroupplot[width=0.36\textwidth, ymode=log, xmin=20, xmax=240, ymin=1, ymax=500,
+  minor x tick num=1,
+  xlabel={Atoms $N$}, ylabel={Memory (GiB)}, title={(b) Extrapolation, Eq.~(16)},
+  legend style={at={(0.50,-0.365)}, anchor=north, legend columns=2, column sep=5pt}]
+\addplot[black, line width=0.9pt] table[x=N, y=peak2] {data/perf_extrap.dat};
+\addlegendentry{peak, no fix, $\nks=2$}
+\addplot[c126c, line width=1.1pt] table[x=N, y=after2] {data/perf_extrap.dat};
+\addlegendentry{peak, fix, $\nks=2$}
+\addplot[c126c, dashed, line width=0.9pt] table[x=N, y=after4] {data/perf_extrap.dat};
+\addlegendentry{peak, fix, $\nks=4$}
+\addplot[dnc, densely dotted, line width=1.0pt] table[x=N, y=steady2] {data/perf_extrap.dat};
+\addlegendentry{steady, $\nks=2$}
+\addplot[only marks, mark=*, mark size=1.9pt, black, error bars/.cd, y dir=both, y explicit]
+  coordinates {(56,11.11) +- (0,0) (112,48.85) +- (0,5.55)};
+\addlegendentry{measured, no fix}
+\addplot[only marks, mark=square*, mark size=1.8pt, c126c, error bars/.cd, y dir=both, y explicit]
+  coordinates {(112,27.92) +- (0,0) (126,37.18) +- (0,2.17)};
+\addlegendentry{measured, fix}
+\draw[red!70!black, dashed, line width=0.7pt] (axis cs:20,59.6) -- (axis cs:240,59.6) node[pos=0.2, above, font=\footnotesize, inner sep=0.5pt] {64 GB};
+\draw[red!70!black, dashed, line width=0.7pt] (axis cs:20,119.2) -- (axis cs:240,119.2) node[pos=0.2, above, font=\footnotesize, inner sep=0.5pt] {128 GB};
+\draw[red!70!black, dashed, line width=0.7pt] (axis cs:20,178.8) -- (axis cs:240,178.8) node[pos=0.2, above, font=\footnotesize, inner sep=0.5pt] {192 GB};
+\end{groupplot}
+\end{tikzpicture}
+
+\end{minipage}
+\end{document}

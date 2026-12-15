@@ -1,0 +1,13 @@
+# Preserve exact byte-for-byte line endings for checksummed archival inputs,
+# verification logs, follow-up records, and binary data across OSes.
+followup/** -text
+results/** -text
+logs/** -text
+review/** -text
+src/** -text
+drivers/** -text
+figures_and_analysis/data/** -text
+*.jld2 binary
+*.bin binary
+*.pdf binary
+*.upf binary

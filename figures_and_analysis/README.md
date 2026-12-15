@@ -1,8 +1,31 @@
 # Figures and Analysis Scripts
 
-All scripts in `scripts/` read strictly read-only from `../../logs/` and `../../results/` using portable relative paths and write derived plot tables to the output folder you specify. Pre-extracted tables matching the published manuscript figures are archived in `data/`.
+All scripts in `scripts/` read strictly read-only from `../../logs/` and `../../results/` using portable relative paths and write derived plot tables to the output folder you specify. Pre-extracted figure tables matching the published manuscript and supplement are archived in `data/` (including the four 126-atom follow-up histories `fu_*.dat`).
 
-## Pipeline
+## Standalone Figure Sources (`v1.1.0`)
+
+Each `.tex` file in this directory compiles standalone with `pdfLaTeX` (with `data/` present in the working directory), e.g.:
+
+```bash
+pdflatex -interaction=nonstopmode -halt-on-error fig7_split.tex
+```
+
+The submitted vector PDFs matching the manuscript and supplement are stored in `submitted/`.
+
+| COMMAT figure | TeX stem | Inputs |
+|---|---|---|
+| Figure 1 | `fig1_cells` | Explicit coordinates and in-plane repeats |
+| Figure 2 | `fig3_memory` | `perf_memory.dat`, `perf_extrap.dat`, model in Eq. (16) |
+| Figure 3 | `fig4_c126` | `c126_*.dat`, `c126_fsm_curve.dat`, `cert_ratio.dat` |
+| Figure 4 | `fig6_dmap` | `dmap_c28_k6.dat`, `dmap_c56_k4.dat`, `dmap_c112_kA.dat`, `dmap_c126_kA.dat` |
+| Figure 5 | `fig7_split` | Embedded points from Zn cards, Table 3 follow-ups and one-band model |
+| Figure S1 | `fig2_cost` | `perf_steps.dat` |
+| Figure S2 | `figS1_timeline` | `timeline.tex` |
+| Figure S3 | `fig5_conv` | `c56_*.dat`, `c112_*.dat` |
+| Figure S4 | `figS4_followup` | `fu_twin_kC.dat`, `fu_zn_kC.dat`, `fu_twin_s5.dat`, `fu_zn_s5.dat` |
+| Graphical abstract | `graphical_abstract` | `perf_extrap.dat`, `c126_*.dat`, `dmap_c126_kA.dat` |
+
+## Data Extraction Pipeline
 
 1. **Parse all workstation SCF logs (`parse_jobs.py`):**
    ```bash
@@ -15,14 +38,14 @@ All scripts in `scripts/` read strictly read-only from `../../logs/` and `../../
    ```bash
    python analyse_perf.py ../reproduced_data
    ```
-   Reproduces `perf_steps.dat` (Fig. 2b), `perf_memory.dat` (Fig. 3a), and `cert_ratio.dat` (Fig. 4d).
+   Reproduces `perf_steps.dat` (Fig. S1b), `perf_memory.dat` (Fig. 2a), and `cert_ratio.dat` (Fig. 3d).
 
 3. **Compute campaign wall-time accounting, extrapolation curves, and timeline (`analyse_perf2.py`):**
    ```bash
    python analyse_perf2.py ../reproduced_data
    ```
-   Reproduces `perf_extrap.dat` (Fig. 3b & Table 12), `timeline.tex` (Supplementary Material Fig. S1), and Table 5 wall-time accounting printed to stdout.
+   Reproduces `perf_extrap.dat` (Fig. 2b), `timeline.tex` (Fig. S2), and campaign wall-time accounting printed to stdout.
 
 4. **Extract SCF residual/moment histories and 2D CuO$_2$ spin-density maps (`extract_hist.ps1`, `extract_dmap.ps1`):**
-   - `extract_hist.ps1`: Extracts `c56_*.dat`, `c112_*.dat`, and `c126_*.dat` (Figs. 4 and 5).
-   - `extract_dmap.ps1`: Subsamples (and optionally periodically tiles via `-HalfSpan 0.75` for $45^\circ$-rotated `c56` and `c126`) the full-FFT-grid `results/b5/dmap_*.csv` files into `dmap_*.dat` (Fig. 6).
+   - `extract_hist.ps1`: Extracts `c56_*.dat`, `c112_*.dat`, and `c126_*.dat` (Figs. 3 and S3).
+   - `extract_dmap.ps1`: Subsamples (and optionally periodically tiles via `-HalfSpan 0.75` for $45^\circ$-rotated `c56` and `c126`) the full-FFT-grid `results/b5/dmap_*.csv` files into `dmap_*.dat` (Fig. 4).

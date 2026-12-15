@@ -1,6 +1,10 @@
-# Binary wavefunctions & checkpoints
+# Binary wavefunctions & checkpoints (except archived compact warm-start seeds)
 *.jld2
 *.bin
+!src/ecco_zn_dilute/data/b1r/warm_afm_k8x8x2_t003.jld2
+!src/ecco_zn_dilute/data/b5/seed_*.jld2
+!followup/portable/c126_*/rho.bin
+!followup/portable/c126_*/hubbard.bin
 
 # Temporary analysis outputs
 figures_and_analysis/scripts/perf/

@@ -1,0 +1,1369 @@
+generated = "2026-11-12T22:59:23.537"
+
+[c112]
+dft_symmetries_zn = 4
+inplane_point_group = [[1, 0, 0, 1], [-1, 0, 0, -1], [0, -1, -1, 0], [0, 1, 1, 0]]
+cell = "c112"
+n_Cu = 16
+dft_symmetries_twin = 32
+inplane_lattice_a = [[4, 0], [0, 4]]
+largest_stars_searched = 1
+gate_K_any_set = false
+
+    [c112.B]
+    from_mesh = "shifted 8x8"
+    label = "(-7//16,-7//16)"
+    kpoints = [[-0.4375, -0.4375, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    predicted_peak_GB = 31.584
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c112.B.error_nominal]
+        split_e = 0.03030427055757734
+        moment_pp = 2.955407797738463
+        twin_pct = 1.6913042092743025
+
+        [c112.B.model]
+        up_pct = -3.95108647942527
+        next_to_Zn_pct = 6.88220693731012
+        doped_dn = 1.09186000981944
+        twin_m = 0.6304554836799496
+        far_dn_pct = -7.719076240880263
+        M_per_Zn = -0.7837200196388849
+        doped_up = 1.308139990180555
+
+        [c112.B.error_worst]
+        split_e = 0.037980603546591496
+        moment_pp = 4.645366540851703
+        twin_pct = 7.566442911844051
+
+        [c112.B.error_per_parameter."U-20%"]
+        split_e = 0.010511706477860372
+        moment_pp = 2.31277128330607
+        twin_pct = 7.566442911844051
+
+        [c112.B.error_per_parameter."x=0.18"]
+        split_e = 0.014058243736398524
+        moment_pp = 4.645366540851703
+        twin_pct = 2.285302078631002
+
+        [c112.B.error_per_parameter."x=0.12"]
+        split_e = 0.02291273843871089
+        moment_pp = 3.0823873371020882
+        twin_pct = 1.238314707127497
+
+        [c112.B.error_per_parameter.nominal]
+        split_e = 0.03030427055757734
+        moment_pp = 2.955407797738463
+        twin_pct = 1.6913042092743025
+
+        [c112.B.error_per_parameter."U+20%"]
+        split_e = 0.037980603546591496
+        moment_pp = 3.463069358067572
+        twin_pct = 0.17188419733651372
+
+        [c112.B.error_per_parameter."sigma=0.005"]
+        split_e = 0.010980296833984937
+        moment_pp = 2.173961514504607
+        twin_pct = 1.6783167858214654
+
+    [c112.best_of_size.1]
+    from_mesh = "shifted 6x6"
+    label = "(-5//12,-5//12)"
+    kpoints = [[-0.41666667, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    predicted_peak_GB = 31.584
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c112.best_of_size.1.error_nominal]
+        split_e = 0.0387601309885266
+        moment_pp = 1.8757641001109437
+        twin_pct = 1.53010297389633
+
+        [c112.best_of_size.1.model]
+        up_pct = -4.073450446640825
+        next_to_Zn_pct = 6.146969838861183
+        doped_dn = 1.1003158702503875
+        twin_m = 0.6294560845316126
+        far_dn_pct = -6.476953774290828
+        M_per_Zn = -0.8006317405007817
+        doped_up = 1.2996841297496058
+
+        [c112.best_of_size.1.error_worst]
+        split_e = 0.044012933543022825
+        moment_pp = 2.5826235009293486
+        twin_pct = 6.940156350554227
+
+        [c112.best_of_size.1.error_per_parameter."U-20%"]
+        split_e = 0.029044222240042217
+        moment_pp = 2.0831470882060277
+        twin_pct = 6.940156350554227
+
+        [c112.best_of_size.1.error_per_parameter."x=0.18"]
+        split_e = 0.018482265039461154
+        moment_pp = 2.5826235009293486
+        twin_pct = 2.112342312616433
+
+        [c112.best_of_size.1.error_per_parameter."x=0.12"]
+        split_e = 0.01566752132660021
+        moment_pp = 2.330850882262636
+        twin_pct = 1.1006715950691914
+
+        [c112.best_of_size.1.error_per_parameter.nominal]
+        split_e = 0.0387601309885266
+        moment_pp = 1.8757641001109437
+        twin_pct = 1.53010297389633
+
+        [c112.best_of_size.1.error_per_parameter."U+20%"]
+        split_e = 0.044012933543022825
+        moment_pp = 2.4126191489759696
+        twin_pct = 0.14197405836540167
+
+        [c112.best_of_size.1.error_per_parameter."sigma=0.005"]
+        split_e = 0.015960596962617757
+        moment_pp = 1.9245647613334134
+        twin_pct = 1.5547574501130423
+
+    [c112.reference]
+    finer_mesh_moment_pp = 5.446437478795474e-6
+    finer_mesh_split_e = 5.4450822517537745e-8
+    mesh = "shifted 18x18"
+
+        [c112.reference.nominal]
+        up_pct = -2.1976863465298813
+        next_to_Zn_pct = 5.0768535657137015
+        twin_m = 0.6199699065541651
+        far_dn_pct = -4.7636684431418
+        M_per_Zn = -0.7231114785237143
+        doped_up = 1.3384442607381324
+
+    [c112.A]
+    from_mesh = "shifted 6x6"
+    label = "(-5//12,-5//12)"
+    kpoints = [[-0.41666667, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    predicted_peak_GB = 31.584
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c112.A.error_nominal]
+        split_e = 0.0387601309885266
+        moment_pp = 1.8757641001109437
+        twin_pct = 1.53010297389633
+
+        [c112.A.model]
+        up_pct = -4.073450446640825
+        next_to_Zn_pct = 6.146969838861183
+        doped_dn = 1.1003158702503875
+        twin_m = 0.6294560845316126
+        far_dn_pct = -6.476953774290828
+        M_per_Zn = -0.8006317405007817
+        doped_up = 1.2996841297496058
+
+        [c112.A.error_worst]
+        split_e = 0.044012933543022825
+        moment_pp = 2.5826235009293486
+        twin_pct = 6.940156350554227
+
+        [c112.A.error_per_parameter."U-20%"]
+        split_e = 0.029044222240042217
+        moment_pp = 2.0831470882060277
+        twin_pct = 6.940156350554227
+
+        [c112.A.error_per_parameter."x=0.18"]
+        split_e = 0.018482265039461154
+        moment_pp = 2.5826235009293486
+        twin_pct = 2.112342312616433
+
+        [c112.A.error_per_parameter."x=0.12"]
+        split_e = 0.01566752132660021
+        moment_pp = 2.330850882262636
+        twin_pct = 1.1006715950691914
+
+        [c112.A.error_per_parameter.nominal]
+        split_e = 0.0387601309885266
+        moment_pp = 1.8757641001109437
+        twin_pct = 1.53010297389633
+
+        [c112.A.error_per_parameter."U+20%"]
+        split_e = 0.044012933543022825
+        moment_pp = 2.4126191489759696
+        twin_pct = 0.14197405836540167
+
+        [c112.A.error_per_parameter."sigma=0.005"]
+        split_e = 0.015960596962617757
+        moment_pp = 1.9245647613334134
+        twin_pct = 1.5547574501130423
+
+    [c112.meshes."shifted 4x4"]
+    error_worst_split_e = 0.08952656824783212
+    far_dn_pct = -4.797987401759196
+    next_to_Zn_pct = 5.007141296934758
+    error_split_e = 0.0031739521299911644
+    error_worst_moment_pp = 2.1641010876384366
+    twin_m = 0.6205674812262192
+    M_per_Zn = -0.7167635742637462
+    up_pct = -2.09495643800528
+    error_moment_pp = 0.1027299085246014
+    n_irreducible_inplane = 6
+    doped_up = 1.3416182128681235
+
+    [c112.meshes."shifted 2x2"]
+    error_worst_split_e = 0.13739363885233224
+    far_dn_pct = -1.5649308990770439
+    next_to_Zn_pct = 7.042729074498522
+    error_split_e = 0.12214045823102104
+    error_worst_moment_pp = 3.9519895977836006
+    twin_m = 0.6215334205047636
+    M_per_Zn = -0.9673923949857706
+    up_pct = -4.819269386041691
+    error_moment_pp = 3.198737544064756
+    n_irreducible_inplane = 2
+    doped_up = 1.2163038025071113
+
+    [c112.meshes.2x2]
+    error_worst_split_e = 0.15195214121494338
+    far_dn_pct = -8.331632700266155
+    next_to_Zn_pct = 2.6133355097919475
+    error_split_e = 0.11653314862491726
+    error_worst_moment_pp = 5.549481030369541
+    twin_m = 0.6243840163731913
+    M_per_Zn = -0.4900451812738922
+    up_pct = -0.1939671590042269
+    error_moment_pp = 3.5679642571243555
+    n_irreducible_inplane = 3
+    doped_up = 1.4549774093630496
+
+[[parameters]]
+sigma_Ha = 0.003
+name = "nominal"
+U_eV = 2.082245708924473
+x = 0.15
+[[parameters]]
+sigma_Ha = 0.003
+name = "U-20%"
+U_eV = 1.6657965671395782
+x = 0.15
+[[parameters]]
+sigma_Ha = 0.003
+name = "U+20%"
+U_eV = 2.4986948507093674
+x = 0.15
+[[parameters]]
+sigma_Ha = 0.003
+name = "x=0.12"
+U_eV = 2.082245708924473
+x = 0.12
+[[parameters]]
+sigma_Ha = 0.003
+name = "x=0.18"
+U_eV = 2.082245708924473
+x = 0.18
+[[parameters]]
+sigma_Ha = 0.005
+name = "sigma=0.005"
+U_eV = 2.082245708924473
+x = 0.15
+
+[c126]
+dft_symmetries_zn = 4
+inplane_point_group = [[1, 0, 0, 1], [-1, 0, 0, -1], [-1, 0, 0, 1], [1, 0, 0, -1]]
+cell = "c126"
+n_Cu = 18
+dft_symmetries_twin = 36
+inplane_lattice_a = [[3, 3], [-3, 3]]
+largest_stars_searched = 1
+gate_K_any_set = false
+
+    [c126.B]
+    kpoints = [[-0.25, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 4
+    n_irreducible = 1
+    from_mesh = "shifted 6x6"
+    label = "(-1//4,-5//12)"
+    predicted_peak_GB = 39.336
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c126.B.error_worst]
+        split_e = 0.07893789775593874
+        moment_pp = 3.0283189231422147
+        twin_pct = 5.609228542051792
+
+        [c126.B.error_per_parameter."U-20%"]
+        split_e = 0.0019342697592303892
+        moment_pp = 1.822533582721908
+        twin_pct = 5.609228542051792
+
+        [c126.B.error_per_parameter."x=0.18"]
+        split_e = 0.07893789775593874
+        moment_pp = 3.0283189231422147
+        twin_pct = 2.284653750407717
+
+        [c126.B.error_per_parameter."x=0.12"]
+        split_e = 0.07812594188089328
+        moment_pp = 1.626915532029472
+        twin_pct = 1.589003091893737
+
+        [c126.B.error_per_parameter.nominal]
+        split_e = 0.019991040234765833
+        moment_pp = 1.5606392116761958
+        twin_pct = 1.9288044884605782
+
+        [c126.B.error_per_parameter."U+20%"]
+        split_e = 0.026617080094947454
+        moment_pp = 1.1225351752923274
+        twin_pct = 0.7119333029034891
+
+        [c126.B.error_per_parameter."sigma=0.005"]
+        split_e = 0.03117531948437602
+        moment_pp = 0.8366494132141522
+        twin_pct = 1.8822368523926825
+
+        [c126.B.error_nominal]
+        split_e = 0.019991040234765833
+        moment_pp = 1.5606392116761958
+        twin_pct = 1.9288044884605782
+
+        [c126.B.model]
+        doped_up = 1.5745200474933263
+        next_to_Zn_pct = 3.2801253578306877
+        doped_dn = 1.1254799525066694
+        twin_m = 0.6319279291461986
+        far_dn_pct = -5.9830977776153755
+        up_pct = -0.49776626301694105
+        M_per_Zn = -0.5509599050133431
+
+    [c126.best_of_size.1]
+    kpoints = [[-0.41666667, -0.25, 0.0]]
+    gate_K = "fail"
+    inplane_points = 4
+    n_irreducible = 1
+    from_mesh = "shifted 6x6"
+    label = "(-5//12,-1//4)"
+    predicted_peak_GB = 39.336
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c126.best_of_size.1.error_worst]
+        split_e = 0.07893789775593518
+        moment_pp = 3.028318923142037
+        twin_pct = 5.609228542051614
+
+        [c126.best_of_size.1.error_per_parameter."U-20%"]
+        split_e = 0.0019342697592268365
+        moment_pp = 1.8225335827218636
+        twin_pct = 5.609228542051614
+
+        [c126.best_of_size.1.error_per_parameter."x=0.18"]
+        split_e = 0.07893789775593518
+        moment_pp = 3.028318923142037
+        twin_pct = 2.284653750407939
+
+        [c126.best_of_size.1.error_per_parameter."x=0.12"]
+        split_e = 0.07812594188089506
+        moment_pp = 1.6269155320294386
+        twin_pct = 1.5890030918935594
+
+        [c126.best_of_size.1.error_per_parameter.nominal]
+        split_e = 0.01999104023476228
+        moment_pp = 1.560639211676107
+        twin_pct = 1.928804488460667
+
+        [c126.best_of_size.1.error_per_parameter."U+20%"]
+        split_e = 0.026617080094945678
+        moment_pp = 1.1225351752924828
+        twin_pct = 0.7119333029036445
+
+        [c126.best_of_size.1.error_per_parameter."sigma=0.005"]
+        split_e = 0.031175319484374242
+        moment_pp = 0.8366494132141522
+        twin_pct = 1.8822368523925936
+
+        [c126.best_of_size.1.error_nominal]
+        split_e = 0.01999104023476228
+        moment_pp = 1.560639211676107
+        twin_pct = 1.928804488460667
+
+        [c126.best_of_size.1.model]
+        doped_up = 1.5745200474933227
+        next_to_Zn_pct = 3.2801253578307765
+        doped_dn = 1.1254799525066694
+        twin_m = 0.631927929146199
+        far_dn_pct = -5.983097777615399
+        up_pct = -0.49776626301694105
+        M_per_Zn = -0.5509599050133467
+
+    [c126.reference]
+    finer_mesh_moment_pp = 6.699373278351572e-8
+    finer_mesh_split_e = 2.749592553641378e-9
+    mesh = "shifted 16x16"
+
+        [c126.reference.nominal]
+        doped_up = 1.5545290072585605
+        next_to_Zn_pct = 4.8407645695068835
+        twin_m = 0.6199699214737081
+        far_dn_pct = -5.938909413106808
+        up_pct = -0.7061670598645708
+        M_per_Zn = -0.5909419854828641
+
+    [c126.A]
+    kpoints = [[-0.41666667, -0.25, 0.0]]
+    gate_K = "fail"
+    inplane_points = 4
+    n_irreducible = 1
+    from_mesh = "shifted 6x6"
+    label = "(-5//12,-1//4)"
+    predicted_peak_GB = 39.336
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c126.A.error_worst]
+        split_e = 0.07893789775593518
+        moment_pp = 3.028318923142037
+        twin_pct = 5.609228542051614
+
+        [c126.A.error_per_parameter."U-20%"]
+        split_e = 0.0019342697592268365
+        moment_pp = 1.8225335827218636
+        twin_pct = 5.609228542051614
+
+        [c126.A.error_per_parameter."x=0.18"]
+        split_e = 0.07893789775593518
+        moment_pp = 3.028318923142037
+        twin_pct = 2.284653750407939
+
+        [c126.A.error_per_parameter."x=0.12"]
+        split_e = 0.07812594188089506
+        moment_pp = 1.6269155320294386
+        twin_pct = 1.5890030918935594
+
+        [c126.A.error_per_parameter.nominal]
+        split_e = 0.01999104023476228
+        moment_pp = 1.560639211676107
+        twin_pct = 1.928804488460667
+
+        [c126.A.error_per_parameter."U+20%"]
+        split_e = 0.026617080094945678
+        moment_pp = 1.1225351752924828
+        twin_pct = 0.7119333029036445
+
+        [c126.A.error_per_parameter."sigma=0.005"]
+        split_e = 0.031175319484374242
+        moment_pp = 0.8366494132141522
+        twin_pct = 1.8822368523925936
+
+        [c126.A.error_nominal]
+        split_e = 0.01999104023476228
+        moment_pp = 1.560639211676107
+        twin_pct = 1.928804488460667
+
+        [c126.A.model]
+        doped_up = 1.5745200474933227
+        next_to_Zn_pct = 3.2801253578307765
+        doped_dn = 1.1254799525066694
+        twin_m = 0.631927929146199
+        far_dn_pct = -5.983097777615399
+        up_pct = -0.49776626301694105
+        M_per_Zn = -0.5509599050133467
+
+    [c126.meshes.3x3]
+    error_worst_split_e = 0.10887486237545829
+    far_dn_pct = -4.6058947454625905
+    next_to_Zn_pct = 7.129289146477968
+    error_split_e = 0.08385497193489044
+    error_worst_moment_pp = 3.7139880283952866
+    twin_m = 0.6192130397662511
+    M_per_Zn = -0.7586519293526504
+    up_pct = -2.128880429115898
+    error_moment_pp = 2.288524576971085
+    n_irreducible_inplane = 4
+    doped_up = 1.47067403532367
+
+    [c126.meshes."shifted 2x2"]
+    error_worst_split_e = 0.16060033195522117
+    far_dn_pct = -3.4245936332852445
+    next_to_Zn_pct = 6.39449377845287
+    error_split_e = 0.11577340189381147
+    error_worst_moment_pp = 4.117591380834596
+    twin_m = 0.6207642323614981
+    M_per_Zn = -0.8224887892704977
+    up_pct = -3.0051445088945195
+    error_moment_pp = 2.5143157798215636
+    n_irreducible_inplane = 1
+    doped_up = 1.438755605364749
+
+    [c126.meshes.2x2]
+    error_worst_split_e = 0.11746498193404875
+    far_dn_pct = -5.702933029743463
+    next_to_Zn_pct = 7.701070539217603
+    error_split_e = 0.0674879439792484
+    error_worst_moment_pp = 5.04061007896186
+    twin_m = 0.619479855179204
+    M_per_Zn = -0.7259178734413698
+    up_pct = -1.8615274848043484
+    error_moment_pp = 2.860305969710719
+    n_irreducible_inplane = 4
+    doped_up = 1.487041063279312
+
+[c56]
+dft_symmetries_zn = 4
+inplane_point_group = [[1, 0, 0, 1], [-1, 0, 0, -1], [-1, 0, 0, 1], [1, 0, 0, -1]]
+cell = "c56"
+n_Cu = 8
+dft_symmetries_twin = 16
+inplane_lattice_a = [[2, 2], [-2, 2]]
+largest_stars_searched = 6
+gate_K_any_set = false
+
+    [c56.B]
+    from_mesh = "5x5"
+    label = "(0//1,-1//5) + (0//1,-2//5) + (-1//5,0//1) + (-1//5,-1//5) + (-2//5,-1//5) + (-2//5,-2//5)"
+    kpoints = [[0.0, -0.2, 0.0], [0.0, -0.4, 0.0], [-0.2, 0.0, 0.0], [-0.2, -0.2, 0.0], [-0.4, -0.2, 0.0], [-0.4, -0.4, 0.0]]
+    gate_K = "fail"
+    inplane_points = 18
+    n_irreducible = 6
+    predicted_peak_GB = 46.176
+    kweights = [0.1111111111111111, 0.1111111111111111, 0.1111111111111111, 0.2222222222222222, 0.2222222222222222, 0.2222222222222222]
+    n_spin_resolved = 12
+
+        [c56.B.error_nominal]
+        split_e = 0.0004152398265366841
+        moment_pp = 0.587419231594688
+        twin_pct = 0.6295375887092836
+
+        [c56.B.model]
+        up_pct = -7.140131286604456
+        next_to_Zn_pct = 2.7055935338710313
+        doped_dn = 0.5073520120601858
+        twin_m = 0.6160669777793389
+        far_dn_pct = 0.0
+        M_per_Zn = -0.814704024120374
+        doped_up = 0.6926479879398117
+
+        [c56.B.error_worst]
+        split_e = 0.014720973185363029
+        moment_pp = 1.5075569186505327
+        twin_pct = 1.9885544092894225
+
+        [c56.B.error_per_parameter."U-20%"]
+        split_e = 0.006664463685828181
+        moment_pp = 1.5075569186505327
+        twin_pct = 1.9885544092894225
+
+        [c56.B.error_per_parameter."x=0.18"]
+        split_e = 0.013829485584347267
+        moment_pp = 1.367997118777886
+        twin_pct = 0.7302894503106727
+
+        [c56.B.error_per_parameter."x=0.12"]
+        split_e = 0.0002541259853727773
+        moment_pp = 0.3315275249580085
+        twin_pct = 0.430321372556719
+
+        [c56.B.error_per_parameter.nominal]
+        split_e = 0.0004152398265366841
+        moment_pp = 0.587419231594688
+        twin_pct = 0.6295375887092836
+
+        [c56.B.error_per_parameter."U+20%"]
+        split_e = 0.0006029482307639
+        moment_pp = 0.2511806838916719
+        twin_pct = 0.2323249217299317
+
+        [c56.B.error_per_parameter."sigma=0.005"]
+        split_e = 0.014720973185363029
+        moment_pp = 1.13332187228945
+        twin_pct = 0.6061659917863671
+
+    [c56.best_of_size.3]
+    from_mesh = "shifted 6x6"
+    label = "(-1//12,-5//12) + (-1//4,-1//12) + (-5//12,-1//4)"
+    kpoints = [[-0.08333333, -0.41666667, 0.0], [-0.25, -0.08333333, 0.0], [-0.41666667, -0.25, 0.0]]
+    gate_K = "fail"
+    inplane_points = 12
+    n_irreducible = 3
+    predicted_peak_GB = 24.288
+    kweights = [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+    n_spin_resolved = 6
+
+        [c56.best_of_size.3.error_nominal]
+        split_e = 0.0018718927695768883
+        moment_pp = 0.4306374624782672
+        twin_pct = 0.0002289573936664624
+
+        [c56.best_of_size.3.model]
+        up_pct = -8.063297354347721
+        next_to_Zn_pct = 1.6875368397980761
+        doped_dn = 0.5058953591171438
+        twin_m = 0.6199713409406811
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8117907182342918
+        doped_up = 0.694104640882852
+
+        [c56.best_of_size.3.error_worst]
+        split_e = 0.02229102486469836
+        moment_pp = 1.8585518628369773
+        twin_pct = 0.5433413825118638
+
+        [c56.best_of_size.3.error_per_parameter."U-20%"]
+        split_e = 0.009100244848979866
+        moment_pp = 1.8585518628369773
+        twin_pct = 0.5433413825118638
+
+        [c56.best_of_size.3.error_per_parameter."x=0.18"]
+        split_e = 0.01815753695008482
+        moment_pp = 1.5003363530580405
+        twin_pct = 0.1378861928543973
+
+        [c56.best_of_size.3.error_per_parameter."x=0.12"]
+        split_e = 0.00968779007938636
+        moment_pp = 0.6583165089029563
+        twin_pct = 0.05219317177351801
+
+        [c56.best_of_size.3.error_per_parameter.nominal]
+        split_e = 0.0018718927695768883
+        moment_pp = 0.4306374624782672
+        twin_pct = 0.0002289573936664624
+
+        [c56.best_of_size.3.error_per_parameter."U+20%"]
+        split_e = 0.00909261686851437
+        moment_pp = 0.41928963381303586
+        twin_pct = 0.10851210223417063
+
+        [c56.best_of_size.3.error_per_parameter."sigma=0.005"]
+        split_e = 0.02229102486469836
+        moment_pp = 1.3419279675066065
+        twin_pct = 0.12881515673335286
+
+    [c56.best_of_size.4]
+    from_mesh = "shifted 6x6"
+    label = "(-1//12,-1//4) + (-1//12,-5//12) + (-1//4,-1//12) + (-5//12,-5//12)"
+    kpoints = [[-0.08333333, -0.25, 0.0], [-0.08333333, -0.41666667, 0.0], [-0.25, -0.08333333, 0.0], [-0.41666667, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 16
+    n_irreducible = 4
+    predicted_peak_GB = 31.584
+    kweights = [0.25, 0.25, 0.25, 0.25]
+    n_spin_resolved = 8
+
+        [c56.best_of_size.4.error_nominal]
+        split_e = 0.0028354374442347563
+        moment_pp = 0.3153326220140187
+        twin_pct = 0.27568501419171776
+
+        [c56.best_of_size.4.model]
+        up_pct = -7.3751699390207985
+        next_to_Zn_pct = 2.216278745507849
+        doped_dn = 0.5049318144424859
+        twin_m = 0.6182607573077081
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8098636288849761
+        doped_up = 0.6950681855575098
+
+        [c56.best_of_size.4.error_worst]
+        split_e = 0.04258460797588359
+        moment_pp = 2.54186497891563
+        twin_pct = 0.6510241246645565
+
+        [c56.best_of_size.4.error_per_parameter."U-20%"]
+        split_e = 0.0019033735996121237
+        moment_pp = 0.1728914796241039
+        twin_pct = 0.12242718704735811
+
+        [c56.best_of_size.4.error_per_parameter."x=0.18"]
+        split_e = 0.04111663953178102
+        moment_pp = 2.54186497891563
+        twin_pct = 0.6510241246645565
+
+        [c56.best_of_size.4.error_per_parameter."x=0.12"]
+        split_e = 0.04258460797588359
+        moment_pp = 2.1064584145725096
+        twin_pct = 0.09825244527870147
+
+        [c56.best_of_size.4.error_per_parameter.nominal]
+        split_e = 0.0028354374442347563
+        moment_pp = 0.3153326220140187
+        twin_pct = 0.27568501419171776
+
+        [c56.best_of_size.4.error_per_parameter."U+20%"]
+        split_e = 0.00018803090040009351
+        moment_pp = 0.10829870984012668
+        twin_pct = 0.18303546424306427
+
+        [c56.best_of_size.4.error_per_parameter."sigma=0.005"]
+        split_e = 0.017015728564434784
+        moment_pp = 0.9001187479925621
+        twin_pct = 0.3192314183699252
+
+    [c56.best_of_size.1]
+    from_mesh = "shifted 8x8"
+    label = "(-1//16,-7//16)"
+    kpoints = [[-0.0625, -0.4375, 0.0]]
+    gate_K = "fail"
+    inplane_points = 4
+    n_irreducible = 1
+    predicted_peak_GB = 9.696
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c56.best_of_size.1.error_nominal]
+        split_e = 0.21510213616692964
+        moment_pp = 10.882534271829346
+        twin_pct = 1.6056995598538126
+
+        [c56.best_of_size.1.model]
+        up_pct = 1.257242436095285
+        next_to_Zn_pct = -8.764359969553004
+        doped_dn = 0.2926651157197906
+        twin_m = 0.6299247757740367
+        far_dn_pct = 0.0
+        M_per_Zn = -0.3853302314395859
+        doped_up = 0.9073348842802047
+
+        [c56.best_of_size.1.error_worst]
+        split_e = 0.2569355339696351
+        moment_pp = 18.21537962803983
+        twin_pct = 7.028765112358704
+
+        [c56.best_of_size.1.error_per_parameter."U-20%"]
+        split_e = 0.2569355339696351
+        moment_pp = 18.21537962803983
+        twin_pct = 7.028765112358704
+
+        [c56.best_of_size.1.error_per_parameter."x=0.18"]
+        split_e = 0.1148945021086405
+        moment_pp = 7.48961870415592
+        twin_pct = 2.1387111466647513
+
+        [c56.best_of_size.1.error_per_parameter."x=0.12"]
+        split_e = 0.1956002358139668
+        moment_pp = 9.25504168918807
+        twin_pct = 1.1849095827697775
+
+        [c56.best_of_size.1.error_per_parameter.nominal]
+        split_e = 0.21510213616692964
+        moment_pp = 10.882534271829346
+        twin_pct = 1.6056995598538126
+
+        [c56.best_of_size.1.error_per_parameter."U+20%"]
+        split_e = 0.1542235461378345
+        moment_pp = 6.642357906405616
+        twin_pct = 0.1975892911081134
+
+        [c56.best_of_size.1.error_per_parameter."sigma=0.005"]
+        split_e = 0.0714095055571562
+        moment_pp = 4.956664263060684
+        twin_pct = 1.564073080524797
+
+    [c56.best_of_size.2]
+    from_mesh = "shifted 3x3"
+    label = "(-1//6,-1//6) + (1//2,-1//6)"
+    kpoints = [[-0.16666667, -0.16666667, 0.0], [0.5, -0.16666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 6
+    n_irreducible = 2
+    predicted_peak_GB = 16.992
+    kweights = [0.6666666666666666, 0.3333333333333333]
+    n_spin_resolved = 4
+
+        [c56.best_of_size.2.error_nominal]
+        split_e = 0.02227572718087245
+        moment_pp = 0.7403657403203265
+        twin_pct = 4.0379085244296675
+
+        [c56.best_of_size.2.model]
+        up_pct = -8.430868301355144
+        next_to_Zn_pct = 2.0133205294092793
+        doped_dn = 0.5300429790675931
+        twin_m = 0.645003739781794
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8600859581351905
+        doped_up = 0.6699570209324026
+
+        [c56.best_of_size.2.error_worst]
+        split_e = 0.09050955104430436
+        moment_pp = 4.1487252669412555
+        twin_pct = 7.548082363164643
+
+        [c56.best_of_size.2.error_per_parameter."U-20%"]
+        split_e = 0.038658511301707055
+        moment_pp = 0.5397211135223179
+        twin_pct = 7.548082363164643
+
+        [c56.best_of_size.2.error_per_parameter."x=0.18"]
+        split_e = 0.09050955104430436
+        moment_pp = 4.1487252669412555
+        twin_pct = 4.901626400809422
+
+        [c56.best_of_size.2.error_per_parameter."x=0.12"]
+        split_e = 0.038822438694251726
+        moment_pp = 2.6365684635851094
+        twin_pct = 3.4373329578955225
+
+        [c56.best_of_size.2.error_per_parameter.nominal]
+        split_e = 0.02227572718087245
+        moment_pp = 0.7403657403203265
+        twin_pct = 4.0379085244296675
+
+        [c56.best_of_size.2.error_per_parameter."U+20%"]
+        split_e = 0.01435516961679939
+        moment_pp = 0.6543111837830518
+        twin_pct = 2.2115905528046653
+
+        [c56.best_of_size.2.error_per_parameter."sigma=0.005"]
+        split_e = 0.00558762714223171
+        moment_pp = 1.2470117113376533
+        twin_pct = 3.988609732448589
+
+    [c56.best_of_size.5]
+    from_mesh = "shifted 8x8"
+    label = "(-1//16,-1//16) + (-1//16,-7//16) + (-5//16,-3//16) + (-7//16,-3//16) + (-7//16,-7//16)"
+    kpoints = [[-0.0625, -0.0625, 0.0], [-0.0625, -0.4375, 0.0], [-0.3125, -0.1875, 0.0], [-0.4375, -0.1875, 0.0], [-0.4375, -0.4375, 0.0]]
+    gate_K = "fail"
+    inplane_points = 20
+    n_irreducible = 5
+    predicted_peak_GB = 38.879999999999995
+    kweights = [0.2, 0.2, 0.2, 0.2, 0.2]
+    n_spin_resolved = 10
+
+        [c56.best_of_size.5.error_nominal]
+        split_e = 0.0005342125179423896
+        moment_pp = 0.15462490348217095
+        twin_pct = 0.4766167459020698
+
+        [c56.best_of_size.5.model]
+        up_pct = -7.845127464516988
+        next_to_Zn_pct = 2.202986753167635
+        doped_dn = 0.5083014644046644
+        twin_m = 0.6170150410084078
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8166029288093317
+        doped_up = 0.6916985355953327
+
+        [c56.best_of_size.5.error_worst]
+        split_e = 0.024687248129095174
+        moment_pp = 1.7570066570850251
+        twin_pct = 0.5565608456913007
+
+        [c56.best_of_size.5.error_per_parameter."U-20%"]
+        split_e = 0.010148392151895447
+        moment_pp = 0.6159095269501318
+        twin_pct = 0.38485984629432757
+
+        [c56.best_of_size.5.error_per_parameter."x=0.18"]
+        split_e = 0.024687248129095174
+        moment_pp = 1.7570066570850251
+        twin_pct = 0.5565608456913007
+
+        [c56.best_of_size.5.error_per_parameter."x=0.12"]
+        split_e = 0.01028836687415069
+        moment_pp = 0.586690746468832
+        twin_pct = 0.3763786296284821
+
+        [c56.best_of_size.5.error_per_parameter.nominal]
+        split_e = 0.0005342125179423896
+        moment_pp = 0.15462490348217095
+        twin_pct = 0.4766167459020698
+
+        [c56.best_of_size.5.error_per_parameter."U+20%"]
+        split_e = 0.00651922147574302
+        moment_pp = 0.3993365874943038
+        twin_pct = 0.3175490906475953
+
+        [c56.best_of_size.5.error_per_parameter."sigma=0.005"]
+        split_e = 0.017575055879393453
+        moment_pp = 1.0831291327110915
+        twin_pct = 0.46050642999021507
+
+    [c56.best_of_size.6]
+    from_mesh = "shifted 6x6"
+    label = "(-1//12,-1//12) + (-1//12,-1//4) + (-1//4,-1//4) + (-5//12,-1//12) + (-5//12,-1//4) + (-5//12,-5//12)"
+    kpoints = [[-0.08333333, -0.08333333, 0.0], [-0.08333333, -0.25, 0.0], [-0.25, -0.25, 0.0], [-0.41666667, -0.08333333, 0.0], [-0.41666667, -0.25, 0.0], [-0.41666667, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 24
+    n_irreducible = 6
+    predicted_peak_GB = 46.176
+    kweights = [0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666]
+    n_spin_resolved = 12
+
+        [c56.best_of_size.6.error_nominal]
+        split_e = 0.00014528015083259405
+        moment_pp = 0.24483405802501146
+        twin_pct = 0.101698463905886
+
+        [c56.best_of_size.6.model]
+        up_pct = -7.445668503009806
+        next_to_Zn_pct = 2.32354986454546
+        doped_dn = 0.5076219717358885
+        twin_m = 0.61933942158689
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8152439434717809
+        doped_up = 0.6923780282641077
+
+        [c56.best_of_size.6.error_worst]
+        split_e = 0.010097833899492592
+        moment_pp = 1.0024715869988654
+        twin_pct = 0.5208910053775329
+
+        [c56.best_of_size.6.error_per_parameter."U-20%"]
+        split_e = 0.007283441533666224
+        moment_pp = 1.0024715869988654
+        twin_pct = 0.5208910053775329
+
+        [c56.best_of_size.6.error_per_parameter."x=0.18"]
+        split_e = 0.010097833899492592
+        moment_pp = 0.8866228289204026
+        twin_pct = 0.10356255744341514
+
+        [c56.best_of_size.6.error_per_parameter."x=0.12"]
+        split_e = 0.00698360579190016
+        moment_pp = 0.4253852972592731
+        twin_pct = 0.0017866715662395727
+
+        [c56.best_of_size.6.error_per_parameter.nominal]
+        split_e = 0.00014528015083259405
+        moment_pp = 0.24483405802501146
+        twin_pct = 0.101698463905886
+
+        [c56.best_of_size.6.error_per_parameter."U+20%"]
+        split_e = 0.0013530959017993283
+        moment_pp = 0.16840941939924026
+        twin_pct = 0.0017480143020831562
+
+        [c56.best_of_size.6.error_per_parameter."sigma=0.005"]
+        split_e = 0.007135727346740506
+        moment_pp = 0.5293678090926957
+        twin_pct = 0.09562248990779842
+
+    [c56.reference]
+    finer_mesh_moment_pp = 8.655099925647392e-8
+    finer_mesh_split_e = 1.4118910485194647e-9
+    mesh = "shifted 24x24"
+
+        [c56.reference.nominal]
+        up_pct = -7.690502561034817
+        next_to_Zn_pct = 2.1181743022763433
+        twin_m = 0.6199699214737073
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8155345037734474
+        doped_up = 0.6922327481132751
+
+    [c56.A]
+    from_mesh = "shifted 6x6"
+    label = "(-1//12,-1//12) + (-1//12,-1//4) + (-1//4,-1//4) + (-5//12,-1//12) + (-5//12,-1//4) + (-5//12,-5//12)"
+    kpoints = [[-0.08333333, -0.08333333, 0.0], [-0.08333333, -0.25, 0.0], [-0.25, -0.25, 0.0], [-0.41666667, -0.08333333, 0.0], [-0.41666667, -0.25, 0.0], [-0.41666667, -0.41666667, 0.0]]
+    gate_K = "fail"
+    inplane_points = 24
+    n_irreducible = 6
+    predicted_peak_GB = 46.176
+    kweights = [0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.16666666666666666]
+    n_spin_resolved = 12
+
+        [c56.A.error_nominal]
+        split_e = 0.00014528015083259405
+        moment_pp = 0.24483405802501146
+        twin_pct = 0.101698463905886
+
+        [c56.A.model]
+        up_pct = -7.445668503009806
+        next_to_Zn_pct = 2.32354986454546
+        doped_dn = 0.5076219717358885
+        twin_m = 0.61933942158689
+        far_dn_pct = 0.0
+        M_per_Zn = -0.8152439434717809
+        doped_up = 0.6923780282641077
+
+        [c56.A.error_worst]
+        split_e = 0.010097833899492592
+        moment_pp = 1.0024715869988654
+        twin_pct = 0.5208910053775329
+
+        [c56.A.error_per_parameter."U-20%"]
+        split_e = 0.007283441533666224
+        moment_pp = 1.0024715869988654
+        twin_pct = 0.5208910053775329
+
+        [c56.A.error_per_parameter."x=0.18"]
+        split_e = 0.010097833899492592
+        moment_pp = 0.8866228289204026
+        twin_pct = 0.10356255744341514
+
+        [c56.A.error_per_parameter."x=0.12"]
+        split_e = 0.00698360579190016
+        moment_pp = 0.4253852972592731
+        twin_pct = 0.0017866715662395727
+
+        [c56.A.error_per_parameter.nominal]
+        split_e = 0.00014528015083259405
+        moment_pp = 0.24483405802501146
+        twin_pct = 0.101698463905886
+
+        [c56.A.error_per_parameter."U+20%"]
+        split_e = 0.0013530959017993283
+        moment_pp = 0.16840941939924026
+        twin_pct = 0.0017480143020831562
+
+        [c56.A.error_per_parameter."sigma=0.005"]
+        split_e = 0.007135727346740506
+        moment_pp = 0.5293678090926957
+        twin_pct = 0.09562248990779842
+
+    [c56.meshes."shifted 4x4"]
+    error_worst_split_e = 0.07601246270041351
+    far_dn_pct = 0.0
+    next_to_Zn_pct = 0.29961847495405536
+    error_split_e = 0.048121629712538194
+    error_worst_moment_pp = 3.7933132142405457
+    twin_m = 0.6198121959701961
+    M_per_Zn = -0.7192912443483719
+    up_pct = -4.950465188222697
+    error_moment_pp = 2.74003737281212
+    n_irreducible_inplane = 4
+    doped_up = 0.7403543778258133
+
+    [c56.meshes.4x4]
+    error_worst_split_e = 0.035041126780261944
+    far_dn_pct = 0.0
+    next_to_Zn_pct = 2.583892618185679
+    error_split_e = 0.016934205058088736
+    error_worst_moment_pp = 2.3601189505620956
+    twin_m = 0.6206870264513493
+    M_per_Zn = -0.849402913889624
+    up_pct = -8.837752113980557
+    error_moment_pp = 1.1472495529457394
+    n_irreducible_inplane = 9
+    doped_up = 0.6752985430551863
+
+    [c56.meshes."shifted 6x6"]
+    error_worst_split_e = 0.007859733231383004
+    far_dn_pct = 0.0
+    next_to_Zn_pct = 2.02701017361564
+    error_split_e = 0.0025316741538459198
+    error_worst_moment_pp = 0.5871681716104309
+    twin_m = 0.6195495041937411
+    M_per_Zn = -0.810471155465752
+    up_pct = -7.569388423756118
+    error_moment_pp = 0.12111413727869902
+    n_irreducible_inplane = 9
+    doped_up = 0.694764422267121
+
+    [c56.meshes."shifted 2x2"]
+    error_worst_split_e = 0.33048132394534857
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -10.650939874722653
+    error_split_e = 0.3077581396645255
+    error_worst_moment_pp = 16.79408215174326
+    twin_m = 0.6151873120133988
+    M_per_Zn = -0.200018224444396
+    up_pct = 8.294284884288361
+    error_moment_pp = 15.984787445323178
+    n_irreducible_inplane = 1
+    doped_up = 0.9999908877778005
+
+    [c56.meshes.2x2]
+    error_worst_split_e = 0.23808655540169843
+    far_dn_pct = 0.0
+    next_to_Zn_pct = 7.239028987775931
+    error_split_e = 0.17150117320078184
+    error_worst_moment_pp = 13.038908675892792
+    twin_m = 0.6274354419224714
+    M_per_Zn = -1.1585368501750093
+    up_pct = -18.563422403028774
+    error_moment_pp = 10.872919841993957
+    n_irreducible_inplane = 4
+    doped_up = 0.5207315749124932
+
+[c28]
+dft_symmetries_zn = 4
+inplane_point_group = [[1, 0, 0, 1], [-1, 0, 0, -1], [0, -1, -1, 0], [0, 1, 1, 0]]
+cell = "c28"
+n_Cu = 4
+dft_symmetries_twin = 8
+inplane_lattice_a = [[2, 0], [0, 2]]
+largest_stars_searched = 1
+gate_K_any_set = false
+
+    [c28.B]
+    kpoints = [[-0.3125, 0.3125, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    from_mesh = "shifted 8x8"
+    label = "(-5//16,5//16)"
+    predicted_peak_GB = 4.224
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c28.B.error_worst]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.B.error_per_parameter."U-20%"]
+        split_e = 3.121893588087232e-8
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.B.error_per_parameter."x=0.18"]
+        split_e = 7.543642248641902e-7
+        moment_pp = 2.3365327297312213
+        twin_pct = 14.043398006731756
+
+        [c28.B.error_per_parameter."x=0.12"]
+        split_e = 1.6067147612375265e-12
+        moment_pp = 2.504937252593942
+        twin_pct = 10.571372584862647
+
+        [c28.B.error_per_parameter.nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.B.error_per_parameter."U+20%"]
+        split_e = 9.761227381943627e-10
+        moment_pp = 1.8794840138585123
+        twin_pct = 8.308108580012163
+
+        [c28.B.error_per_parameter."sigma=0.005"]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 2.445110446170263
+        twin_pct = 12.07796001501018
+
+        [c28.B.error_nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.B.model]
+        doped_up = 0.5999999999996974
+        next_to_Zn_pct = -15.237720764927765
+        doped_dn = 3.0242475190789264e-13
+        twin_m = 0.6951849388395308
+        far_dn_pct = 0.0
+        up_pct = 11.985912614510674
+        M_per_Zn = -0.400000000000605
+
+    [c28.best_of_size.1]
+    kpoints = [[-0.3125, -0.3125, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    from_mesh = "shifted 8x8"
+    label = "(-5//16,-5//16)"
+    predicted_peak_GB = 4.224
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c28.best_of_size.1.error_worst]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.best_of_size.1.error_per_parameter."U-20%"]
+        split_e = 3.121893588087232e-8
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.best_of_size.1.error_per_parameter."x=0.18"]
+        split_e = 7.543642248641902e-7
+        moment_pp = 2.3365327297312213
+        twin_pct = 14.043398006731756
+
+        [c28.best_of_size.1.error_per_parameter."x=0.12"]
+        split_e = 1.6067147612375265e-12
+        moment_pp = 2.504937252593942
+        twin_pct = 10.571372584862647
+
+        [c28.best_of_size.1.error_per_parameter.nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.best_of_size.1.error_per_parameter."U+20%"]
+        split_e = 9.761227381943627e-10
+        moment_pp = 1.8794840138585123
+        twin_pct = 8.308108580012163
+
+        [c28.best_of_size.1.error_per_parameter."sigma=0.005"]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 2.445110446170263
+        twin_pct = 12.07796001501018
+
+        [c28.best_of_size.1.error_nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.best_of_size.1.model]
+        doped_up = 0.5999999999996974
+        next_to_Zn_pct = -15.237720764927765
+        doped_dn = 3.0242475190789264e-13
+        twin_m = 0.6951849388395308
+        far_dn_pct = 0.0
+        up_pct = 11.985912614510674
+        M_per_Zn = -0.400000000000605
+
+    [c28.reference]
+    finer_mesh_moment_pp = 1.1080816690878237e-6
+    finer_mesh_split_e = 1.2745360322696797e-13
+    mesh = "shifted 34x34"
+
+        [c28.reference.nominal]
+        doped_up = 0.5999999969016028
+        next_to_Zn_pct = -12.93039652055067
+        twin_m = 0.6199699139970285
+        far_dn_pct = 0.0
+        up_pct = 9.619946077668494
+        M_per_Zn = -0.40000000619688225
+
+    [c28.A]
+    kpoints = [[-0.3125, -0.3125, 0.0]]
+    gate_K = "fail"
+    inplane_points = 2
+    n_irreducible = 1
+    from_mesh = "shifted 8x8"
+    label = "(-5//16,-5//16)"
+    predicted_peak_GB = 4.224
+    kweights = [1.0]
+    n_spin_resolved = 2
+
+        [c28.A.error_worst]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.A.error_per_parameter."U-20%"]
+        split_e = 3.121893588087232e-8
+        moment_pp = 6.0605081771015765
+        twin_pct = 20.683434253645714
+
+        [c28.A.error_per_parameter."x=0.18"]
+        split_e = 7.543642248641902e-7
+        moment_pp = 2.3365327297312213
+        twin_pct = 14.043398006731756
+
+        [c28.A.error_per_parameter."x=0.12"]
+        split_e = 1.6067147612375265e-12
+        moment_pp = 2.504937252593942
+        twin_pct = 10.571372584862647
+
+        [c28.A.error_per_parameter.nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.A.error_per_parameter."U+20%"]
+        split_e = 9.761227381943627e-10
+        moment_pp = 1.8794840138585123
+        twin_pct = 8.308108580012163
+
+        [c28.A.error_per_parameter."sigma=0.005"]
+        split_e = 2.9230344108510664e-5
+        moment_pp = 2.445110446170263
+        twin_pct = 12.07796001501018
+
+        [c28.A.error_nominal]
+        split_e = 3.0980946696956835e-9
+        moment_pp = 2.36596653684218
+        twin_pct = 12.132044337051951
+
+        [c28.A.model]
+        doped_up = 0.5999999999996974
+        next_to_Zn_pct = -15.237720764927765
+        doped_dn = 3.0242475190789264e-13
+        twin_m = 0.6951849388395308
+        far_dn_pct = 0.0
+        up_pct = 11.985912614510674
+        M_per_Zn = -0.400000000000605
+
+    [c28.meshes.3x3]
+    error_worst_split_e = 4.036395869877474e-5
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -15.22856034032618
+    error_split_e = 3.098274081736463e-9
+    error_worst_moment_pp = 8.67093176595498
+    twin_m = 0.6351770123236102
+    M_per_Zn = -0.40000000000024527
+    up_pct = 6.5683080991220555
+    error_moment_pp = 3.051637978546439
+    n_irreducible_inplane = 4
+    doped_up = 0.5999999999998769
+
+    [c28.meshes.6x6]
+    error_worst_split_e = 1.3145000488545833e-5
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -13.031286677926147
+    error_split_e = 1.7314798483880622e-9
+    error_worst_moment_pp = 0.9323402677176915
+    twin_m = 0.6209224378477797
+    M_per_Zn = -0.40000000273383685
+    up_pct = 9.517141862637747
+    error_moment_pp = 0.10280421503074777
+    n_irreducible_inplane = 13
+    doped_up = 0.5999999986330826
+
+    [c28.meshes.4x4]
+    error_worst_split_e = 0.0003482604780240539
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -13.664204369515254
+    error_split_e = 6.2308996759963264e-6
+    error_worst_moment_pp = 1.699567901482002
+    twin_m = 0.6243840163731915
+    M_per_Zn = -0.40001246799614654
+    up_pct = 8.606455462063888
+    error_moment_pp = 1.0134906156046064
+    n_irreducible_inplane = 7
+    doped_up = 0.5999937660019268
+
+    [c28.meshes."shifted 3x3"]
+    error_worst_split_e = 0.004434383681428455
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -12.105172464388204
+    error_split_e = 0.0004539762353021892
+    error_worst_moment_pp = 3.9827437488347828
+    twin_m = 0.6161407713130506
+    M_per_Zn = -0.40090795866739826
+    up_pct = 10.722063810701044
+    error_moment_pp = 1.10211773303255
+    n_irreducible_inplane = 4
+    doped_up = 0.5995460206663006
+
+    [c28.meshes."shifted 4x4"]
+    error_worst_split_e = 3.582681517122488e-5
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -13.047857787783347
+    error_split_e = 3.0968483333282393e-9
+    error_worst_moment_pp = 1.1455577748778811
+    twin_m = 0.6215334205047629
+    M_per_Zn = -0.4000000000030979
+    up_pct = 9.54732680850272
+    error_moment_pp = 0.11746126723267736
+    n_irreducible_inplane = 6
+    doped_up = 0.5999999999984511
+
+    [c28.meshes."shifted 6x6"]
+    error_worst_split_e = 1.1997056198032041e-5
+    far_dn_pct = 0.0
+    next_to_Zn_pct = -13.112137696340842
+    error_split_e = 1.3749044125432874e-9
+    error_worst_moment_pp = 0.8963304701512076
+    twin_m = 0.6213692591643466
+    M_per_Zn = -0.40000000894660426
+    up_pct = 9.40176290143253
+    error_moment_pp = 0.21818317623596428
+    n_irreducible_inplane = 12
+    doped_up = 0.5999999955266984
+
+[gate_K]
+split_e = 0.01
+moment_pp = 1.0

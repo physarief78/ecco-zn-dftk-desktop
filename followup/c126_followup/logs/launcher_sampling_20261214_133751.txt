@@ -1,0 +1,39 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261214133751
+Username: <workstation>\<user>
+RunAs User: <workstation>\<user>
+Configuration Name: 
+Machine: <workstation> (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoProfile -ExecutionPolicy Bypass -NoExit -Command $t = Join-Path (Resolve-Path 'c126_followup\logs') ('launcher_sampling_' + (Get-Date -Format 'yyyyMMdd_HHmmss') + '.txt'); Start-Transcript -LiteralPath $t | Out-Null; try { & '.\c126_followup\run_pair.ps1' sampling start } catch { Write-Host ('LAUNCHER_STOPPED ' + (Get-Date -Format s) + ' ' + $_.Exception.Message) -ForegroundColor Red } finally { Write-Host ('LAUNCHER_EXIT ' + (Get-Date -Format s)); Stop-Transcript | Out-Null }
+Process ID: 8380
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+twin   Available RAM 45.9 GiB   Commit headroom 76.5 GiB   Disk 321.4 GiB
+Stage twin. Output goes to <study>\c126_followup\logs\sampling\20261214_133751_635-twin.log
+zn1   Available RAM 52.9 GiB   Commit headroom 81.1 GiB   Disk 315.6 GiB
+Stage zn1. Output goes to <study>\c126_followup\logs\sampling\20261214_133751_635-zn1.log
+analyse   Available RAM 52.9 GiB   Commit headroom 81.1 GiB   Disk 309.9 GiB
+Stage analyse. Output goes to <study>\c126_followup\logs\sampling\20261214_133751_635-analyse.log
+Pair complete. See <study>\c126_followup\reports\sampling\comparison.csv
+twin = "c126_twin_kC_t003"
+sensitivity_pass = true
+failed_quantities = []
+scope = "Two-point sensitivity only. No dense-grid or ground-state conclusion."
+reference = "c126_zn1_kA_t003"
+completed = "2026-12-14T22:17:42.285"
+zn = "c126_zn1_kC_t003"
+comparison_sha256 = "5783850038446262fc807f67ffa0df061d8fb5e3b37041d073bcfc6e27fbd593"
+case = "sampling"
+LAUNCHER_EXIT 2026-12-14T22:17:42
+**********************
+Windows PowerShell transcript end
+End time: 20261214221742
+**********************

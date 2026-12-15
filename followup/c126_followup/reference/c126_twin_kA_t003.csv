@@ -1,0 +1,2 @@
+id,cell,zn,mesh,temperature_Ha,converged,N_electrons,E_total_Ha,E_without_entropy_Ha,EF_Ha,M_muB_cell,M_absolute_cell,residual,iterations,elapsed_s,nk_spin_resolved,nsym,fft,nbands,maxrss_GiB,warm_path,U_eV,Ecut_Ha
+c126_twin_kA_t003,c126,false,kA,0.003,true,1172.7,-6077.815254593471,-6077.813683115494,0.2541566763608484,4.754075513719358e-13,9.28494305457483,9.17667787201884e-9,29,46633.78299999237,2,36,192x192x75,705,35.9222412109375,host,7,40.0

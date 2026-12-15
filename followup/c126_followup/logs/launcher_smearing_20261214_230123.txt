@@ -1,0 +1,39 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261214230123
+Username: <workstation>\<user>
+RunAs User: <workstation>\<user>
+Configuration Name: 
+Machine: <workstation> (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoProfile -ExecutionPolicy Bypass -NoExit -Command $t = Join-Path (Resolve-Path 'c126_followup\logs') ('launcher_smearing_' + (Get-Date -Format 'yyyyMMdd_HHmmss') + '.txt'); Start-Transcript -LiteralPath $t | Out-Null; try { & '.\c126_followup\run_pair.ps1' smearing start } catch { Write-Host ('LAUNCHER_STOPPED ' + (Get-Date -Format s) + ' ' + $_.Exception.Message) -ForegroundColor Red } finally { Write-Host ('LAUNCHER_EXIT ' + (Get-Date -Format s)); Stop-Transcript | Out-Null }
+Process ID: 3020
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+twin   Available RAM 52.4 GiB   Commit headroom 80.6 GiB   Disk 309.9 GiB
+Stage twin. Output goes to <study>\c126_followup\logs\smearing\20261214_230123_515-twin.log
+zn1   Available RAM 52.6 GiB   Commit headroom 80.8 GiB   Disk 304.3 GiB
+Stage zn1. Output goes to <study>\c126_followup\logs\smearing\20261214_230123_515-zn1.log
+analyse   Available RAM 52.3 GiB   Commit headroom 80.7 GiB   Disk 307.1 GiB
+Stage analyse. Output goes to <study>\c126_followup\logs\smearing\20261214_230123_515-analyse.log
+Pair complete. See <study>\c126_followup\reports\smearing\comparison.csv
+twin = "c126_twin_kA_t005"
+sensitivity_pass = false
+failed_quantities = ["M_per_Zn", "doped_spin_up"]
+scope = "Two-point sensitivity only. No dense-grid or ground-state conclusion."
+reference = "c126_zn1_kA_t003"
+completed = "2026-12-15T08:02:24.145"
+zn = "c126_zn1_kA_t005"
+comparison_sha256 = "899493a74fe8df4388e4ead8ce71b2f8a6b9392e0ebdfcfeaf84d9b72a193cfd"
+case = "smearing"
+LAUNCHER_EXIT 2026-12-15T08:02:24
+**********************
+Windows PowerShell transcript end
+End time: 20261215080224
+**********************

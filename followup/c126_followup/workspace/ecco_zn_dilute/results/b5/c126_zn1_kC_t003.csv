@@ -1,0 +1,2 @@
+id,cell,zn,mesh,temperature_Ha,converged,N_electrons,E_total_Ha,E_without_entropy_Ha,EF_Ha,M_muB_cell,M_absolute_cell,residual,iterations,elapsed_s,nk_spin_resolved,nsym,fft,nbands,maxrss_GiB,warm_path,U_eV,Ecut_Ha
+c126_zn1_kC_t003,c126,true,kC,0.003,true,1173.7,-6097.437845557312,-6097.436988456847,0.2553204826756046,-0.33591397513307963,8.58288425488603,1.5097371478748488e-6,36,19919.09699988365,2,4,192x192x75,705,31.99871063232422,..\..\..\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\scfres_c126_zn1_kA_t003.jld2,7,40.0

@@ -1,0 +1,453 @@
+AFFINITY mask=0xFFFF processors=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+FOLLOWUP_BEGIN 2026-12-15T01:12:37.522 smearing zn1 <study>\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb
+INPUT_MANIFEST_SHA256 33b34938c185ab15c59c626969728764882c4e4cc2717b87981a7691c8dc5d09
+SETTINGS Dict{String, Any}("mixing" => "ldos", "twin_id" => "c126_twin_kA_t005", "verify_tol" => 5.0e-6, "print_step_time" => true, "damping" => 0.3, "history" => 20, "temperature" => 0.005, "stall_after" => 40, "hubbard_tol" => 1.0e-7, "afm_translation" => false, "kweights" => [1.0], "diagtol_first" => 1.0e-10, "print_spin_diag" => true, "cell" => "c126", "save_psi" => true, "kname" => "kA", "zn" => true, "verify_hubbard_change" => 0.0001, "verify_maxiter" => 6, "min_free_GiB" => 5.0, "tag" => "zn1", "kpoints" => [[-0.4166666666666667, -0.25, 0.0]], "print_rss" => true, "warm" => "..\\..\\..\\ecco_b5\\02_dftk\\ecco_zn_dilute\\data\\b5\\scfres_c126_zn1_kA_t003.jld2", "ecut" => 40, "gc_kblocks" => true, "temperature_factor_compute" => 1.2, "U" => 7, "zn_sites" => [[0.0, 0.0, 0.0]], "maxiter" => 60, "verify_release" => false, "temperature_factor_converge" => 1.05, "id" => "c126_zn1_kA_t005", "phase" => "b5", "tol" => 1.0e-7, "mixing_maxiter" => 40, "mixing_reltol" => 1.0e-6)
+START id=c126_zn1_kA_t005 cell=c126 zn=true mesh=kA N=1173.7 nk=2 nsym=4 fft=(192, 192, 75) 2026-12-15T01:14:09.233
+CODE <study>\ecco_b5\DFTK.jl-ecco@17818135a2adc2cac0ba3e19b6626d8cb4cbd3fb julia=1.13.3 zn_atoms=[1]
+SETTINGS U_eV=7 Ecut_Ha=40 kpoints=StaticArraysCore.SVector{3, Float64}[[-0.416667, -0.25, 0.0]] kweights=[1.0]
+WARM_START cell_state=<study>\c126_followup\workspace\ecco_zn_dilute\..\..\..\ecco_b5\02_dftk\ecco_zn_dilute\data\b5\scfres_c126_zn1_kA_t003.jld2 N -> 1173.7
+MIXING LdosMixing(RPA=true, reltol=1.0e-6)
+KBLOCK_START block=1 free_GiB=40.2 maxrss_GiB=12.53
+KBLOCK_END block=1 iterations=75 free_GiB=41.6 maxrss_GiB=25.46 gc_s=0.4
+KBLOCK_START block=2 free_GiB=36.0 maxrss_GiB=25.46
+KBLOCK_END block=2 iterations=49 free_GiB=38.8 maxrss_GiB=28.10 gc_s=0.4
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -6097.439172790                   -2.05   -0.438    8.614   0.30   62.0    2393s
+RSS_GiB 28.10
+STEP_WALL_S 2413.8 FREE_GiB 41.1
+SPIN_DIAG iteration=1 charge=8.629230e-03 spin=9.177654e-03 max_dCu=NaN
+JOINT_RES iteration=1 density=8.907663e-03 Hubbard=1.604214e-02
+KBLOCK_START block=3 free_GiB=41.5 maxrss_GiB=28.10
+KBLOCK_END block=3 iterations=25 free_GiB=39.1 maxrss_GiB=30.45 gc_s=0.3
+KBLOCK_START block=4 free_GiB=39.1 maxrss_GiB=30.45
+KBLOCK_END block=4 iterations=25 free_GiB=36.5 maxrss_GiB=30.45 gc_s=0.4
+  2   -6097.439149953   +   -4.64       -2.01   -0.457    8.615   0.30   25.0    1277s
+RSS_GiB 30.45
+STEP_WALL_S 1274.7 FREE_GiB 37.3
+SPIN_DIAG iteration=2 charge=9.966572e-03 spin=9.470770e-03 max_dCu=1.596182e-03
+JOINT_RES iteration=2 density=9.721833e-03 Hubbard=1.574464e-02
+KBLOCK_START block=5 free_GiB=36.6 maxrss_GiB=30.45
+KBLOCK_END block=5 iterations=8 free_GiB=39.2 maxrss_GiB=30.45 gc_s=0.3
+KBLOCK_START block=6 free_GiB=39.2 maxrss_GiB=30.45
+KBLOCK_END block=6 iterations=8 free_GiB=36.4 maxrss_GiB=30.45 gc_s=0.4
+  3   -6097.438579618   +   -3.24       -1.73   -0.663    8.622   0.30    8.0     516s
+RSS_GiB 30.45
+STEP_WALL_S 515.6 FREE_GiB 34.9
+SPIN_DIAG iteration=3 charge=2.218494e-02 spin=1.447837e-02 max_dCu=1.695298e-02
+JOINT_RES iteration=3 density=1.873225e-02 Hubbard=1.300518e-02
+KBLOCK_START block=7 free_GiB=41.4 maxrss_GiB=30.45
+KBLOCK_END block=7 iterations=6 free_GiB=39.1 maxrss_GiB=30.45 gc_s=0.4
+KBLOCK_START block=8 free_GiB=39.1 maxrss_GiB=30.45
+KBLOCK_END block=8 iterations=7 free_GiB=36.3 maxrss_GiB=30.53 gc_s=0.4
+  4   -6097.438562167   +   -4.76       -1.78   -0.726    8.624   0.30    6.5     448s
+RSS_GiB 30.53
+STEP_WALL_S 447.4 FREE_GiB 37.2
+SPIN_DIAG iteration=4 charge=2.017736e-02 spin=1.216741e-02 max_dCu=5.319258e-03
+JOINT_RES iteration=4 density=1.666091e-02 Hubbard=5.414909e-03
+KBLOCK_START block=9 free_GiB=36.4 maxrss_GiB=30.53
+KBLOCK_END block=9 iterations=8 free_GiB=39.0 maxrss_GiB=30.53 gc_s=0.4
+KBLOCK_START block=10 free_GiB=39.0 maxrss_GiB=30.53
+KBLOCK_END block=10 iterations=8 free_GiB=36.2 maxrss_GiB=30.53 gc_s=0.5
+  5   -6097.439221980       -3.18       -2.30   -0.470    8.616   0.30    8.0     516s
+RSS_GiB 30.53
+STEP_WALL_S 516.6 FREE_GiB 37.6
+SPIN_DIAG iteration=5 charge=4.920083e-03 spin=5.029686e-03 max_dCu=2.091205e-02
+JOINT_RES iteration=5 density=4.975186e-03 Hubbard=6.807942e-03
+KBLOCK_START block=11 free_GiB=36.2 maxrss_GiB=30.53
+KBLOCK_END block=11 iterations=7 free_GiB=38.9 maxrss_GiB=30.53 gc_s=0.4
+KBLOCK_START block=12 free_GiB=38.9 maxrss_GiB=30.53
+KBLOCK_END block=12 iterations=7 free_GiB=36.1 maxrss_GiB=30.69 gc_s=0.4
+  6   -6097.439245229       -4.63       -3.27   -0.481    8.619   0.30    7.0     476s
+RSS_GiB 30.69
+STEP_WALL_S 476.1 FREE_GiB 37.0
+SPIN_DIAG iteration=6 charge=6.078589e-04 spin=4.627993e-04 max_dCu=1.317601e-03
+JOINT_RES iteration=6 density=5.402202e-04 Hubbard=8.489195e-04
+KBLOCK_START block=13 free_GiB=36.2 maxrss_GiB=30.69
+KBLOCK_END block=13 iterations=6 free_GiB=38.8 maxrss_GiB=30.69 gc_s=0.4
+KBLOCK_START block=14 free_GiB=38.8 maxrss_GiB=30.69
+KBLOCK_END block=14 iterations=6 free_GiB=36.0 maxrss_GiB=30.69 gc_s=0.3
+  7   -6097.439245418       -6.72       -3.32   -0.483    8.619   0.30    6.0     388s
+RSS_GiB 30.69
+STEP_WALL_S 388.0 FREE_GiB 34.0
+SPIN_DIAG iteration=7 charge=5.367726e-04 spin=4.206889e-04 max_dCu=9.695354e-05
+JOINT_RES iteration=7 density=4.822365e-04 Hubbard=1.008027e-03
+KBLOCK_START block=15 free_GiB=41.1 maxrss_GiB=30.69
+KBLOCK_END block=15 iterations=4 free_GiB=38.7 maxrss_GiB=30.69 gc_s=0.3
+KBLOCK_START block=16 free_GiB=38.7 maxrss_GiB=30.69
+KBLOCK_END block=16 iterations=4 free_GiB=35.9 maxrss_GiB=30.83 gc_s=0.4
+  8   -6097.439245485       -7.17       -3.35   -0.484    8.619   0.30    4.0     339s
+RSS_GiB 30.83
+STEP_WALL_S 338.6 FREE_GiB 36.8
+SPIN_DIAG iteration=8 charge=5.096602e-04 spin=3.820102e-04 max_dCu=7.623827e-05
+JOINT_RES iteration=8 density=4.503806e-04 Hubbard=1.042767e-03
+KBLOCK_START block=17 free_GiB=41.4 maxrss_GiB=30.83
+KBLOCK_END block=17 iterations=7 free_GiB=38.7 maxrss_GiB=30.83 gc_s=0.5
+KBLOCK_START block=18 free_GiB=38.7 maxrss_GiB=30.83
+KBLOCK_END block=18 iterations=7 free_GiB=35.8 maxrss_GiB=30.83 gc_s=0.4
+  9   -6097.439246126       -6.19       -3.33   -0.482    8.619   0.30    7.0     494s
+RSS_GiB 30.91
+STEP_WALL_S 493.6 FREE_GiB 34.0
+SPIN_DIAG iteration=9 charge=5.355337e-04 spin=3.943720e-04 max_dCu=5.380141e-04
+JOINT_RES iteration=9 density=4.702795e-04 Hubbard=5.143453e-04
+KBLOCK_START block=19 free_GiB=40.9 maxrss_GiB=30.91
+KBLOCK_END block=19 iterations=10 free_GiB=38.6 maxrss_GiB=30.91 gc_s=0.4
+KBLOCK_START block=20 free_GiB=38.6 maxrss_GiB=30.91
+KBLOCK_END block=20 iterations=10 free_GiB=35.8 maxrss_GiB=31.02 gc_s=0.4
+ 10   -6097.439246005   +   -6.92       -2.99   -0.478    8.619   0.30   10.0     564s
+RSS_GiB 31.02
+STEP_WALL_S 563.5 FREE_GiB 36.7
+SPIN_DIAG iteration=10 charge=1.098736e-03 spin=9.225742e-04 max_dCu=1.672476e-03
+JOINT_RES iteration=10 density=1.014486e-03 Hubbard=1.088961e-03
+KBLOCK_START block=21 free_GiB=40.9 maxrss_GiB=31.02
+KBLOCK_END block=21 iterations=7 free_GiB=38.5 maxrss_GiB=31.02 gc_s=0.4
+KBLOCK_START block=22 free_GiB=38.5 maxrss_GiB=31.02
+KBLOCK_END block=22 iterations=7 free_GiB=35.7 maxrss_GiB=31.11 gc_s=0.4
+ 11   -6097.439247164       -5.94       -3.40   -0.476    8.620   0.30    7.0     427s
+RSS_GiB 31.11
+STEP_WALL_S 427.1 FREE_GiB 37.0
+SPIN_DIAG iteration=11 charge=4.345423e-04 spin=3.642265e-04 max_dCu=3.028839e-04
+JOINT_RES iteration=11 density=4.009289e-04 Hubbard=5.174726e-04
+KBLOCK_START block=23 free_GiB=40.8 maxrss_GiB=31.11
+KBLOCK_END block=23 iterations=7 free_GiB=38.4 maxrss_GiB=31.11 gc_s=0.4
+KBLOCK_START block=24 free_GiB=38.4 maxrss_GiB=31.11
+KBLOCK_END block=24 iterations=7 free_GiB=35.6 maxrss_GiB=31.18 gc_s=0.4
+ 12   -6097.439247343       -6.75       -3.87   -0.476    8.621   0.30    7.0     491s
+RSS_GiB 31.18
+STEP_WALL_S 490.7 FREE_GiB 36.8
+SPIN_DIAG iteration=12 charge=1.579011e-04 spin=1.039048e-04 max_dCu=1.195028e-04
+JOINT_RES iteration=12 density=1.336581e-04 Hubbard=1.959989e-04
+KBLOCK_START block=25 free_GiB=40.7 maxrss_GiB=31.18
+KBLOCK_END block=25 iterations=9 free_GiB=38.3 maxrss_GiB=31.18 gc_s=0.4
+KBLOCK_START block=26 free_GiB=38.2 maxrss_GiB=31.18
+KBLOCK_END block=26 iterations=9 free_GiB=35.5 maxrss_GiB=31.27 gc_s=0.4
+ 13   -6097.439247346       -8.48       -3.65   -0.478    8.621   0.30    9.0     524s
+RSS_GiB 31.27
+STEP_WALL_S 523.4 FREE_GiB 36.1
+SPIN_DIAG iteration=13 charge=2.126173e-04 spin=2.314976e-04 max_dCu=2.379133e-04
+JOINT_RES iteration=13 density=2.222580e-04 Hubbard=4.418282e-04
+KBLOCK_START block=27 free_GiB=40.6 maxrss_GiB=31.27
+KBLOCK_END block=27 iterations=7 free_GiB=38.2 maxrss_GiB=31.27 gc_s=0.4
+KBLOCK_START block=28 free_GiB=38.2 maxrss_GiB=31.27
+KBLOCK_END block=28 iterations=7 free_GiB=35.4 maxrss_GiB=31.34 gc_s=0.4
+ 14   -6097.439247375       -7.55       -3.90   -0.477    8.621   0.30    7.0     480s
+RSS_GiB 31.34
+STEP_WALL_S 480.4 FREE_GiB 36.0
+SPIN_DIAG iteration=14 charge=1.331572e-04 spin=1.153408e-04 max_dCu=5.516198e-05
+JOINT_RES iteration=14 density=1.245680e-04 Hubbard=2.243752e-04
+KBLOCK_START block=29 free_GiB=40.5 maxrss_GiB=31.34
+KBLOCK_END block=29 iterations=8 free_GiB=38.1 maxrss_GiB=31.34 gc_s=0.4
+KBLOCK_START block=30 free_GiB=38.1 maxrss_GiB=31.34
+KBLOCK_END block=30 iterations=8 free_GiB=35.3 maxrss_GiB=31.43 gc_s=0.4
+ 15   -6097.439247425       -7.30       -4.20   -0.477    8.621   0.30    8.0     517s
+RSS_GiB 31.43
+STEP_WALL_S 517.6 FREE_GiB 35.8
+SPIN_DIAG iteration=15 charge=7.632516e-05 spin=4.735419e-05 max_dCu=1.840160e-04
+JOINT_RES iteration=15 density=6.351357e-05 Hubbard=6.159354e-05
+KBLOCK_START block=31 free_GiB=40.8 maxrss_GiB=31.43
+KBLOCK_END block=31 iterations=9 free_GiB=38.0 maxrss_GiB=31.43 gc_s=0.4
+KBLOCK_START block=32 free_GiB=38.0 maxrss_GiB=31.43
+KBLOCK_END block=32 iterations=9 free_GiB=35.2 maxrss_GiB=31.52 gc_s=0.4
+ 16   -6097.439247433       -8.08       -4.28   -0.476    8.621   0.30    9.0     524s
+RSS_GiB 31.52
+STEP_WALL_S 524.2 FREE_GiB 35.7
+SPIN_DIAG iteration=16 charge=5.483352e-05 spin=5.039305e-05 max_dCu=7.143128e-05
+JOINT_RES iteration=16 density=5.266011e-05 Hubbard=7.209190e-05
+KBLOCK_START block=33 free_GiB=40.3 maxrss_GiB=31.52
+KBLOCK_END block=33 iterations=8 free_GiB=37.9 maxrss_GiB=31.52 gc_s=0.4
+KBLOCK_START block=34 free_GiB=37.9 maxrss_GiB=31.52
+KBLOCK_END block=34 iterations=8 free_GiB=35.2 maxrss_GiB=31.59 gc_s=0.4
+ 17   -6097.439247437       -8.45       -4.68   -0.476    8.621   0.30    8.0     513s
+RSS_GiB 31.59
+STEP_WALL_S 513.0 FREE_GiB 36.0
+SPIN_DIAG iteration=17 charge=2.459041e-05 spin=1.599851e-05 max_dCu=7.450793e-05
+JOINT_RES iteration=17 density=2.074416e-05 Hubbard=2.229642e-05
+KBLOCK_START block=35 free_GiB=40.2 maxrss_GiB=31.59
+KBLOCK_END block=35 iterations=7 free_GiB=37.9 maxrss_GiB=31.59 gc_s=0.4
+KBLOCK_START block=36 free_GiB=37.9 maxrss_GiB=31.59
+KBLOCK_END block=36 iterations=7 free_GiB=35.0 maxrss_GiB=31.68 gc_s=0.4
+ 18   -6097.439247438       -9.22       -4.52   -0.476    8.621   0.30    7.0     503s
+RSS_GiB 31.68
+STEP_WALL_S 503.1 FREE_GiB 36.4
+SPIN_DIAG iteration=18 charge=3.151992e-05 spin=2.938630e-05 max_dCu=1.146670e-05
+JOINT_RES iteration=18 density=3.047179e-05 Hubbard=5.156336e-05
+KBLOCK_START block=37 free_GiB=40.1 maxrss_GiB=31.68
+KBLOCK_END block=37 iterations=5 free_GiB=37.7 maxrss_GiB=31.68 gc_s=0.4
+KBLOCK_START block=38 free_GiB=37.7 maxrss_GiB=31.68
+KBLOCK_END block=38 iterations=5 free_GiB=34.9 maxrss_GiB=31.78 gc_s=0.4
+ 19   -6097.439247438       -9.61       -4.60   -0.476    8.621   0.30    5.0     380s
+RSS_GiB 31.78
+STEP_WALL_S 380.5 FREE_GiB 35.5
+SPIN_DIAG iteration=19 charge=2.699028e-05 spin=2.352168e-05 max_dCu=3.735356e-06
+JOINT_RES iteration=19 density=2.531546e-05 Hubbard=4.112170e-05
+KBLOCK_START block=39 free_GiB=40.1 maxrss_GiB=31.78
+KBLOCK_END block=39 iterations=9 free_GiB=37.6 maxrss_GiB=31.78 gc_s=0.4
+KBLOCK_START block=40 free_GiB=37.6 maxrss_GiB=31.78
+KBLOCK_END block=40 iterations=9 free_GiB=34.9 maxrss_GiB=31.79 gc_s=0.4
+ 20   -6097.439247437   +   -9.30       -4.39   -0.476    8.621   0.30    9.0     581s
+RSS_GiB 31.79
+STEP_WALL_S 580.4 FREE_GiB 35.5
+SPIN_DIAG iteration=20 charge=4.000933e-05 spin=4.103353e-05 max_dCu=3.862482e-05
+JOINT_RES iteration=20 density=4.052466e-05 Hubbard=6.993984e-05
+KBLOCK_START block=41 free_GiB=40.0 maxrss_GiB=31.79
+KBLOCK_END block=41 iterations=10 free_GiB=37.6 maxrss_GiB=31.79 gc_s=0.4
+KBLOCK_START block=42 free_GiB=37.6 maxrss_GiB=31.79
+KBLOCK_END block=42 iterations=10 free_GiB=34.8 maxrss_GiB=31.83 gc_s=0.3
+ 21   -6097.439247439       -8.67       -4.80   -0.476    8.621   0.30   10.0     564s
+RSS_GiB 31.83
+STEP_WALL_S 563.6 FREE_GiB 35.4
+SPIN_DIAG iteration=21 charge=1.564253e-05 spin=1.610607e-05 max_dCu=2.708139e-05
+JOINT_RES iteration=21 density=1.587599e-05 Hubbard=2.692056e-05
+KBLOCK_START block=43 free_GiB=40.0 maxrss_GiB=31.83
+KBLOCK_END block=43 iterations=7 free_GiB=37.7 maxrss_GiB=31.83 gc_s=0.4
+KBLOCK_START block=44 free_GiB=37.7 maxrss_GiB=31.83
+KBLOCK_END block=44 iterations=7 free_GiB=34.9 maxrss_GiB=31.83 gc_s=0.4
+ 22   -6097.439247440       -9.82       -5.26   -0.476    8.621   0.30    7.0     507s
+RSS_GiB 31.83
+STEP_WALL_S 507.3 FREE_GiB 35.8
+SPIN_DIAG iteration=22 charge=6.976089e-06 spin=3.616066e-06 max_dCu=6.665502e-06
+JOINT_RES iteration=22 density=5.556157e-06 Hubbard=3.409004e-06
+KBLOCK_START block=45 free_GiB=40.1 maxrss_GiB=31.83
+KBLOCK_END block=45 iterations=7 free_GiB=37.7 maxrss_GiB=31.83 gc_s=0.4
+KBLOCK_START block=46 free_GiB=37.7 maxrss_GiB=31.83
+KBLOCK_END block=46 iterations=7 free_GiB=34.9 maxrss_GiB=31.83 gc_s=0.4
+ 23   -6097.439247440      -10.14       -5.44   -0.476    8.621   0.30    7.0     428s
+RSS_GiB 31.83
+STEP_WALL_S 428.3 FREE_GiB 35.8
+SPIN_DIAG iteration=23 charge=4.781149e-06 spin=1.874084e-06 max_dCu=2.864985e-06
+JOINT_RES iteration=23 density=3.631224e-06 Hubbard=1.684938e-06
+KBLOCK_START block=47 free_GiB=40.0 maxrss_GiB=31.83
+KBLOCK_END block=47 iterations=8 free_GiB=37.6 maxrss_GiB=31.83 gc_s=0.4
+KBLOCK_START block=48 free_GiB=37.6 maxrss_GiB=31.83
+KBLOCK_END block=48 iterations=8 free_GiB=34.8 maxrss_GiB=31.90 gc_s=0.4
+ 24   -6097.439247440      -10.22       -5.67   -0.476    8.621   0.30    8.0     458s
+RSS_GiB 31.90
+STEP_WALL_S 458.7 FREE_GiB 35.7
+SPIN_DIAG iteration=24 charge=2.890487e-06 spin=7.684185e-07 max_dCu=2.873272e-06
+JOINT_RES iteration=24 density=2.114874e-06 Hubbard=1.179354e-06
+KBLOCK_START block=49 free_GiB=40.0 maxrss_GiB=31.90
+KBLOCK_END block=49 iterations=7 free_GiB=37.5 maxrss_GiB=31.90 gc_s=0.4
+KBLOCK_START block=50 free_GiB=37.5 maxrss_GiB=31.90
+KBLOCK_END block=50 iterations=7 free_GiB=34.9 maxrss_GiB=31.90 gc_s=0.4
+ 25   -6097.439247440      -10.93       -5.69   -0.476    8.621   0.30    7.0     479s
+RSS_GiB 31.90
+STEP_WALL_S 478.8 FREE_GiB 35.8
+SPIN_DIAG iteration=25 charge=2.721721e-06 spin=9.496715e-07 max_dCu=1.176765e-06
+JOINT_RES iteration=25 density=2.038338e-06 Hubbard=1.390292e-06
+KBLOCK_START block=51 free_GiB=40.0 maxrss_GiB=31.90
+KBLOCK_END block=51 iterations=6 free_GiB=37.6 maxrss_GiB=31.90 gc_s=0.4
+KBLOCK_START block=52 free_GiB=37.6 maxrss_GiB=31.90
+KBLOCK_END block=52 iterations=7 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.4
+ 26   -6097.439247440      -11.56       -5.74   -0.476    8.621   0.30    6.5     446s
+RSS_GiB 31.99
+STEP_WALL_S 445.7 FREE_GiB 35.9
+SPIN_DIAG iteration=26 charge=2.505919e-06 spin=5.567793e-07 max_dCu=1.635316e-06
+JOINT_RES iteration=26 density=1.815163e-06 Hubbard=5.726402e-07
+KBLOCK_START block=53 free_GiB=39.8 maxrss_GiB=31.99
+KBLOCK_END block=53 iterations=7 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=54 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=54 iterations=7 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.3
+ 27   -6097.439247440      -11.04       -5.79   -0.476    8.621   0.30    7.0     395s
+RSS_GiB 31.99
+STEP_WALL_S 394.6 FREE_GiB 35.9
+SPIN_DIAG iteration=27 charge=2.257953e-06 spin=4.941249e-07 max_dCu=1.142693e-06
+JOINT_RES iteration=27 density=1.634397e-06 Hubbard=4.664105e-07
+KBLOCK_START block=55 free_GiB=39.8 maxrss_GiB=31.99
+KBLOCK_END block=55 iterations=9 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=56 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=56 iterations=9 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.4
+ 28   -6097.439247440      -10.45       -6.01   -0.476    8.621   0.30    9.0     492s
+RSS_GiB 31.99
+STEP_WALL_S 492.2 FREE_GiB 35.9
+SPIN_DIAG iteration=28 charge=1.374476e-06 spin=2.332457e-07 max_dCu=1.663071e-06
+JOINT_RES iteration=28 density=9.857961e-07 Hubbard=4.254569e-07
+KBLOCK_START block=57 free_GiB=39.8 maxrss_GiB=31.99
+KBLOCK_END block=57 iterations=8 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=58 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=58 iterations=8 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.4
+ 29   -6097.439247440      -11.04       -6.08   -0.476    8.621   0.30    8.0     455s
+RSS_GiB 31.99
+STEP_WALL_S 454.4 FREE_GiB 35.9
+SPIN_DIAG iteration=29 charge=1.171910e-06 spin=1.309498e-07 max_dCu=5.152648e-07
+JOINT_RES iteration=29 density=8.338227e-07 Hubbard=1.414672e-07
+KBLOCK_START block=59 free_GiB=39.8 maxrss_GiB=31.99
+KBLOCK_END block=59 iterations=8 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=60 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=60 iterations=8 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.4
+ 30   -6097.439247440      -11.74       -6.21   -0.476    8.621   0.30    8.0     483s
+RSS_GiB 31.99
+STEP_WALL_S 482.8 FREE_GiB 35.4
+SPIN_DIAG iteration=30 charge=8.735233e-07 spin=7.788796e-08 max_dCu=4.029343e-07
+JOINT_RES iteration=30 density=6.201248e-07 Hubbard=1.072731e-07
+KBLOCK_START block=61 free_GiB=39.8 maxrss_GiB=31.99
+KBLOCK_END block=61 iterations=8 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=62 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=62 iterations=8 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.3
+ 31   -6097.439247440      -11.14       -6.29   -0.476    8.621   0.30    8.0     454s
+RSS_GiB 31.99
+STEP_WALL_S 453.9 FREE_GiB 35.5
+SPIN_DIAG iteration=31 charge=7.199055e-07 spin=7.154526e-08 max_dCu=3.309510e-07
+JOINT_RES iteration=31 density=5.115577e-07 Hubbard=9.093806e-08
+KBLOCK_START block=63 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=63 iterations=8 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=64 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=64 iterations=8 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.4
+ 32   -6097.439247440      -11.14       -6.39   -0.476    8.621   0.30    8.0     480s
+RSS_GiB 31.99
+STEP_WALL_S 480.1 FREE_GiB 35.5
+SPIN_DIAG iteration=32 charge=5.712560e-07 spin=6.675665e-08 max_dCu=2.648733e-07
+JOINT_RES iteration=32 density=4.066878e-07 Hubbard=8.510195e-08
+KBLOCK_START block=65 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=65 iterations=7 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=66 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=66 iterations=7 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.3
+ 33   -6097.439247440   +  -11.74       -6.44   -0.476    8.621   0.30    7.0     397s
+RSS_GiB 31.99
+STEP_WALL_S 396.7 FREE_GiB 35.5
+SPIN_DIAG iteration=33 charge=5.080748e-07 spin=6.540084e-08 max_dCu=1.454407e-07
+JOINT_RES iteration=33 density=3.622273e-07 Hubbard=8.759066e-08
+KBLOCK_START block=67 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=67 iterations=6 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=68 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=68 iterations=6 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.3
+ 34   -6097.439247440      -11.74       -6.48   -0.476    8.621   0.30    6.0     400s
+RSS_GiB 31.99
+STEP_WALL_S 400.4 FREE_GiB 35.5
+SPIN_DIAG iteration=34 charge=4.637744e-07 spin=6.731607e-08 max_dCu=1.633902e-07
+JOINT_RES iteration=34 density=3.313745e-07 Hubbard=8.311446e-08
+KBLOCK_START block=69 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=69 iterations=6 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=70 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=70 iterations=6 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.3
+ 35   -6097.439247440   +  -11.74       -6.45   -0.476    8.621   0.30    6.0     387s
+RSS_GiB 31.99
+STEP_WALL_S 387.2 FREE_GiB 35.5
+SPIN_DIAG iteration=35 charge=4.955623e-07 spin=6.465932e-08 max_dCu=1.065834e-07
+JOINT_RES iteration=35 density=3.533857e-07 Hubbard=8.991087e-08
+KBLOCK_START block=71 free_GiB=39.9 maxrss_GiB=31.99
+KBLOCK_END block=71 iterations=7 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=72 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=72 iterations=7 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.3
+ 36   -6097.439247440   +  -12.04       -6.49   -0.476    8.621   0.30    7.0     396s
+RSS_GiB 31.99
+STEP_WALL_S 395.5 FREE_GiB 35.5
+SPIN_DIAG iteration=36 charge=4.547845e-07 spin=6.706024e-08 max_dCu=1.234961e-07
+JOINT_RES iteration=36 density=3.250585e-07 Hubbard=8.245696e-08
+KBLOCK_START block=73 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=73 iterations=1 free_GiB=37.7 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=74 free_GiB=37.7 maxrss_GiB=31.99
+KBLOCK_END block=74 iterations=2 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.3
+ 37   -6097.439247440      -11.74       -6.49   -0.476    8.621   0.30    1.5     129s
+RSS_GiB 31.99
+STEP_WALL_S 128.8 FREE_GiB 35.8
+SPIN_DIAG iteration=37 charge=4.551414e-07 spin=6.679627e-08 max_dCu=3.601563e-09
+JOINT_RES iteration=37 density=3.252810e-07 Hubbard=8.258482e-08
+KBLOCK_START block=75 free_GiB=39.9 maxrss_GiB=31.99
+KBLOCK_END block=75 iterations=5 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=76 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=76 iterations=5 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.4
+ 38   -6097.439247440      -11.74       -6.50   -0.476    8.621   0.30    5.0     320s
+RSS_GiB 31.99
+STEP_WALL_S 319.6 FREE_GiB 35.8
+SPIN_DIAG iteration=38 charge=4.455249e-07 spin=6.914343e-08 max_dCu=2.954688e-08
+JOINT_RES iteration=38 density=3.188050e-07 Hubbard=8.358891e-08
+KBLOCK_START block=77 free_GiB=39.9 maxrss_GiB=31.99
+KBLOCK_END block=77 iterations=4 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=78 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=78 iterations=5 free_GiB=34.9 maxrss_GiB=31.99 gc_s=0.4
+ 39   -6097.439247440   +  -12.04       -6.49   -0.476    8.621   0.30    4.5     290s
+RSS_GiB 31.99
+STEP_WALL_S 289.6 FREE_GiB 35.5
+SPIN_DIAG iteration=39 charge=4.518650e-07 spin=6.928642e-08 max_dCu=3.043650e-08
+JOINT_RES iteration=39 density=3.232511e-07 Hubbard=8.257499e-08
+KBLOCK_START block=79 free_GiB=39.9 maxrss_GiB=31.99
+KBLOCK_END block=79 iterations=4 free_GiB=37.6 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=80 free_GiB=37.6 maxrss_GiB=31.99
+KBLOCK_END block=80 iterations=4 free_GiB=34.8 maxrss_GiB=31.99 gc_s=0.3
+ 40   -6097.439247440   +  -12.04       -6.50   -0.476    8.621   0.30    4.0     339s
+RSS_GiB 31.99
+STEP_WALL_S 339.4 FREE_GiB 33.0
+SPIN_DIAG iteration=40 charge=4.447354e-07 spin=6.921437e-08 max_dCu=4.603442e-08
+JOINT_RES iteration=40 density=3.182611e-07 Hubbard=8.272946e-08
+KBLOCK_START block=81 free_GiB=40.0 maxrss_GiB=31.99
+KBLOCK_END block=81 iterations=5 free_GiB=37.3 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=82 free_GiB=37.3 maxrss_GiB=31.99
+KBLOCK_END block=82 iterations=5 free_GiB=34.5 maxrss_GiB=31.99 gc_s=0.3
+ 41   -6097.439247440      -12.04       -6.48   -0.476    8.621   0.30    5.0     349s
+RSS_GiB 31.99
+STEP_WALL_S 348.9 FREE_GiB 35.1
+SPIN_DIAG iteration=41 charge=4.580433e-07 spin=6.837252e-08 max_dCu=4.223711e-08
+JOINT_RES iteration=41 density=3.274740e-07 Hubbard=8.196832e-08
+KBLOCK_START block=83 free_GiB=39.5 maxrss_GiB=31.99
+KBLOCK_END block=83 iterations=8 free_GiB=37.3 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=84 free_GiB=37.2 maxrss_GiB=31.99
+KBLOCK_END block=84 iterations=8 free_GiB=34.5 maxrss_GiB=31.99 gc_s=0.4
+ 42   -6097.439247440      -12.04       -6.55   -0.476    8.621   0.30    8.0     454s
+RSS_GiB 31.99
+STEP_WALL_S 454.2 FREE_GiB 35.6
+SPIN_DIAG iteration=42 charge=3.953300e-07 spin=7.536900e-08 max_dCu=2.226636e-07
+JOINT_RES iteration=42 density=2.845754e-07 Hubbard=8.296525e-08
+KBLOCK_START block=85 free_GiB=39.6 maxrss_GiB=31.99
+KBLOCK_END block=85 iterations=5 free_GiB=37.2 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=86 free_GiB=37.2 maxrss_GiB=31.99
+KBLOCK_END block=86 iterations=5 free_GiB=34.3 maxrss_GiB=31.99 gc_s=0.3
+ 43   -6097.439247440   +  -12.04       -6.53   -0.476    8.621   0.30    5.0     350s
+RSS_GiB 31.99
+STEP_WALL_S 350.2 FREE_GiB 35.5
+SPIN_DIAG iteration=43 charge=4.096072e-07 spin=7.607832e-08 max_dCu=3.807356e-08
+JOINT_RES iteration=43 density=2.945895e-07 Hubbard=8.266072e-08
+KBLOCK_START block=87 free_GiB=39.4 maxrss_GiB=31.99
+KBLOCK_END block=87 iterations=7 free_GiB=37.1 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=88 free_GiB=37.1 maxrss_GiB=31.99
+KBLOCK_END block=88 iterations=8 free_GiB=34.4 maxrss_GiB=31.99 gc_s=0.3
+ 44   -6097.439247440      -11.56       -6.59   -0.476    8.621   0.30    7.5     414s
+RSS_GiB 31.99
+STEP_WALL_S 414.3 FREE_GiB 35.5
+SPIN_DIAG iteration=44 charge=3.550781e-07 spin=7.258001e-08 max_dCu=1.162152e-07
+JOINT_RES iteration=44 density=2.562697e-07 Hubbard=7.330352e-08
+KBLOCK_START block=89 free_GiB=39.4 maxrss_GiB=31.99
+KBLOCK_END block=89 iterations=7 free_GiB=37.2 maxrss_GiB=31.99 gc_s=0.3
+KBLOCK_START block=90 free_GiB=37.2 maxrss_GiB=31.99
+KBLOCK_END block=90 iterations=7 free_GiB=34.4 maxrss_GiB=31.99 gc_s=0.3
+ 45   -6097.439247440      -12.04       -6.65   -0.476    8.621   0.30    7.0     389s
+RSS_GiB 31.99
+STEP_WALL_S 388.7 FREE_GiB 35.5
+SPIN_DIAG iteration=45 charge=3.096913e-07 spin=6.108982e-08 max_dCu=5.663616e-08
+JOINT_RES iteration=45 density=2.232047e-07 Hubbard=6.314003e-08
+KBLOCK_START block=91 free_GiB=39.4 maxrss_GiB=31.99
+KBLOCK_END block=91 iterations=9 free_GiB=37.1 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=92 free_GiB=37.1 maxrss_GiB=31.99
+KBLOCK_END block=92 iterations=8 free_GiB=34.4 maxrss_GiB=31.99 gc_s=0.4
+ 46   -6097.439247440   +    -Inf       -6.78   -0.476    8.621   0.30    8.5     478s
+RSS_GiB 31.99
+STEP_WALL_S 478.4 FREE_GiB 35.5
+SPIN_DIAG iteration=46 charge=2.318783e-07 spin=4.118401e-08 max_dCu=1.400630e-07
+JOINT_RES iteration=46 density=1.665288e-07 Hubbard=5.155658e-08
+KBLOCK_START block=93 free_GiB=39.4 maxrss_GiB=31.99
+KBLOCK_END block=93 iterations=10 free_GiB=37.1 maxrss_GiB=31.99 gc_s=0.4
+KBLOCK_START block=94 free_GiB=37.1 maxrss_GiB=31.99
+KBLOCK_END block=94 iterations=10 free_GiB=34.6 maxrss_GiB=31.99 gc_s=0.4
+ 47   -6097.439247440   +    -Inf       -7.07   -0.476    8.621   0.30   10.0     534s
+RSS_GiB 31.99
+STEP_WALL_S 534.1 FREE_GiB 35.7
+SPIN_DIAG iteration=47 charge=1.140348e-07 spin=3.935223e-08 max_dCu=2.714959e-07
+JOINT_RES iteration=47 density=8.530105e-08 Hubbard=2.176118e-08
+RSS_GiB 31.99
+STEP_WALL_S 9.3 FREE_GiB 34.7
+VERIFY_STANDARD_SCF c126_zn1_kA_t005 tol=5.0e-6 maxiter=6
+KBLOCK_START block=1 free_GiB=41.5 maxrss_GiB=31.99
+KBLOCK_END block=1 iterations=12 free_GiB=39.2 maxrss_GiB=31.99 gc_s=0.5
+KBLOCK_START block=2 free_GiB=39.2 maxrss_GiB=31.99
+KBLOCK_END block=2 iterations=12 free_GiB=36.4 maxrss_GiB=31.99 gc_s=0.4
+n     Energy            log10(ΔE)   log10(Δρ)   Magnet   |Magn|   α      Diag   Δtime 
+---   ---------------   ---------   ---------   ------   ------   ----   ----   ------
+  1   -6097.439247440                   -6.06   -0.476    8.621   0.30   12.0     560s
+RSS_GiB 31.99
+STEP_WALL_S 24244.5 FREE_GiB 24.5
+SPIN_DIAG iteration=1 charge=1.009350e-06 spin=6.912085e-07 max_dCu=NaN
+RSS_GiB 31.99
+STEP_WALL_S 9.1 FREE_GiB 35.1
+VERIFY_RESULT converged=true Hubbard_change=1.4071985020824524e-6
+RESULT id=c126_zn1_kA_t005 E=-6097.439247439801 M=-0.475994 |M|=8.6209 EF=0.255144823 residual=8.650e-07 time_s=24251 maxrss=32.0
+FINISH id=c126_zn1_kA_t005 maxrss_GiB=31.99091339111328 2026-12-15T07:58:44.572
+FOLLOWUP_END 2026-12-15T07:58:44.572 smearing zn1

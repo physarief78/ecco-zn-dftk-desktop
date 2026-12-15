@@ -1,0 +1,185 @@
+import Interpolations
+import Interpolations: interpolate, extrapolate, scale, BSpline, Quadratic, Periodic, OnCell
+
+"""
+Interpolate a density expressed in a basis `basis_in` to a basis `basis_out`.
+This interpolation uses a very basic real-space algorithm, and makes a DWIM-y attempt
+to take into account the fact that `basis_out` can be a supercell of `basis_in`.
+"""
+function interpolate_density(ρ_in::AbstractArray{T, 4},
+                             basis_in::PlaneWaveBasis,
+                             basis_out::PlaneWaveBasis) where {T}
+    if basis_in.model.lattice == basis_out.model.lattice
+        @assert size(ρ_in) == (basis_in.fft_size...,
+                               n_density_components(basis_in.model))
+        interpolate_density(ρ_in, basis_out.fft_size)
+    else
+        interpolate_density(ρ_in, basis_in.fft_size, basis_out.fft_size,
+                            basis_in.model.lattice, basis_out.model.lattice)
+    end
+end
+
+"""
+Interpolate a density in real space from one FFT grid to another. Assumes the
+lattice is unchanged.
+"""
+function interpolate_density(ρ_in::AbstractArray{T, 4}, grid_out::NTuple{3}) where {T}
+    n_spin = size(ρ_in, 4)
+    interpolate_density!(similar(ρ_in, grid_out..., n_spin), ρ_in)
+end
+
+"""
+Interpolate a density in real space from one FFT grid to another, where
+`lattice_in` and `lattice_out` may be supercells of each other.
+"""
+function interpolate_density(ρ_in::AbstractArray{T, 4},
+                             grid_in::NTuple{3}, grid_out::NTuple{3},
+                             lattice_in, lattice_out) where {T}
+    # The two lattices should have the same dimension.
+    @assert iszero.(eachcol(lattice_in)) == iszero.(eachcol(lattice_out))
+    @assert size(ρ_in)[1:3] == grid_in
+
+    # Build supercell, array of 3 integers
+    supercell = map(eachcol(lattice_in), eachcol(lattice_out)) do col_in, col_out
+        iszero(col_in) ? 1 : round(Int, norm(col_out) / norm(col_in))
+    end
+
+    # Check if some direction of lattice_in is not too big compared to lattice_out.
+    supercell_in = supercell .* lattice_in
+    is_suspicious_direction = map(eachcol(supercell_in), eachcol(lattice_out)) do s_in, a_out
+        norm(s_in - a_out) > 0.3*norm(a_out)
+    end
+    for i in findall(is_suspicious_direction)
+        @warn "In direction $i, the output lattice is very different from the input lattice"
+    end
+
+    # ρ_in represents a periodic function, on a grid 0, 1/N, ... (N-1)/N
+    grid_supercell = grid_in .* supercell
+    ρ_in_supercell = similar(ρ_in, grid_supercell..., size(ρ_in, 4))
+    for i = 1:supercell[1], j = 1:supercell[2], k = 1:supercell[3]
+        ρ_in_supercell[1 + (i-1)*grid_in[1] : i*grid_in[1],
+                       1 + (j-1)*grid_in[2] : j*grid_in[2],
+                       1 + (k-1)*grid_in[3] : k*grid_in[3], :] = ρ_in
+    end
+
+    interpolate_density(ρ_in_supercell, grid_out)
+end
+
+function interpolate_density!(ρ_out::AbstractArray{T, 3}, ρ_in::AbstractArray{T, 3}) where {T}
+    size(ρ_in) == size(ρ_out) && return ρ_out .= ρ_in
+
+    grid_in  = size(ρ_in)
+    grid_out = size(ρ_out)
+    axes_in = (range(0, 1, length=grid_in[i]+1)[1:end-1] for i=1:3)
+    itp = interpolate(ρ_in, BSpline(Quadratic(Interpolations.Periodic(OnCell()))))
+    sitp = scale(itp, axes_in...)
+    interpolator = extrapolate(sitp, Periodic())
+    @inbounds for k = 1:grid_out[3], j = 1:grid_out[2], i = 1:grid_out[1]
+        ρ_out[i, j, k] = interpolator((i-1)/grid_out[1],
+                                      (j-1)/grid_out[2],
+                                      (k-1)/grid_out[3])
+    end
+    ρ_out
+end
+function interpolate_density!(ρ_out::AbstractArray{T, 4}, ρ_in::AbstractArray{T, 4}) where {T}
+    @assert size(ρ_in, 4) == size(ρ_out, 4)
+    for (ρ_out_slice, ρ_in_slice) in zip(eachslice(ρ_out; dims=4), eachslice(ρ_in; dims=4))
+        interpolate_density!(ρ_out_slice, ρ_in_slice)
+    end
+    ρ_out
+end
+
+"""
+For each plane wave `j` of `kpoint_out`, the index of the same plane wave in `kpoint_in`
+(`0` if it is absent there). Avoids a scratch array of the size of the full FFT grid.
+"""
+function _kpoint_mapping_indices(kpoint_in::Kpoint, kpoint_out::Kpoint)
+    map(kpoint_out.mapping) do index
+        get(kpoint_in.mapping_inv, index, 0)
+    end
+end
+
+"""
+Interpolate some data from one ``k``-point to another. The interpolation is fast, but not
+necessarily exact. Intended only to construct guesses for iterative solvers.
+"""
+function interpolate_kpoint(data_in::AbstractVecOrMat,
+                            basis_in::PlaneWaveBasis,  kpoint_in::Kpoint,
+                            basis_out::PlaneWaveBasis, kpoint_out::Kpoint)
+    # TODO merge with transfer_blochwave_kpt
+    if kpoint_in == kpoint_out
+        return copy(data_in)
+    end
+    @assert length(G_vectors(basis_in, kpoint_in)) == size(data_in, 1)
+
+    if kpoint_in.mapping === kpoint_out.mapping || kpoint_in.mapping == kpoint_out.mapping
+        # Same plane-wave sphere (e.g. other spin channel at the same k-point)
+        return ortho_qr(data_in isa AbstractMatrix ? copy(data_in) :
+                        reshape(copy(data_in), :, 1))
+    end
+
+    n_bands  = size(data_in, 2)
+    n_Gk_out = length(G_vectors(basis_out, kpoint_out))
+    data_out = similar(data_in, n_Gk_out, n_bands)
+    idx_in = _kpoint_mapping_indices(kpoint_in, kpoint_out)
+
+    if data_in isa Array && data_out isa Array
+        @inbounds for b = 1:n_bands, j = 1:n_Gk_out
+            i = idx_in[j]
+            data_out[j, b] = iszero(i) ? zero(eltype(data_out)) : data_in[i, b]
+        end
+    else
+        fill!(data_out, 0)
+        nz = findall(!iszero, idx_in)
+        nz_out = to_device(basis_out.architecture, nz)
+        nz_in  = to_device(basis_in.architecture, idx_in[nz])
+        @views data_out[nz_out, :] .= data_in[nz_in, :]
+    end
+    ortho_qr(data_out)  # Re-orthogonalize and renormalize
+end
+
+
+function interpolate_kpoint(data_in::AbstractMatrix,
+                            basis_in::PlaneWaveBasis,  kpoint_in::Kpoint,
+                            basis_out::PlaneWaveBasis, kpoint_out::Kpoint,
+                            ::Val{C}) where {C}
+    C == 1 && return interpolate_kpoint(data_in, basis_in, kpoint_in,
+                                        basis_out, kpoint_out)
+    n_Gk_in = length(G_vectors(basis_in, kpoint_in))
+    @assert size(data_in, 1) == C * n_Gk_in
+    if kpoint_in == kpoint_out
+        return copy(data_in)
+    end
+    if kpoint_in.mapping === kpoint_out.mapping || kpoint_in.mapping == kpoint_out.mapping
+        return ortho_qr(copy(data_in))
+    end
+
+    n_bands = size(data_in, 2)
+    n_Gk_out = length(G_vectors(basis_out, kpoint_out))
+    data_components = reshape(data_in, C, n_Gk_in, n_bands)
+    data_out = similar(data_in, C, n_Gk_out, n_bands)
+    idx_in = _kpoint_mapping_indices(kpoint_in, kpoint_out)
+
+    if data_in isa Array && data_out isa Array
+        z = zero(eltype(data_out))
+        @inbounds for b = 1:n_bands, j = 1:n_Gk_out
+            i = idx_in[j]
+            if iszero(i)
+                for c = 1:C
+                    data_out[c, j, b] = z
+                end
+            else
+                for c = 1:C
+                    data_out[c, j, b] = data_components[c, i, b]
+                end
+            end
+        end
+    else
+        fill!(data_out, 0)
+        nz = findall(!iszero, idx_in)
+        nz_out = to_device(basis_out.architecture, nz)
+        nz_in  = to_device(basis_in.architecture, idx_in[nz])
+        @views data_out[:, nz_out, :] .= data_components[:, nz_in, :]
+    end
+    ortho_qr(reshape(data_out, C * n_Gk_out, n_bands))
+end

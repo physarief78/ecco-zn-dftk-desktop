@@ -1,0 +1,234 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+\definecolor{c126hi}{HTML}{F06800}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\begin{document}
+\begin{minipage}{510pt}
+
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 2, horizontal sep=1.6cm, vertical sep=3.35cm},
+  width=0.47\textwidth, height=5.45cm,
+  axis line style={line width=0.8pt, black},
+  tick align=inside, tick style={black, line width=0.6pt},
+  major tick length=3.5pt, minor tick length=1.8pt,
+  tick label style={font=\small, black},
+  label style={font=\normalsize, black},
+  title style={font=\normalsize, black},
+  legend style={draw=none, fill=none, font=\small, inner sep=1pt, row sep=0pt},
+  legend cell align=left
+]
+\nextgroupplot[ymode=log, ymin=3e-8, ymax=5, xmin=0, xmax=285, minor x tick num=1,
+  xlabel={SCF step, all runs in order}, ylabel={$\|F_\rho-\rho\|_{L^2}$},
+  title={(a) Density residual},
+  legend columns=3, legend style={at={(1.12,-0.25)}, anchor=north, column sep=6pt, font=\small}]
+\addplot[stallc, thick] table[x=it, y=drho] {data/c126_run1.dat};
+\addlegendentry{from the twin (stalled)}
+\addplot[dampedc, thick, densely dashed] table[x=it, y=drho] {data/c126_run2.dat};
+\addlegendentry{damped continuation (stalled)}
+\addplot[trialB, thick] table[x=it, y=drho] {data/c126_blend.dat};
+\addlegendentry{70/30 seed trial}
+\addplot[c126c!70, thick, dash dot] table[x=it, y=drho] {data/c126_fsm1.dat};
+\addlegendentry{FSM, GMRES $10^{-2}$}
+\addplot[c126c, thick] table[x=it, y=drho] {data/c126_fsm2.dat};
+\addlegendentry{FSM, GMRES $10^{-6}$}
+\addplot[c126c, thick, forget plot] table[x=it, y=drho] {data/c126_fsm3.dat};
+\addplot[black, thick] table[x=it, y=drho] {data/c126_free.dat};
+\addlegendentry{release}
+\addplot[znc, very thick] table[x=it, y=drho] {data/c126_prod1.dat};
+\addlegendentry{production, joint SCF}
+\addplot[znc, very thick, forget plot] table[x=it, y=drho] {data/c126_prod2.dat};
+\addplot[only marks, mark=x, mark size=3pt, upc, very thick] coordinates {(264,1.698244e-5)};
+\addlegendentry{first check step, failed}
+\addplot[only marks, mark=o, mark size=2.4pt, znc, very thick] coordinates {(279,1.621810e-6)};
+\addlegendentry{first check step, passed}
+\draw[red!70!black, dashed] (axis cs:0,5e-6) -- (axis cs:285,5e-6)
+  node[pos=0.02, above right, font=\footnotesize, inner sep=2pt] {check limit, $5\times10^{-6}$};
+\node[font=\small, c126c] at (axis cs:184,1.2) {1};
+\node[font=\small, c126c] at (axis cs:202,1.2) {2};
+\node[font=\small, c126c] at (axis cs:225,1.2) {3};
+\node[font=\small, c126c] at (axis cs:239,1.2) {4};
+\nextgroupplot[ymin=-2.25, ymax=2.45, xmin=0, xmax=285, minor x tick num=1, minor y tick num=1,
+  xlabel={SCF step, all runs in order}, ylabel={$M$ ($\muB$)},
+  title={(b) Net moment}]
+\addplot[stallc, thick] table[x=it, y=M] {data/c126_run1.dat};
+\addplot[dampedc, thick, densely dashed] table[x=it, y=M] {data/c126_run2.dat};
+\addplot[trialB, thick] table[x=it, y=M] {data/c126_blend.dat};
+\addplot[c126c!70, thick, dash dot] table[x=it, y=M] {data/c126_fsm1.dat};
+\addplot[c126c, thick] table[x=it, y=M] {data/c126_fsm2.dat};
+\addplot[c126c, thick] table[x=it, y=M] {data/c126_fsm3.dat};
+\addplot[black, thick] table[x=it, y=M] {data/c126_free.dat};
+\addplot[znc, very thick] table[x=it, y=M] {data/c126_prod1.dat};
+\addplot[znc, very thick] table[x=it, y=M] {data/c126_prod2.dat};
+\draw[znc, dashed] (axis cs:0,1.7) -- (axis cs:285,1.7) node[pos=0.18, anchor=south, font=\footnotesize, inner sep=1.5pt] {$+1.7$ ($j=0$)};
+\draw[znc, dashed] (axis cs:0,-1.7) -- (axis cs:285,-1.7) node[pos=0.98, anchor=south east, font=\footnotesize, inner sep=1.5pt] {$-1.7$ ($i=1$)};
+\draw[c126c, densely dotted] (axis cs:0,0.3) -- (axis cs:285,0.3) node[pos=0.98, anchor=north east, font=\footnotesize, inner sep=1.5pt] {$+0.3$ ($i=2$)};
+\draw[c126c, dashed] (axis cs:0,-0.3) -- (axis cs:285,-0.3) node[pos=0.98, anchor=north east, font=\footnotesize, inner sep=1.5pt] {$-0.3$ ($j=1$)};
+% Zoomed inset anchor in upper-right empty space (drawn after groupplot)
+\coordinate (fsmInsetNE) at (axis cs:269,2.31);
+\nextgroupplot[xmin=-0.45, xmax=1.0, ymin=-0.8, ymax=14, minor x tick num=1, minor y tick num=1,
+  xlabel={$(M-M^\star)/10^{-3}\,\muB$}, ylabel={$\mathcal{F}-E^\star$ (nHa)},
+  title={(c) FSM free energy},
+  legend style={at={(0.04,0.96)}, anchor=north west}]
+\addplot[tealc, thick, domain=-0.45:1.0, samples=60] {11.85*x^2};
+\addlegendentry{parabola, $\kappa=0.0237$~Ha$/\muB^2$}
+\addplot[c126c, dashed, thick, domain=0.4:1.0, samples=2] {7.226+18.57*(x-0.78114)};
+\addlegendentry{slope $\Delta\eF/2$ at point 4}
+% points 2-4 of data/c126_fsm_curve.dat: x = (M + 0.31632613)*1e3, y = 1e3*dF (nHa)
+\addplot[only marks, mark=*, mark size=2.2pt, c126c] coordinates {(-0.16236,0.305) (-0.01132,0.008) (0.78114,7.226)};
+\addlegendentry{FSM points 2--4}
+\addplot[only marks, mark=star, mark size=3.2pt, black, thick] coordinates {(0,0)};
+\addlegendentry{release, $M^\star$}
+\node[font=\small, anchor=south east] at (axis cs:-0.162,0.5) {2};
+\node[font=\small, anchor=south west] at (axis cs:0.0,0.5) {3};
+\node[font=\small, anchor=north west] at (axis cs:0.79,6.9) {4};
+\nextgroupplot[xmode=log, ymode=log, xmin=3e-10, xmax=3e-6, ymin=5e-10, ymax=5e-3,
+  xlabel={Last joint residual $\|\mathbf r^\star_\rho\|$}, ylabel={First check residual},
+  title={(d) Amplification},
+  legend columns=2, legend style={at={(0.97,0.96)}, anchor=north east, column sep=4pt, font=\footnotesize}]
+% Ratio guide lines (colour-coded and labelled directly along each line)
+\addplot[dnc, line width=0.7pt, domain=3e-10:3e-6, samples=2, forget plot] {x}
+  node[pos=0.78, sloped, below=1.5pt, font=\scriptsize, text=dnc] {$1\times$};
+\addplot[tealc, dashed, line width=0.7pt, domain=3e-10:3e-6, samples=2, forget plot] {10*x}
+  node[pos=0.53, sloped, below=1.5pt, font=\scriptsize, text=tealc] {$10\times$};
+\addplot[ochrec, densely dotted, line width=0.9pt, domain=3e-10:3e-6, samples=2, forget plot] {20*x}
+  node[pos=0.47, sloped, above=1.5pt, font=\scriptsize, text=ochrec] {$20\times$};
+\draw[red!70!black, dashed, line width=0.6pt] (axis cs:3e-10,5e-8) -- (axis cs:3e-6,5e-8)
+  node[pos=0.015, above right, font=\scriptsize, inner sep=1.5pt, yshift=1pt] {$\tau_{\mathrm v}=5\times10^{-8}$};
+\draw[red!70!black, dashed, line width=0.6pt] (axis cs:3e-10,5e-6) -- (axis cs:3e-6,5e-6)
+  node[pos=0.015, above right, font=\scriptsize, inner sep=1.5pt] {$5\times10^{-6}$};
+% Data series: vivid orange for c126; hollow border-only diamond for follow-ups so underlying dots remain visible
+\addplot[only marks, mark=*, mark size=1.45pt, black!82, restrict expr to domain={2*\thisrow{kind}+\thisrow{ok}}{0.5:1.5}]
+  table[x=joint, y=check] {data/cert_ratio.dat};
+\addlegendentry{other jobs}
+\addplot[only marks, mark=square*, mark size=1.8pt, znc, restrict expr to domain={2*\thisrow{kind}+\thisrow{ok}}{2.5:3.5}]
+  table[x=joint, y=check] {data/cert_ratio.dat};
+\addlegendentry{c112 Zn}
+\addplot[only marks, mark=diamond*, mark size=2.9pt,
+  mark options={fill=c126hi, draw=c126hi!70!black, line width=0.45pt},
+  restrict expr to domain={2*\thisrow{kind}+\thisrow{ok}}{4.5:5.5}]
+  table[x=joint, y=check] {data/cert_ratio.dat};
+\addlegendentry{c126 Zn}
+\addplot[only marks, mark=x, mark size=3pt, upc, very thick, restrict expr to domain={\thisrow{ok}}{-0.5:0.5}]
+  table[x=joint, y=check] {data/cert_ratio.dat};
+\addlegendentry{failed check}
+% follow-up calculations (main Sec. 5.3, Supplementary Sec. S7): twin kC, twin kA 0.005 Ha, Zn kC, Zn kA 0.005 Ha;
+% last JOINT_RES density and first raw check density from c126_followup/logs and the verification records
+\addplot[only marks, mark=diamond, mark size=3.3pt,
+  mark options={draw=c126hi, fill=none, line width=1.15pt}]
+  coordinates {(6.646007e-9,1.048697e-8) (6.799073e-9,2.694247e-8) (9.738267e-8,1.509737e-6) (8.530105e-8,8.650309e-7)};
+\addlegendentry{c126 follow-ups}
+\end{groupplot}
+% Zoomed inset in panel (b) for FSM, release and production (steps 100--280)
+\begin{axis}[at={(fsmInsetNE)}, anchor=north east, width=3.25cm, height=1.28cm,
+  scale only axis, xmin=100, xmax=282, ymin=-0.320, ymax=-0.293,
+  axis background/.style={fill=white},
+  axis line style={line width=0.55pt, black},
+  tick align=inside, tick style={black, line width=0.45pt},
+  major tick length=2.0pt,
+  xtick={100,200,280}, ytick={-0.316,-0.296},
+  yticklabels={$-0.316$,$-0.296$},
+  tick label style={font=\footnotesize, black, inner sep=1.5pt}]
+\addplot[c126c!70, thick, dash dot] table[x=it, y=M] {data/c126_fsm1.dat};
+\addplot[c126c, thick] table[x=it, y=M] {data/c126_fsm2.dat};
+\addplot[c126c, thick] table[x=it, y=M] {data/c126_fsm3.dat};
+\addplot[black, thick] table[x=it, y=M] {data/c126_free.dat};
+\addplot[znc, very thick] table[x=it, y=M] {data/c126_prod1.dat};
+\addplot[znc, very thick] table[x=it, y=M] {data/c126_prod2.dat};
+\node[font=\footnotesize, anchor=north east, inner sep=1.5pt, black] at (axis cs:280,-0.294) {FSM/release};
+\end{axis}
+\end{tikzpicture}
+
+\end{minipage}
+\end{document}
