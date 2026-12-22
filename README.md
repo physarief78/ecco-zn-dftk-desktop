@@ -1,15 +1,29 @@
-# Desktop Plane-Wave DFT+$U$ Reproducibility Package: Zn-Substituted $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$ in DFTK (`v1.1.0`)
+# Plane-Wave DFT+$U$ Reproducibility Package: Zn-Substituted $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$ in DFTK (`v1.2.0`)
 
 [![License: MIT / CC BY 4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC%20BY%204.0-blue.svg)](LICENSE)
 
-This repository is the unified **`v1.1.0`** reproducibility archive accompanying the *Computational Materials Science* manuscript:
+This repository is the reproducibility archive (**`v1.2.0`**) accompanying the manuscript:
 
-> **Memory optimisation and verified self-consistency for plane-wave DFT+$U$ supercells on a desktop workstation: Zn in $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$**  
+> **Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+$U$ supercells**  
 > Muhammad Arief Mulyana, Daffa Syafiq Shiddiq, Budi Adiperdana\*, and Risdiana  
 > *Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran, Sumedang 45363, West Java, Indonesia*  
-> (\*Corresponding author: `budi.adiperdana@phys.unpad.ac.id`)
+> (\*Corresponding author: `budi.adiperdana@phys.unpad.ac.id`)  
+> Preprint: [arXiv:2612.17003](https://arxiv.org/abs/2612.17003)
 
-Release **`v1.1.0`** supersedes `v1.0.0` (`10.5281/zenodo.25084045`) by integrating all 126-atom follow-up calculations (`kC` sampling star and $\sigma=0.005$~Ha broadening), spin-resolved spectra and the `followup/refill.py` occupation audit, portable warm-start densities, matched regeneration drivers, the corrected fixed-spin diagnostic CSV, and all standalone TikZ/PGFPlots figure sources and submitted vector PDFs into one self-contained archive. See [`CHANGELOG.md`](CHANGELOG.md) for a detailed summary of additions and provenance notes.
+The DOI [10.5281/zenodo.25084044](https://doi.org/10.5281/zenodo.25084044) always resolves to the latest version of this archive.
+
+Release **`v1.2.0`** adds the isolated orbital-transfer benchmark (`followup/orbital_transfer/`), the restart ratios of all 27 accepted calculations (`review/restart_ratios.csv`) and the revised figures of the current manuscript (`figures_and_analysis/revised/`). It contains no new or changed DFT results: every data, log and code file of `v1.1.0` (`10.5281/zenodo.25270018`) is unchanged.
+
+The manuscript calls the 23 accepted calculations the *main series*. File names and earlier notes in this archive call them the *campaign*. The numbering of the supplementary tables has also changed since `v1.1.0`:
+
+| In `followup/refill.py` and the `v1.1.0` notes | In the current supplement |
+|---|---|
+| Table 3 (main article) | Table 3 |
+| Table S10 | Table S11 |
+| Table S11 | Table S12 |
+| Table S12 | Table S13 |
+
+Release `v1.1.0` superseded `v1.0.0` (`10.5281/zenodo.25084045`) by integrating all 126-atom follow-up calculations (`kC` sampling star and $\sigma=0.005$~Ha broadening), spin-resolved spectra and the `followup/refill.py` occupation audit, portable warm-start densities, matched regeneration drivers, the corrected fixed-spin diagnostic CSV, and all standalone TikZ/PGFPlots figure sources and submitted vector PDFs into one self-contained archive. See [`CHANGELOG.md`](CHANGELOG.md) for a detailed summary of additions and provenance notes.
 
 ---
 
@@ -43,8 +57,9 @@ The underlying plane-wave DFT+$U$ calculations use our public fork of [DFTK.jl](
 │   │                                 #   full-FFT-grid spin-density maps (dmap_*.csv), probes & benchmarks
 │   └── b5_trials/                    # Fixed-spin-moment free-energy curve CSVs
 ├── logs/                             # Verbatim campaign SCF timing, memory and solver-trial logs
-├── review/                           # Traceable FSM residual correction (fsm_curve_c126_corrected.csv)
-├── followup/                         # Four 126-atom follow-up runs (kC and sigma = 0.005 Ha):
+├── review/                           # Restart ratios (restart_ratios.csv) and FSM residual correction (fsm_curve_c126_corrected.csv)
+├── followup/                         # Four 126-atom follow-up runs (kC and sigma = 0.005 Ha) and transfer benchmark:
+│   ├── orbital_transfer/             # Isolated orbital-transfer benchmark (Table S4): script, 288 samples, check script
 │   ├── README.md                     # Detailed provenance and verification guide
 │   ├── refill.py                     # Standard-library Python audit of Tables 3, S11 and S12
 │   ├── refill_results.txt            # Expected reference output of refill.py
@@ -53,10 +68,11 @@ The underlying plane-wave DFT+$U$ calculations use our public fork of [DFTK.jl](
 │   └── ecco_b5/                      # Exact local DFTK source tree and Julia manifest used for follow-ups
 ├── figures_and_analysis/
 │   ├── *.tex                         # Standalone TikZ/PGFPlots sources for all manuscript, supplement & GA figures
-│   ├── submitted/                    # Compiled vector PDFs matching the submitted manuscript and supplement
+│   ├── revised/                      # Revised sources, data and PDFs for the current manuscript (v1.2.0)
+│   ├── submitted/                    # Compiled vector PDFs of the v1.1.0 manuscript and supplement
 │   ├── data/                         # Figure-ready .dat tables (including fu_*.dat for Fig. S4) and timeline.tex
 │   └── scripts/                      # Portable Python and PowerShell log/data extraction scripts
-├── CHANGELOG.md                      # Summary of v1.1.0 additions, FSM correction & matched regeneration notes
+├── CHANGELOG.md                      # Additions per release, FSM correction & matched regeneration notes
 ├── CITATION.cff                      # Machine-readable citation metadata
 ├── .zenodo.json                      # Zenodo deposit metadata
 ├── LICENSE                           # MIT (code) + CC BY 4.0 (data, logs, pseudopotentials)
@@ -69,9 +85,15 @@ The underlying plane-wave DFT+$U$ calculations use our public fork of [DFTK.jl](
 
 ## Quick Start
 
-### 1. Audit the 126-Atom Follow-Up Comparisons and Occupation Analysis (Python 3.11+, stdlib only)
+### 1. Check Table S4 and the 126-Atom Follow-Up Comparisons and Occupation Analysis (Python 3.11+, stdlib only)
 
-No Julia installation or DFT re-execution is needed to verify all 141 recorded input hashes, Tables 3 and S11 comparison scores (9/9 within limits for `kC`, 7/9 for $\sigma=0.005$~Ha), fixed-spectrum refilling fractions (`76.4%` and `91.1%`), and the atomic-sphere partition of Table S12:
+The first script recomputes Table S4 from the 288 raw samples of the orbital-transfer benchmark:
+
+```bash
+python followup/orbital_transfer/summarise.py
+```
+
+No Julia installation or DFT re-execution is needed to verify all 141 recorded input hashes, Tables 3 and S12 comparison scores (9/9 within limits for `kC`, 7/9 for $\sigma=0.005$~Ha), fixed-spectrum refilling fractions (`76.4%` and `91.1%`), and the atomic-sphere partition of Table S13:
 
 ```bash
 python followup/refill.py

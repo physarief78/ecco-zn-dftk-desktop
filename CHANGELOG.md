@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.0 (2026-12-22)
+
+Archive for the revised manuscript *Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+U supercells* ([arXiv:2612.17003](https://arxiv.org/abs/2612.17003)). This release adds material only. All data, log, driver, source and result files of `v1.1.0` are byte-identical.
+
+- **Orbital-transfer benchmark (`followup/orbital_transfer/`).** Script, 288 timing and allocation samples, 12 case summaries and run metadata for Table S4. It reads the DFTK source and Julia environment already present in `followup/ecco_b5/`, whose digests match `metadata.toml`. `summarise.py` recomputes the table with the Python standard library.
+- **Restart ratios (`review/restart_ratios.csv`).** Final joint residuals, first restart residuals, assigned limits and the ratio A_rho for the 23 accepted main-series and four follow-up calculations, with the paths of their logs and verification records.
+- **Revised figures (`figures_and_analysis/revised/`).** Sources, plotting data and PDFs of the figures in the current manuscript. Changes: Figure 2 and Figure S2 have new labels; Figure 3 uses a cumulative step axis and recorded restart values; Figure 4 uses a diverging colour scale; Figure 5 has repositioned labels. The `v1.1.0` sources and PDFs remain in place.
+- **Correction.** The manuscript text of `v1.1.0` gave at least 930 atoms per Zn for y <= 0.0075. The correct minimum is 938 atoms (134 Cu sites). No file in this archive depends on this number.
+- **Documentation.** README, citation and Zenodo metadata use the new title. The README maps the earlier supplementary table numbers to the current ones.
+
 ## v1.1.0 (2026-12-16)
 
 Unified archival release aligned with the *Computational Materials Science* submission. Preserves all 243 original `v1.0.0` campaign files intact and adds the following materials:

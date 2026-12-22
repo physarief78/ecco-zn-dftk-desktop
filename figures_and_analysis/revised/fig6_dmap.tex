@@ -1,0 +1,126 @@
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\documentclass[border=1pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\muB}{\mu_{\mathrm{B}}}
+\newcommand{\eF}{\varepsilon_{\mathrm{F}}}
+\newcommand{\Ecut}{E_{\mathrm{cut}}}
+\newcommand{\up}{{\uparrow}}
+\newcommand{\dn}{{\downarrow}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\nmat}{\mathsf{n}}
+\newcommand{\nks}{n_k^{\sigma}}
+\newcommand{\NPW}{N_{\mathrm{PW}}}
+\newcommand{\NFFT}{N_{\mathrm{FFT}}}
+\newcommand{\Nb}{N_{\mathrm{b}}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\eccochem}{Eu$_{1.85}$Ce$_{0.15}$CuO$_4$}
+\newcommand{\eccozn}{Eu$_{1.85}$Ce$_{0.15}$Cu$_{1-y}$Zn$_{y}$O$_4$}
+\newcommand{\code}[1]{\path{#1}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\_\do\-\do\.}
+\makeatother
+\urlstyle{tt}
+
+\definecolor{upc}{HTML}{B2182B}
+\definecolor{dnc}{HTML}{2166AC}
+\definecolor{znc}{HTML}{1B7837}
+\definecolor{trialA}{HTML}{2166AC}
+\definecolor{trialB}{HTML}{E08214}
+\definecolor{stallc}{HTML}{A63260}
+\definecolor{dampedc}{HTML}{0072B2}
+\definecolor{tealc}{HTML}{007F73}
+\definecolor{ochrec}{HTML}{987000}
+\definecolor{codebg}{HTML}{F6F8FA}
+\definecolor{tlaccepted}{HTML}{1B7837}
+\definecolor{tlresumed}{HTML}{A6DBA0}
+\definecolor{tlfailed}{HTML}{B2182B}
+\definecolor{tltrial}{HTML}{E08214}
+\definecolor{tlanalysis}{HTML}{006B68}
+\definecolor{tlsetup}{HTML}{2166AC}
+\definecolor{tlfsm}{HTML}{762A83}
+\definecolor{steadyc}{HTML}{92C5DE}
+\definecolor{c126c}{HTML}{762A83}
+
+% ---------------------------------------------------------------- listings (Julia)
+\lstdefinelanguage{Julia}{
+  morekeywords={function,end,for,in,if,else,elseif,while,return,struct,const,using,import,
+    module,let,do,begin,true,false,nothing,isnothing,break,continue,where,mutable},
+  sensitive=true, morecomment=[l]{\#}, morestring=[b]"}
+\lstset{language=Julia, basicstyle=\ttfamily\scriptsize, keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55}, stringstyle=\color{red!50!black},
+  backgroundcolor=\color{codebg}, frame=single, rulecolor=\color{black!20}, framesep=2pt,
+  xleftmargin=3pt, xrightmargin=3pt, columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=true, aboveskip=4pt, belowskip=2pt, extendedchars=true,
+  escapeinside={<@}{@>},
+  literate={ρ}{{$\rho$}}1 {ψ}{{$\psi$}}1 {τ}{{$\tau$}}1 {Δ}{{$\Delta$}}1 {σ}{{$\sigma$}}1
+           {ε}{{$\varepsilon$}}1 {≤}{{$\le$}}1 {≥}{{$\ge$}}1 {−}{{-}}1 {·}{{$\cdot$}}1}
+
+% ---------------------------------------------------------------- pgfplots defaults
+\pgfplotsset{every axis/.append style={font=\footnotesize, tick label style={font=\scriptsize},
+  label style={font=\footnotesize}, legend style={font=\scriptsize, draw=black!25, fill=white,
+  fill opacity=0.9, text opacity=1, inner sep=1.5pt, row sep=-1pt}},
+  colormap={bwr}{rgb255(0cm)=(33,102,172); rgb255(1cm)=(103,169,207); rgb255(2cm)=(247,247,247);
+                 rgb255(3cm)=(239,138,98); rgb255(4cm)=(178,24,43)},
+  colormap={turbo}{
+    rgb255(0cm)=(48,18,59);    rgb255(1cm)=(65,69,171);   rgb255(2cm)=(70,117,237);
+    rgb255(3cm)=(57,162,252);  rgb255(4cm)=(27,207,212);  rgb255(5cm)=(36,236,166);
+    rgb255(6cm)=(97,252,108);  rgb255(7cm)=(164,252,59);  rgb255(8cm)=(209,232,52);
+    rgb255(9cm)=(243,198,58);  rgb255(10cm)=(254,155,45); rgb255(11cm)=(243,99,21);
+    rgb255(12cm)=(217,56,6);   rgb255(13cm)=(177,25,1);   rgb255(14cm)=(122,4,2)}}
+
+\setlength{\textwidth}{510pt}
+\setlength{\linewidth}{510pt}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=4 by 1, horizontal sep=0.80cm},
+  scale only axis, width=3.05cm, height=3.05cm, view={0}{90}, colormap name=bwr,
+  point meta min=-0.25, point meta max=0.25, xlabel={$x$ (\AA)}, ylabel={$y$ (\AA)},
+  axis line style={line width=0.8pt, black},
+  tick align=inside, tick style={black, line width=0.6pt}, major tick length=2.8pt,
+  enlargelimits=false, axis on top,
+  title style={font=\normalsize, align=center, black},
+  tick label style={font=\small, black},
+  label style={font=\normalsize, black}]
+\nextgroupplot[title={(a) 25\,\%\\(c28, $6\times6\times2$)}, xmin=-3.91, xmax=3.91, ymin=-3.91, ymax=3.91]
+\addplot3[surf, shader=interp, mesh/ordering=x varies, point meta=explicit] table[x=x, y=y, z expr=0, meta=dm] {data/dmap_c28_k6.dat};
+\addplot3[only marks, mark=o, mark size=2.3pt, black, line width=0.8pt] coordinates {(0,0,0)};
+\nextgroupplot[title={(b) 12.5\,\%\\(c56, $4\times4\times1$s)}, xmin=-5.53, xmax=5.53, ymin=-5.53, ymax=5.53, ylabel={}]
+\addplot3[surf, shader=interp, mesh/ordering=x varies, point meta=explicit] table[x=x, y=y, z expr=0, meta=dm] {data/dmap_c56_k4.dat};
+\addplot3[only marks, mark=o, mark size=2.3pt, black, line width=0.8pt] coordinates {(0,0,0)};
+\nextgroupplot[title={(c) 6.25\,\%\\(c112, kA)}, xmin=-7.82, xmax=7.82, ymin=-7.82, ymax=7.82, ylabel={}]
+\addplot3[surf, shader=interp, mesh/ordering=x varies, point meta=explicit] table[x=x, y=y, z expr=0, meta=dm] {data/dmap_c112_kA.dat};
+\addplot3[only marks, mark=o, mark size=2.3pt, black, line width=0.8pt] coordinates {(0,0,0)};
+\nextgroupplot[title={(d) 5.56\,\%\\(c126, kA)}, xmin=-8.29, xmax=8.29, ymin=-8.29, ymax=8.29, ylabel={},
+  colorbar, colorbar style={width=0.22cm, axis line style={line width=0.6pt, black},
+  tick align=inside, tick style={black, line width=0.5pt}, major tick length=2pt,
+  ylabel={$\Delta m$ ($\muB$\,\AA$^{-3}$)}, ylabel style={font=\normalsize, black},
+  ytick={-0.2,-0.1,0,0.1,0.2}, yticklabel style={font=\small, black}}]
+\addplot3[surf, shader=interp, mesh/ordering=x varies, point meta=explicit] table[x=x, y=y, z expr=0, meta=dm] {data/dmap_c126_kA.dat};
+\addplot3[only marks, mark=o, mark size=2.3pt, black, line width=0.8pt] coordinates {(0,0,0)};
+\end{groupplot}
+\end{tikzpicture}
+
+\end{document}

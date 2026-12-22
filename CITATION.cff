@@ -1,8 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software or dataset, please cite the accompanying manuscript and this archive."
-title: "Reproducibility package for: Memory optimisation and verified self-consistency for plane-wave DFT+U supercells on a desktop workstation: Zn in Eu1.85Ce0.15CuO4"
-version: "1.1.0"
-date-released: "2026-12-16"
+title: "Reproducibility package for: Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+U supercells"
+version: "1.2.0"
+date-released: "2026-12-22"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25084044
+    description: "All versions of this archive"
 license: MIT
 authors:
   - family-names: Mulyana
@@ -33,6 +37,18 @@ keywords:
   - "Eu1.85Ce0.15CuO4"
   - "reproducibility"
 references:
+  - type: generic
+    title: "Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+U supercells"
+    authors:
+      - family-names: Mulyana
+        given-names: Muhammad Arief
+      - family-names: Shiddiq
+        given-names: Daffa Syafiq
+      - family-names: Adiperdana
+        given-names: Budi
+      - name: Risdiana
+    url: "https://arxiv.org/abs/2612.17003"
+    notes: "Preprint, arXiv:2612.17003"
   - type: software
     title: "DFTK.jl fork (fractional-electrons branch with first-step interpolation memory fix)"
     url: "https://github.com/physarief78/DFTK.jl/tree/d4fc61858ba1d1112a317bd8de85d01996978c99"

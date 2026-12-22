@@ -7,6 +7,7 @@ review/** -text
 src/** -text
 drivers/** -text
 figures_and_analysis/data/** -text
+figures_and_analysis/revised/** -text
 *.jld2 binary
 *.bin binary
 *.pdf binary

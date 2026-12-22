@@ -1,9 +1,9 @@
 {
-  "title": "Reproducibility package for: Memory optimisation and verified self-consistency for plane-wave DFT+U supercells on a desktop workstation: Zn in Eu1.85Ce0.15CuO4",
-  "description": "Unified v1.1.0 reproducibility archive for the Computational Materials Science manuscript. Combines the 23 verified campaign DFT+U calculations (28-126 atoms), coupled density-occupation and fixed-spin-moment Julia drivers, PseudoDojo pseudopotentials, verification records, raw per-step logs, performance analysis scripts, four 126-atom follow-up calculations (kC star and 0.005 Ha broadening) with spectra and refill.py occupation audit, portable warm-start densities, matched regeneration drivers, corrected fixed-spin diagnostic table, and standalone TikZ/PGFPlots figure sources and submitted vector PDFs.",
+  "title": "Reproducibility package for: Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+U supercells",
+  "description": "Reproducibility archive for the manuscript 'Memory-efficient orbital initialisation and restart verification for magnetic plane-wave DFT+U supercells' (arXiv:2612.17003). It contains 23 verified DFT+U calculations of Zn-substituted Eu1.85Ce0.15CuO4 (28-126 atoms) and four 126-atom follow-up calculations: Julia drivers and solver code, pseudopotentials, starting densities, SCF logs, verification records, spectra, spin-density maps, analysis scripts and figure sources. Version 1.2.0 adds an isolated benchmark of the orbital transfer between k-points, the first-restart ratios of all accepted calculations and the revised figure sources. The DFT results are unchanged from version 1.1.0.",
   "upload_type": "software",
   "license": "mit",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "creators": [
     {
       "name": "Mulyana, Muhammad Arief",
@@ -34,10 +34,14 @@
     "self-consistent field",
     "fixed spin moment",
     "electron-doped cuprates",
-    "Eu1.85Ce0.15CuO4",
-    "Computational Materials Science"
+    "Eu1.85Ce0.15CuO4"
   ],
   "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.17003",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "https://github.com/physarief78/DFTK.jl/tree/d4fc61858ba1d1112a317bd8de85d01996978c99",
       "relation": "requires",

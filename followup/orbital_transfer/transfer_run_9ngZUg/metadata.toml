@@ -1,0 +1,14 @@
+script_sha256 = "7978b931db1af889c26b3a62ef2665751acc84f2a52b23eb9387985f52a1a44e"
+manifest_sha256 = "dcad1d74a4593157a8d1f570e850d16e7fb5ae6ba20403a7641c2cded074f617"
+os = "NT"
+seed = 20261221
+tolerance = 1.0e-11
+interpolation_sha256 = "c1205be10a248e7d82f9cabae36368bb5e41550a8a32258f4b9f5af91d68b42b"
+cpu = "raptorlake"
+threads = 1
+blas_threads = 1
+dftk_version = "0.8.2"
+repeats = 12
+julia = "1.13.3"
+qr_sha256 = "06c08751195c43b98e738215a5308ceb4a65af4b588e4192d6d7508b1edef550"
+blas = "LBTConfig([ILP64] libopenblas64_.dll)"

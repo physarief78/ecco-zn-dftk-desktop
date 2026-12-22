@@ -25,6 +25,24 @@ The submitted vector PDFs matching the manuscript and supplement are stored in `
 | Figure S4 | `figS4_followup` | `fu_twin_kC.dat`, `fu_zn_kC.dat`, `fu_twin_s5.dat`, `fu_zn_s5.dat` |
 | Graphical abstract | `graphical_abstract` | `perf_extrap.dat`, `c126_*.dat`, `dmap_c126_kA.dat` |
 
+## Revised Figures (`v1.2.0`)
+
+`revised/` holds the figures of the current manuscript. The sources there compile in that directory with their own `data/` folder, and `revised/pdf/` contains the final PDFs under their manuscript names.
+
+| Manuscript figure | Source | Change from `v1.1.0` |
+|---|---|---|
+| Figure 1 | `fig1_cells.tex` | None |
+| Figure 2 | `revised/fig3_memory.tex` | Labels: original and revised routine |
+| Figure 3 | `revised/fig4_c126.tex` | Cumulative joint steps, check positions, recorded restart values |
+| Figure 4 | `revised/fig6_dmap.tex` | Diverging colour scale, black Zn markers |
+| Figure 5 | `revised/fig7_split.tex` | Label positions |
+| Figure S1 | `fig2_cost.tex` | None |
+| Figure S2 | `revised/figS1_timeline.tex` | Labels |
+| Figure S3 | `fig5_conv.tex` | None |
+| Figure S4 | `figS4_followup.tex` | None |
+
+Two data tables differ from those in `data/`. In `revised/data/c126_prod2.dat` only the step index changed: it now continues from 265 to 280. In `revised/data/cert_ratio.dat` the values of the accepted main-series calculations come from the verification records instead of rounded logs.
+
 ## Data Extraction Pipeline
 
 1. **Parse all workstation SCF logs (`parse_jobs.py`):**
